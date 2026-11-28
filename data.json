@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T14:41:00.745046+00:00",
+  "updated": "2026-11-28T23:03:32.348059+00:00",
   "us": [
     {
       "ticker": "AAPL",
@@ -30,7 +30,7 @@
         355.58,
         358.54
       ],
-      "pe": 39.9,
+      "pe": 39.6,
       "debtEq": 0.84,
       "sector": "Technology",
       "industry": "Consumer Electronics",
@@ -40,10 +40,10 @@
       "dividendYield": 0.3,
       "relStrength": 10.13,
       "volumeRatio": 0.45,
-      "newsScore": 0.2,
-      "newsHeadline": "Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points",
+      "newsScore": -0.1,
+      "newsHeadline": "Apple (AAPL) Faces Trade Secret And Supplier Interference Countersuit",
       "url": "https://finance.yahoo.com/quote/AAPL",
-      "sectorPe": 27.2
+      "sectorPe": 27.1
     },
     {
       "ticker": "MSFT",
@@ -84,10 +84,10 @@
       "dividendYield": 0.8,
       "relStrength": -1.24,
       "volumeRatio": 0.41,
-      "newsScore": 0.1,
-      "newsHeadline": "Intel (INTC) Expands Foundry Deal With A Major Cloud Customer",
+      "newsScore": 0.0,
+      "newsHeadline": "Is Microsoft Office's Moat In Trouble?",
       "url": "https://finance.yahoo.com/quote/MSFT",
-      "sectorPe": 27.2
+      "sectorPe": 27.1
     },
     {
       "ticker": "NVDA",
@@ -128,10 +128,10 @@
       "dividendYield": 0.66,
       "relStrength": -24.36,
       "volumeRatio": 0.55,
-      "newsScore": 0.0,
-      "newsHeadline": "Dell Stock Shrugged Off the Nvidia Shipment Pause Reports and Jumped 6.7%",
+      "newsScore": 0.1,
+      "newsHeadline": "Jensen Huang Won Over His Wife of 41 Years When He Was Only 17 With 'Do You Want to See My Homework?' and a CEO Promise",
       "url": "https://finance.yahoo.com/quote/NVDA",
-      "sectorPe": 27.2
+      "sectorPe": 27.1
     },
     {
       "ticker": "AMZN",
@@ -172,8 +172,8 @@
       "dividendYield": 0.0,
       "relStrength": 5.58,
       "volumeRatio": 0.5,
-      "newsScore": 0.1,
-      "newsHeadline": "Bad News for Anthropic: OpenAI Nearly Matches Claude Opus 5.5 at “Under a Fifth of the Cost,” per SemiAnalysis",
+      "newsScore": -0.3,
+      "newsHeadline": "Black Friday shoppers send retailers a troubling 82% warning",
       "url": "https://finance.yahoo.com/quote/AMZN",
       "sectorPe": 230.1
     },
@@ -217,7 +217,7 @@
       "relStrength": 4.73,
       "volumeRatio": 0.75,
       "newsScore": 0.1,
-      "newsHeadline": "Dow Jones Futures: What To Do After Big Market Move; Nvidia's Jensen Huang Heads To Capitol Hill",
+      "newsHeadline": "Billionaire Izzy Englander’s Millennium Cut Its SpaceX Shares 89% to 1.9 Million",
       "url": "https://finance.yahoo.com/quote/TSLA",
       "sectorPe": 230.1
     },
@@ -260,8 +260,8 @@
       "dividendYield": 2.04,
       "relStrength": 0.95,
       "volumeRatio": 0.49,
-      "newsScore": -0.1,
-      "newsHeadline": "JPMorgan Plans a Private Club for Well-Heeled Clients in a 1930s Branch",
+      "newsScore": 0.1,
+      "newsHeadline": "Billionaire Rob Citrone’s Discovery Capital More Than Doubled Its Amazon Stake to $114 Million",
       "url": "https://finance.yahoo.com/quote/JPM",
       "sectorPe": 24.1
     },
@@ -304,8 +304,8 @@
       "dividendYield": 0.73,
       "relStrength": 13.2,
       "volumeRatio": 0.5,
-      "newsScore": 0.1,
-      "newsHeadline": "US Fintech Weekly: Payment Networks Rally Into Black Friday As Wedbush Backs Brokerages",
+      "newsScore": -0.1,
+      "newsHeadline": "ValueAct Capital Sold Out of Roblox and CBRE and Opened a $182 Million Agilent Stake",
       "url": "https://finance.yahoo.com/quote/V",
       "sectorPe": 24.1
     },
@@ -348,8 +348,8 @@
       "dividendYield": 1.95,
       "relStrength": 7.92,
       "volumeRatio": 0.4,
-      "newsScore": 0.3,
-      "newsHeadline": "Could Biosimilar Delay Alter The Investment Case For Johnson & Johnson (JNJ)?",
+      "newsScore": 0.4,
+      "newsHeadline": "How Many Shares of Gilead Sciences, Merck or Johnson & Johnson Pay $1,000 a Month in Dividends?",
       "url": "https://finance.yahoo.com/quote/JNJ",
       "sectorPe": 30.7
     },
@@ -393,7 +393,7 @@
       "relStrength": -7.91,
       "volumeRatio": 0.41,
       "newsScore": 0.4,
-      "newsHeadline": "UnitedHealth (UNH) Stock Still Looks Like A Bargain Despite CMS Rule Fears",
+      "newsHeadline": "UnitedHealth Sinks 14% in a Month on a Medicare Advantage Audit Plan. Stephanie Link Calls It “Number One on Sale”",
       "url": "https://finance.yahoo.com/quote/UNH",
       "sectorPe": 30.7
     },
@@ -436,8 +436,8 @@
       "dividendYield": 2.18,
       "relStrength": 11.95,
       "volumeRatio": 0.46,
-      "newsScore": 0.1,
-      "newsHeadline": "The Best 3 Dividend-Raising Stocks to Own Until 2030",
+      "newsScore": 0.3,
+      "newsHeadline": "How Much Do You Need in a Taxable Account to Collect $4,425 a Month in Dividends and Pay $0 in Federal Tax?",
       "url": "https://finance.yahoo.com/quote/KO",
       "sectorPe": 27.4
     },
@@ -470,7 +470,7 @@
         173.23,
         172.86
       ],
-      "pe": 26.0,
+      "pe": 26.1,
       "debtEq": 0.7,
       "sector": "Consumer Defensive",
       "industry": "Household & Personal Products",
@@ -524,8 +524,8 @@
       "dividendYield": 2.67,
       "relStrength": -5.67,
       "volumeRatio": 0.55,
-      "newsScore": 0.7,
-      "newsHeadline": "How Is ExxonMobil’s Stock Performance Compared to Other Oil & Gas Stocks",
+      "newsScore": 0.1,
+      "newsHeadline": "What Size Portfolio Replaces a $130,000 Salary With Dividends at 67?",
       "url": "https://finance.yahoo.com/quote/XOM",
       "sectorPe": 16.1
     },
@@ -568,8 +568,8 @@
       "dividendYield": 3.35,
       "relStrength": -0.77,
       "volumeRatio": 0.53,
-      "newsScore": 0.1,
-      "newsHeadline": "Sheetz cuts gas prices as Shell, 7-Eleven offer savings for holidays",
+      "newsScore": -0.3,
+      "newsHeadline": "Billionaire Rob Citrone’s Discovery Capital More Than Doubled Its Amazon Stake to $114 Million",
       "url": "https://finance.yahoo.com/quote/CVX",
       "sectorPe": 16.1
     },
@@ -612,8 +612,8 @@
       "dividendYield": 1.16,
       "relStrength": -15.49,
       "volumeRatio": 0.48,
-      "newsScore": 0.4,
-      "newsHeadline": "Caterpillar Soars 10% in a Week as Jensen Huang’s Return Revives the AI Trade. Is It Still a Buy?",
+      "newsScore": 0.6,
+      "newsHeadline": "Caterpillar vs. Corning: Which Industrials Stock Is a Better Buy for 2027?",
       "url": "https://finance.yahoo.com/quote/CAT",
       "sectorPe": 19.1
     },
@@ -704,10 +704,10 @@
       "dividendYield": 2.41,
       "relStrength": -1.86,
       "volumeRatio": 0.54,
-      "newsScore": -0.8,
-      "newsHeadline": "Troubled housebuilder scrambles to avoid debt crunch",
+      "newsScore": -1.1,
+      "newsHeadline": "HSBC Identifies Three Potential Catalysts for an S&P 500 Recovery in 2027",
       "url": "https://finance.yahoo.com/quote/HSBA.L",
-      "sectorPe": 9.6
+      "sectorPe": 9.8
     },
     {
       "ticker": "AZN.L",
@@ -740,7 +740,7 @@
         14010.0,
         13964.0
       ],
-      "pe": 26.2,
+      "pe": 26.5,
       "debtEq": 0.66,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
@@ -753,7 +753,7 @@
       "newsScore": 0.8,
       "newsHeadline": "3 British Healthcare Stocks With Earnings Growth Up To 43%",
       "url": "https://finance.yahoo.com/quote/AZN.L",
-      "sectorPe": 26.2
+      "sectorPe": 26.5
     },
     {
       "ticker": "SHEL.L",
@@ -878,7 +878,7 @@
         401.5,
         411.05
       ],
-      "pe": 8.2,
+      "pe": 8.6,
       "debtEq": null,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
@@ -889,9 +889,9 @@
       "relStrength": -2.73,
       "volumeRatio": 0.6,
       "newsScore": -0.3,
-      "newsHeadline": "Troubled housebuilder scrambles to avoid debt crunch",
+      "newsHeadline": "Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027?",
       "url": "https://finance.yahoo.com/quote/BARC.L",
-      "sectorPe": 9.6
+      "sectorPe": 9.8
     }
   ],
   "benchmarks": {
