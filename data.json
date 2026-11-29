@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T23:03:32.348059+00:00",
+  "updated": "2026-11-29T04:19:50.406018+00:00",
   "us": [
     {
       "ticker": "AAPL",
@@ -84,8 +84,8 @@
       "dividendYield": 0.8,
       "relStrength": -1.24,
       "volumeRatio": 0.41,
-      "newsScore": 0.0,
-      "newsHeadline": "Is Microsoft Office's Moat In Trouble?",
+      "newsScore": 0.3,
+      "newsHeadline": "Bill Ackman's Microsoft sale hides a surprising $310 bet",
       "url": "https://finance.yahoo.com/quote/MSFT",
       "sectorPe": 27.1
     },
@@ -128,8 +128,8 @@
       "dividendYield": 0.66,
       "relStrength": -24.36,
       "volumeRatio": 0.55,
-      "newsScore": 0.1,
-      "newsHeadline": "Jensen Huang Won Over His Wife of 41 Years When He Was Only 17 With 'Do You Want to See My Homework?' and a CEO Promise",
+      "newsScore": -0.3,
+      "newsHeadline": "4 Dividend Stocks to Buy After Their 2026 Raises, Including 1 That Yields Nearly 17%",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "sectorPe": 27.1
     },
@@ -172,8 +172,8 @@
       "dividendYield": 0.0,
       "relStrength": 5.58,
       "volumeRatio": 0.5,
-      "newsScore": -0.3,
-      "newsHeadline": "Black Friday shoppers send retailers a troubling 82% warning",
+      "newsScore": 0.0,
+      "newsHeadline": "Jeff Bezos Just Gave Away Nearly $200 Million of Amazon Stock. He Once Told Employees ‘Amazon Will Go Bankrupt.’ Here’s What It Costs a 68-Year-Old With 1,000 Shares to Sell Half",
       "url": "https://finance.yahoo.com/quote/AMZN",
       "sectorPe": 230.1
     },
@@ -260,8 +260,8 @@
       "dividendYield": 2.04,
       "relStrength": 0.95,
       "volumeRatio": 0.49,
-      "newsScore": 0.1,
-      "newsHeadline": "Billionaire Rob Citrone’s Discovery Capital More Than Doubled Its Amazon Stake to $114 Million",
+      "newsScore": 0.2,
+      "newsHeadline": "4 Dividend Stocks to Buy After Their 2026 Raises, Including 1 That Yields Nearly 17%",
       "url": "https://finance.yahoo.com/quote/JPM",
       "sectorPe": 24.1
     },
@@ -304,8 +304,8 @@
       "dividendYield": 0.73,
       "relStrength": 13.2,
       "volumeRatio": 0.5,
-      "newsScore": -0.1,
-      "newsHeadline": "ValueAct Capital Sold Out of Roblox and CBRE and Opened a $182 Million Agilent Stake",
+      "newsScore": -0.0,
+      "newsHeadline": "4 Dividend Stocks to Buy After Their 2026 Raises, Including 1 That Yields Nearly 17%",
       "url": "https://finance.yahoo.com/quote/V",
       "sectorPe": 24.1
     },
@@ -514,7 +514,7 @@
         158.08,
         160.18
       ],
-      "pe": 16.5,
+      "pe": 16.3,
       "debtEq": 0.13,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
@@ -527,7 +527,7 @@
       "newsScore": 0.1,
       "newsHeadline": "What Size Portfolio Replaces a $130,000 Salary With Dividends at 67?",
       "url": "https://finance.yahoo.com/quote/XOM",
-      "sectorPe": 16.1
+      "sectorPe": 15.9
     },
     {
       "ticker": "CVX",
@@ -571,7 +571,7 @@
       "newsScore": -0.3,
       "newsHeadline": "Billionaire Rob Citrone’s Discovery Capital More Than Doubled Its Amazon Stake to $114 Million",
       "url": "https://finance.yahoo.com/quote/CVX",
-      "sectorPe": 16.1
+      "sectorPe": 15.9
     },
     {
       "ticker": "CAT",
@@ -657,7 +657,7 @@
       "relStrength": 5.83,
       "volumeRatio": 0.38,
       "newsScore": 0.2,
-      "newsHeadline": "Archer Aviation Is Still Down 18% in a Month. Was $3 the Permanent Floor for ACHR Stock?",
+      "newsHeadline": "Immigration Crackdown Is Choking Off the White-Collar Worker Pipeline",
       "url": "https://finance.yahoo.com/quote/BA",
       "sectorPe": 19.1
     }
