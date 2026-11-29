@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T14:41:27.612147+00:00",
+  "updated": "2026-11-29T23:26:38.795248+00:00",
   "us": [
     {
       "ticker": "AAPL",
@@ -30,7 +30,7 @@
         355.58,
         358.54
       ],
-      "pe": 39.9,
+      "pe": 39.6,
       "debtEq": 0.84,
       "sector": "Technology",
       "industry": "Consumer Electronics",
@@ -40,10 +40,10 @@
       "dividendYield": 0.3,
       "relStrength": 10.13,
       "volumeRatio": 0.45,
-      "newsScore": 0.4,
-      "newsHeadline": "Apple Just Closed at a Record High. The 700 Shares a 66-Year-Old Bought 10 Years Ago Are Now Worth $1 Million and Pay Him $252 a Month. Selling It All at Once Would Cost $183,000 in Federal Tax",
+      "newsScore": 0.5,
+      "newsHeadline": "Apple, Microsoft, and Google share their best Cyber Monday deals",
       "url": "https://finance.yahoo.com/quote/AAPL",
-      "sectorPe": 27.2
+      "sectorPe": 27.1
     },
     {
       "ticker": "MSFT",
@@ -84,10 +84,10 @@
       "dividendYield": 0.8,
       "relStrength": -1.24,
       "volumeRatio": 0.41,
-      "newsScore": 0.1,
-      "newsHeadline": "Musk Calls Cloud Giants ‘Slowpokes.’ What It Means for Amazon, Microsoft and Google.",
+      "newsScore": 0.6,
+      "newsHeadline": "Gene Munster Says AI Stock Owners “Will Be More Than Rewarded a Year From Now”",
       "url": "https://finance.yahoo.com/quote/MSFT",
-      "sectorPe": 27.2
+      "sectorPe": 27.1
     },
     {
       "ticker": "NVDA",
@@ -128,10 +128,10 @@
       "dividendYield": 0.66,
       "relStrength": -24.36,
       "volumeRatio": 0.55,
-      "newsScore": 0.7,
-      "newsHeadline": "Is Nvidia a generational buying opportunity — or the AI trade's biggest trap?",
+      "newsScore": 0.4,
+      "newsHeadline": "Nvidia, the OpenAI crystal ball, and a curiously strong US consumer: What to watch this week",
       "url": "https://finance.yahoo.com/quote/NVDA",
-      "sectorPe": 27.2
+      "sectorPe": 27.1
     },
     {
       "ticker": "AMZN",
@@ -172,8 +172,8 @@
       "dividendYield": 0.0,
       "relStrength": 5.58,
       "volumeRatio": 0.5,
-      "newsScore": 0.2,
-      "newsHeadline": "Musk Calls Cloud Giants ‘Slowpokes.’ What It Means for Amazon, Microsoft and Google.",
+      "newsScore": 0.6,
+      "newsHeadline": "Amazon owns James Bond, so why does 007 keep leaving Prime Video?",
       "url": "https://finance.yahoo.com/quote/AMZN",
       "sectorPe": 230.1
     },
@@ -216,8 +216,8 @@
       "dividendYield": 0.0,
       "relStrength": 4.73,
       "volumeRatio": 0.75,
-      "newsScore": 0.3,
-      "newsHeadline": "Musk Calls Cloud Giants ‘Slowpokes.’ What It Means for Amazon, Microsoft and Google.",
+      "newsScore": 0.1,
+      "newsHeadline": "Dow Jones Futures: Does Market Rally Have Legs? Nvidia CEO Jensen Huang Heads To Congress.",
       "url": "https://finance.yahoo.com/quote/TSLA",
       "sectorPe": 230.1
     },
@@ -260,8 +260,8 @@
       "dividendYield": 2.04,
       "relStrength": 0.95,
       "volumeRatio": 0.49,
-      "newsScore": 0.2,
-      "newsHeadline": "4 Dividend Stocks to Buy After Their 2026 Raises, Including 1 That Yields Nearly 17%",
+      "newsScore": 0.3,
+      "newsHeadline": "Here’s How Much You Need in Dividend Stocks to Cover $5,000 or $10,000 in Annual Property Taxes",
       "url": "https://finance.yahoo.com/quote/JPM",
       "sectorPe": 24.1
     },
@@ -348,8 +348,8 @@
       "dividendYield": 1.95,
       "relStrength": 7.92,
       "volumeRatio": 0.4,
-      "newsScore": 0.3,
-      "newsHeadline": "5 Best Healthcare Stocks to Buy According to Jim Cramer and Hedge Funds",
+      "newsScore": 0.5,
+      "newsHeadline": "$175,000 in These 4 Dividend Stocks Could Pay You Every Month of the Year",
       "url": "https://finance.yahoo.com/quote/JNJ",
       "sectorPe": 30.7
     },
@@ -392,8 +392,8 @@
       "dividendYield": 2.64,
       "relStrength": -7.91,
       "volumeRatio": 0.41,
-      "newsScore": 0.6,
-      "newsHeadline": "5 Best Healthcare Stocks to Buy According to Jim Cramer and Hedge Funds",
+      "newsScore": 0.7,
+      "newsHeadline": "How Many Shares of UnitedHealth, Cigna or CVS Pay $1,000 a Month in Dividends?",
       "url": "https://finance.yahoo.com/quote/UNH",
       "sectorPe": 30.7
     },
@@ -436,8 +436,8 @@
       "dividendYield": 2.18,
       "relStrength": 11.95,
       "volumeRatio": 0.46,
-      "newsScore": 0.3,
-      "newsHeadline": "How Much Do You Need in a Taxable Account to Collect $4,425 a Month in Dividends and Pay $0 in Federal Tax?",
+      "newsScore": 0.7,
+      "newsHeadline": "Coca-Cola vs. Starbucks: Two Iconic Brands, but One Generates Nearly 6 Times More Profit. Which Stock Wins in 2027?",
       "url": "https://finance.yahoo.com/quote/KO",
       "sectorPe": 27.4
     },
@@ -480,8 +480,8 @@
       "dividendYield": 2.52,
       "relStrength": 15.0,
       "volumeRatio": 0.5,
-      "newsScore": 0.1,
-      "newsHeadline": "Procter & Gamble Plans to Return $15 Billion to Shareholders in Fiscal 2027",
+      "newsScore": 0.3,
+      "newsHeadline": "How Much a $500,000 Dividend Growth Portfolio Pays Now, and What It Could Pay in 10 Years",
       "url": "https://finance.yahoo.com/quote/PG",
       "sectorPe": 27.4
     },
@@ -524,8 +524,8 @@
       "dividendYield": 2.67,
       "relStrength": -5.67,
       "volumeRatio": 0.55,
-      "newsScore": 0.1,
-      "newsHeadline": "What Size Portfolio Replaces a $130,000 Salary With Dividends at 67?",
+      "newsScore": -0.0,
+      "newsHeadline": "Here’s How Much You Need in Dividend Stocks to Cover $5,000 or $10,000 in Annual Property Taxes",
       "url": "https://finance.yahoo.com/quote/XOM",
       "sectorPe": 15.9
     },
@@ -568,8 +568,8 @@
       "dividendYield": 3.35,
       "relStrength": -0.77,
       "volumeRatio": 0.53,
-      "newsScore": -0.3,
-      "newsHeadline": "Billionaire Rob Citrone’s Discovery Capital More Than Doubled Its Amazon Stake to $114 Million",
+      "newsScore": -0.2,
+      "newsHeadline": "How Many Shares of Chevron or Exxon Pay $1,000 a Month in Dividends?",
       "url": "https://finance.yahoo.com/quote/CVX",
       "sectorPe": 15.9
     },
@@ -657,7 +657,7 @@
       "relStrength": 5.83,
       "volumeRatio": 0.38,
       "newsScore": 0.2,
-      "newsHeadline": "Immigration Crackdown Is Choking Off the White-Collar Worker Pipeline",
+      "newsHeadline": "Boeing (BA) Is Poised To Win Most Of A Major Long Range Jet Order",
       "url": "https://finance.yahoo.com/quote/BA",
       "sectorPe": 19.1
     }
@@ -704,8 +704,8 @@
       "dividendYield": 2.41,
       "relStrength": -1.86,
       "volumeRatio": 0.54,
-      "newsScore": -1.1,
-      "newsHeadline": "HSBC Identifies Three Potential Catalysts for an S&P 500 Recovery in 2027",
+      "newsScore": -0.7,
+      "newsHeadline": "Does Simpler Bank Plans Change The Bull Case For HSBC Stock?",
       "url": "https://finance.yahoo.com/quote/HSBA.L",
       "sectorPe": 9.6
     },
@@ -888,8 +888,8 @@
       "dividendYield": 2.8,
       "relStrength": -2.73,
       "volumeRatio": 0.6,
-      "newsScore": -0.4,
-      "newsHeadline": "What’s the GDP impact of the UK-EU reset deal?",
+      "newsScore": -0.7,
+      "newsHeadline": "JPMorgan, Barclays Left Failed COP Eyeing ‘Significant’ Opportunities",
       "url": "https://finance.yahoo.com/quote/BARC.L",
       "sectorPe": 9.6
     }
