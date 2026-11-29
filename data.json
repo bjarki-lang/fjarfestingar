@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T04:19:50.406018+00:00",
+  "updated": "2026-11-29T14:41:27.612147+00:00",
   "us": [
     {
       "ticker": "AAPL",
@@ -30,7 +30,7 @@
         355.58,
         358.54
       ],
-      "pe": 39.6,
+      "pe": 39.9,
       "debtEq": 0.84,
       "sector": "Technology",
       "industry": "Consumer Electronics",
@@ -40,10 +40,10 @@
       "dividendYield": 0.3,
       "relStrength": 10.13,
       "volumeRatio": 0.45,
-      "newsScore": -0.1,
-      "newsHeadline": "Apple (AAPL) Faces Trade Secret And Supplier Interference Countersuit",
+      "newsScore": 0.4,
+      "newsHeadline": "Apple Just Closed at a Record High. The 700 Shares a 66-Year-Old Bought 10 Years Ago Are Now Worth $1 Million and Pay Him $252 a Month. Selling It All at Once Would Cost $183,000 in Federal Tax",
       "url": "https://finance.yahoo.com/quote/AAPL",
-      "sectorPe": 27.1
+      "sectorPe": 27.2
     },
     {
       "ticker": "MSFT",
@@ -84,10 +84,10 @@
       "dividendYield": 0.8,
       "relStrength": -1.24,
       "volumeRatio": 0.41,
-      "newsScore": 0.3,
-      "newsHeadline": "Bill Ackman's Microsoft sale hides a surprising $310 bet",
+      "newsScore": 0.1,
+      "newsHeadline": "Musk Calls Cloud Giants ‘Slowpokes.’ What It Means for Amazon, Microsoft and Google.",
       "url": "https://finance.yahoo.com/quote/MSFT",
-      "sectorPe": 27.1
+      "sectorPe": 27.2
     },
     {
       "ticker": "NVDA",
@@ -128,10 +128,10 @@
       "dividendYield": 0.66,
       "relStrength": -24.36,
       "volumeRatio": 0.55,
-      "newsScore": -0.3,
-      "newsHeadline": "4 Dividend Stocks to Buy After Their 2026 Raises, Including 1 That Yields Nearly 17%",
+      "newsScore": 0.7,
+      "newsHeadline": "Is Nvidia a generational buying opportunity — or the AI trade's biggest trap?",
       "url": "https://finance.yahoo.com/quote/NVDA",
-      "sectorPe": 27.1
+      "sectorPe": 27.2
     },
     {
       "ticker": "AMZN",
@@ -172,8 +172,8 @@
       "dividendYield": 0.0,
       "relStrength": 5.58,
       "volumeRatio": 0.5,
-      "newsScore": 0.0,
-      "newsHeadline": "Jeff Bezos Just Gave Away Nearly $200 Million of Amazon Stock. He Once Told Employees ‘Amazon Will Go Bankrupt.’ Here’s What It Costs a 68-Year-Old With 1,000 Shares to Sell Half",
+      "newsScore": 0.2,
+      "newsHeadline": "Musk Calls Cloud Giants ‘Slowpokes.’ What It Means for Amazon, Microsoft and Google.",
       "url": "https://finance.yahoo.com/quote/AMZN",
       "sectorPe": 230.1
     },
@@ -216,8 +216,8 @@
       "dividendYield": 0.0,
       "relStrength": 4.73,
       "volumeRatio": 0.75,
-      "newsScore": 0.1,
-      "newsHeadline": "Billionaire Izzy Englander’s Millennium Cut Its SpaceX Shares 89% to 1.9 Million",
+      "newsScore": 0.3,
+      "newsHeadline": "Musk Calls Cloud Giants ‘Slowpokes.’ What It Means for Amazon, Microsoft and Google.",
       "url": "https://finance.yahoo.com/quote/TSLA",
       "sectorPe": 230.1
     },
@@ -304,8 +304,8 @@
       "dividendYield": 0.73,
       "relStrength": 13.2,
       "volumeRatio": 0.5,
-      "newsScore": -0.0,
-      "newsHeadline": "4 Dividend Stocks to Buy After Their 2026 Raises, Including 1 That Yields Nearly 17%",
+      "newsScore": -0.2,
+      "newsHeadline": "Global Payments (GPN) Stock May Be Undervalued After Its 30% Rise",
       "url": "https://finance.yahoo.com/quote/V",
       "sectorPe": 24.1
     },
@@ -348,8 +348,8 @@
       "dividendYield": 1.95,
       "relStrength": 7.92,
       "volumeRatio": 0.4,
-      "newsScore": 0.4,
-      "newsHeadline": "How Many Shares of Gilead Sciences, Merck or Johnson & Johnson Pay $1,000 a Month in Dividends?",
+      "newsScore": 0.3,
+      "newsHeadline": "5 Best Healthcare Stocks to Buy According to Jim Cramer and Hedge Funds",
       "url": "https://finance.yahoo.com/quote/JNJ",
       "sectorPe": 30.7
     },
@@ -392,8 +392,8 @@
       "dividendYield": 2.64,
       "relStrength": -7.91,
       "volumeRatio": 0.41,
-      "newsScore": 0.4,
-      "newsHeadline": "UnitedHealth Sinks 14% in a Month on a Medicare Advantage Audit Plan. Stephanie Link Calls It “Number One on Sale”",
+      "newsScore": 0.6,
+      "newsHeadline": "5 Best Healthcare Stocks to Buy According to Jim Cramer and Hedge Funds",
       "url": "https://finance.yahoo.com/quote/UNH",
       "sectorPe": 30.7
     },
@@ -470,7 +470,7 @@
         173.23,
         172.86
       ],
-      "pe": 26.1,
+      "pe": 26.0,
       "debtEq": 0.7,
       "sector": "Consumer Defensive",
       "industry": "Household & Personal Products",
@@ -480,8 +480,8 @@
       "dividendYield": 2.52,
       "relStrength": 15.0,
       "volumeRatio": 0.5,
-      "newsScore": -0.1,
-      "newsHeadline": "Why Procter & Gamble (PG) Is Getting Attention Today",
+      "newsScore": 0.1,
+      "newsHeadline": "Procter & Gamble Plans to Return $15 Billion to Shareholders in Fiscal 2027",
       "url": "https://finance.yahoo.com/quote/PG",
       "sectorPe": 27.4
     },
@@ -707,7 +707,7 @@
       "newsScore": -1.1,
       "newsHeadline": "HSBC Identifies Three Potential Catalysts for an S&P 500 Recovery in 2027",
       "url": "https://finance.yahoo.com/quote/HSBA.L",
-      "sectorPe": 9.8
+      "sectorPe": 9.6
     },
     {
       "ticker": "AZN.L",
@@ -740,7 +740,7 @@
         14010.0,
         13964.0
       ],
-      "pe": 26.5,
+      "pe": 26.2,
       "debtEq": 0.66,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
@@ -751,9 +751,9 @@
       "relStrength": 8.79,
       "volumeRatio": 0.56,
       "newsScore": 0.8,
-      "newsHeadline": "3 British Healthcare Stocks With Earnings Growth Up To 43%",
+      "newsHeadline": "hVIVO And 2 Other British Biotech Stocks To Own",
       "url": "https://finance.yahoo.com/quote/AZN.L",
-      "sectorPe": 26.5
+      "sectorPe": 26.2
     },
     {
       "ticker": "SHEL.L",
@@ -878,7 +878,7 @@
         401.5,
         411.05
       ],
-      "pe": 8.6,
+      "pe": 8.2,
       "debtEq": null,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
@@ -888,10 +888,10 @@
       "dividendYield": 2.8,
       "relStrength": -2.73,
       "volumeRatio": 0.6,
-      "newsScore": -0.3,
-      "newsHeadline": "Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027?",
+      "newsScore": -0.4,
+      "newsHeadline": "What’s the GDP impact of the UK-EU reset deal?",
       "url": "https://finance.yahoo.com/quote/BARC.L",
-      "sectorPe": 9.8
+      "sectorPe": 9.6
     }
   ],
   "benchmarks": {
