@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T23:26:38.795248+00:00",
+  "updated": "2026-11-30T04:52:43.334947+00:00",
   "us": [
     {
       "ticker": "AAPL",
@@ -40,8 +40,8 @@
       "dividendYield": 0.3,
       "relStrength": 10.13,
       "volumeRatio": 0.45,
-      "newsScore": 0.5,
-      "newsHeadline": "Apple, Microsoft, and Google share their best Cyber Monday deals",
+      "newsScore": 0.1,
+      "newsHeadline": "SPCX, AAPL, NVDA, VZ, PLTR: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
       "url": "https://finance.yahoo.com/quote/AAPL",
       "sectorPe": 27.1
     },
@@ -84,8 +84,8 @@
       "dividendYield": 0.8,
       "relStrength": -1.24,
       "volumeRatio": 0.41,
-      "newsScore": 0.6,
-      "newsHeadline": "Gene Munster Says AI Stock Owners “Will Be More Than Rewarded a Year From Now”",
+      "newsScore": 0.2,
+      "newsHeadline": "Bill Gates Parted With Most of His Microsoft Shares. Steve Ballmer Kept Most of His Through a 33% Fall, and They Now Pay Him About $3 Million a Day",
       "url": "https://finance.yahoo.com/quote/MSFT",
       "sectorPe": 27.1
     },
@@ -172,8 +172,8 @@
       "dividendYield": 0.0,
       "relStrength": 5.58,
       "volumeRatio": 0.5,
-      "newsScore": 0.6,
-      "newsHeadline": "Amazon owns James Bond, so why does 007 keep leaving Prime Video?",
+      "newsScore": 0.5,
+      "newsHeadline": "Amazon Prepares To Sell Its AI Chips To External Customers – Here’s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins",
       "url": "https://finance.yahoo.com/quote/AMZN",
       "sectorPe": 230.1
     },
@@ -216,8 +216,8 @@
       "dividendYield": 0.0,
       "relStrength": 4.73,
       "volumeRatio": 0.75,
-      "newsScore": 0.1,
-      "newsHeadline": "Dow Jones Futures: Does Market Rally Have Legs? Nvidia CEO Jensen Huang Heads To Congress.",
+      "newsScore": -0.0,
+      "newsHeadline": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.",
       "url": "https://finance.yahoo.com/quote/TSLA",
       "sectorPe": 230.1
     },
@@ -260,8 +260,8 @@
       "dividendYield": 2.04,
       "relStrength": 0.95,
       "volumeRatio": 0.49,
-      "newsScore": 0.3,
-      "newsHeadline": "Here’s How Much You Need in Dividend Stocks to Cover $5,000 or $10,000 in Annual Property Taxes",
+      "newsScore": 0.2,
+      "newsHeadline": "3 Australian Dividend Stocks With Yield Up To 3%",
       "url": "https://finance.yahoo.com/quote/JPM",
       "sectorPe": 24.1
     },
@@ -348,8 +348,8 @@
       "dividendYield": 1.95,
       "relStrength": 7.92,
       "volumeRatio": 0.4,
-      "newsScore": 0.5,
-      "newsHeadline": "$175,000 in These 4 Dividend Stocks Could Pay You Every Month of the Year",
+      "newsScore": 0.2,
+      "newsHeadline": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus",
       "url": "https://finance.yahoo.com/quote/JNJ",
       "sectorPe": 30.7
     },
@@ -392,8 +392,8 @@
       "dividendYield": 2.64,
       "relStrength": -7.91,
       "volumeRatio": 0.41,
-      "newsScore": 0.7,
-      "newsHeadline": "How Many Shares of UnitedHealth, Cigna or CVS Pay $1,000 a Month in Dividends?",
+      "newsScore": 0.6,
+      "newsHeadline": "She Picks a 4-Star Medicare Advantage Plan at 65 for Its Extra Benefits. A $100 Billion CMS Proposal Could Cut CVS Members in 4-Star Plans From 70% to Zero, and After Her First Year, Medigap Insurers Can Turn Her Down",
       "url": "https://finance.yahoo.com/quote/UNH",
       "sectorPe": 30.7
     },
@@ -437,7 +437,7 @@
       "relStrength": 11.95,
       "volumeRatio": 0.46,
       "newsScore": 0.7,
-      "newsHeadline": "Coca-Cola vs. Starbucks: Two Iconic Brands, but One Generates Nearly 6 Times More Profit. Which Stock Wins in 2027?",
+      "newsHeadline": "3 Australian Dividend Stocks With Yield Up To 3%",
       "url": "https://finance.yahoo.com/quote/KO",
       "sectorPe": 27.4
     },
@@ -470,7 +470,7 @@
         173.23,
         172.86
       ],
-      "pe": 26.0,
+      "pe": 26.1,
       "debtEq": 0.7,
       "sector": "Consumer Defensive",
       "industry": "Household & Personal Products",
@@ -524,8 +524,8 @@
       "dividendYield": 2.67,
       "relStrength": -5.67,
       "volumeRatio": 0.55,
-      "newsScore": -0.0,
-      "newsHeadline": "Here’s How Much You Need in Dividend Stocks to Cover $5,000 or $10,000 in Annual Property Taxes",
+      "newsScore": -0.2,
+      "newsHeadline": "3 Australian Dividend Stocks With Yield Up To 3%",
       "url": "https://finance.yahoo.com/quote/XOM",
       "sectorPe": 15.9
     },
@@ -612,8 +612,8 @@
       "dividendYield": 1.16,
       "relStrength": -15.49,
       "volumeRatio": 0.48,
-      "newsScore": 0.6,
-      "newsHeadline": "Caterpillar vs. Corning: Which Industrials Stock Is a Better Buy for 2027?",
+      "newsScore": 0.8,
+      "newsHeadline": "What Could Walmart (WMT) Gain From Adding Joe Creed To Its Board?",
       "url": "https://finance.yahoo.com/quote/CAT",
       "sectorPe": 19.1
     },
@@ -740,7 +740,7 @@
         14010.0,
         13964.0
       ],
-      "pe": 26.2,
+      "pe": 26.5,
       "debtEq": 0.66,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
@@ -753,7 +753,7 @@
       "newsScore": 0.8,
       "newsHeadline": "hVIVO And 2 Other British Biotech Stocks To Own",
       "url": "https://finance.yahoo.com/quote/AZN.L",
-      "sectorPe": 26.2
+      "sectorPe": 26.5
     },
     {
       "ticker": "SHEL.L",
