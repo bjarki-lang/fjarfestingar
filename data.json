@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T14:50:11.855166+00:00",
+  "updated": "2026-12-05T23:34:00.018010+00:00",
   "us": [
     {
       "ticker": "AAPL",
@@ -40,7 +40,7 @@
       "relStrength": 1.34,
       "volumeRatio": 0.77,
       "newsScore": -0.1,
-      "newsHeadline": "Trump Said $365 Billion. TSMC Says Its Arizona Investment Is Still $265 Billion",
+      "newsHeadline": "What Apple Shareholders Got Right",
       "url": "https://finance.yahoo.com/quote/AAPL",
       "sectorPe": 25.6
     },
@@ -82,8 +82,8 @@
       "dividendYield": 0.87,
       "relStrength": -15.1,
       "volumeRatio": 1.0,
-      "newsScore": -0.1,
-      "newsHeadline": "3 Reasons Microsoft Could Be a Millionaire-Maker Stock -- and 1 Reason It Might Not",
+      "newsScore": -0.2,
+      "newsHeadline": "Musk Says AI Won’t Shrink Tesla’s Software Team: Others Say It Will, “but That’s Not True of Us”",
       "url": "https://finance.yahoo.com/quote/MSFT",
       "sectorPe": 25.6
     },
@@ -125,8 +125,8 @@
       "dividendYield": 0.72,
       "relStrength": -22.67,
       "volumeRatio": 0.9,
-      "newsScore": 0.4,
-      "newsHeadline": "Nvidia stock erases most of Jensen Huang return gains as Polymarket exit odds hit 40%",
+      "newsScore": 0.3,
+      "newsHeadline": "A US government stake in Nvidia would cost more than $300 billion: Chart of the Day",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "sectorPe": 25.6
     },
@@ -168,8 +168,8 @@
       "dividendYield": 0.0,
       "relStrength": -1.42,
       "volumeRatio": 0.79,
-      "newsScore": 0.7,
-      "newsHeadline": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
+      "newsScore": -0.2,
+      "newsHeadline": "Jim Cramer: $4,000 in FANG Grew to $82,655 vs. $19,400 in the S&P 500",
       "url": "https://finance.yahoo.com/quote/AMZN",
       "sectorPe": 236.0
     },
@@ -211,8 +211,8 @@
       "dividendYield": 0.0,
       "relStrength": 20.25,
       "volumeRatio": 0.91,
-      "newsScore": 0.4,
-      "newsHeadline": "If You Had Invested $10,000 in Tesla Instead of an S&P 500 ETF, How Much Would You Have Today?",
+      "newsScore": 0.1,
+      "newsHeadline": "Elon Musk Told Tesla Shareholders ‘Money Is So Necessary Today’ but Said 10 Years From Now, Currency in the Conventional Sense ‘Most Likely Will Not’ Be Relevant",
       "url": "https://finance.yahoo.com/quote/TSLA",
       "sectorPe": 236.0
     },
@@ -255,7 +255,7 @@
       "relStrength": -5.01,
       "volumeRatio": 0.91,
       "newsScore": 0.2,
-      "newsHeadline": "Got $10,000? 2 Unstoppable Growth Stocks Building the Artificial Intelligence (AI) Memory Supercycle.",
+      "newsHeadline": "Jobs report shakes up 2027 Fed rate bets",
       "url": "https://finance.yahoo.com/quote/JPM",
       "sectorPe": 24.1
     },
@@ -297,7 +297,7 @@
       "dividendYield": 0.72,
       "relStrength": 2.94,
       "volumeRatio": 0.68,
-      "newsScore": -0.1,
+      "newsScore": 0.1,
       "newsHeadline": "Chainalysis Says Generational Shift Could Add $508 Trillion to Annual Stablecoin Volume by 2035",
       "url": "https://finance.yahoo.com/quote/V",
       "sectorPe": 24.1
@@ -340,8 +340,8 @@
       "dividendYield": 2.0,
       "relStrength": -0.22,
       "volumeRatio": 0.88,
-      "newsScore": 0.1,
-      "newsHeadline": "Out With the Mice, In With the Chips: The Future of Drug Testing Is Here",
+      "newsScore": 0.6,
+      "newsHeadline": "AbbVie Is Up 143% in Five Years. Can It Keep Delivering for Income Investors?",
       "url": "https://finance.yahoo.com/quote/JNJ",
       "sectorPe": 30.7
     },
@@ -383,8 +383,8 @@
       "dividendYield": 2.56,
       "relStrength": -7.71,
       "volumeRatio": 0.77,
-      "newsScore": 0.6,
-      "newsHeadline": "Abbott Laboratories vs. UnitedHealth: Which Healthcare Stock Is a Better Buy for 2027?",
+      "newsScore": 0.7,
+      "newsHeadline": "How Raised Profit Guidance Will Impact UnitedHealth Stock",
       "url": "https://finance.yahoo.com/quote/UNH",
       "sectorPe": 30.7
     },
@@ -426,8 +426,8 @@
       "dividendYield": 2.21,
       "relStrength": 1.32,
       "volumeRatio": 1.03,
-      "newsScore": 0.2,
-      "newsHeadline": "4 Dividend Stocks With Higher Yields Than Coca-Cola",
+      "newsScore": -0.1,
+      "newsHeadline": "3 Dividend Stocks to Double Up Before the End of the Year",
       "url": "https://finance.yahoo.com/quote/KO",
       "sectorPe": 27.4
     },
@@ -513,7 +513,7 @@
       "relStrength": -0.42,
       "volumeRatio": 0.76,
       "newsScore": 0.4,
-      "newsHeadline": "Want $3,700 In Passive Income? Invest $25,000 In Each of These 4 Global Oil Stocks",
+      "newsHeadline": "How Many Shares of Chevron, Exxon or National Fuel Gas Pay $1,000 a Month in Dividends?",
       "url": "https://finance.yahoo.com/quote/XOM",
       "sectorPe": 16.2
     },
@@ -555,8 +555,8 @@
       "dividendYield": 3.35,
       "relStrength": 1.31,
       "volumeRatio": 0.63,
-      "newsScore": -0.7,
-      "newsHeadline": "2 Oil Giants, 2 Different Bets Heading Into 2027. Which One Should You Buy?",
+      "newsScore": -0.5,
+      "newsHeadline": "How Many Shares of Chevron, Exxon or National Fuel Gas Pay $1,000 a Month in Dividends?",
       "url": "https://finance.yahoo.com/quote/CVX",
       "sectorPe": 16.2
     },
@@ -598,8 +598,8 @@
       "dividendYield": 1.11,
       "relStrength": 6.69,
       "volumeRatio": 0.8,
-      "newsScore": -0.5,
-      "newsHeadline": "Why Is Caterpillar (CAT) Making Collision Warning Tech Standard In 2027?",
+      "newsScore": -0.2,
+      "newsHeadline": "The Gates Foundation Trust Has Nearly 59% of Its $29.9 Billion Stock Portfolio in 3 Stocks",
       "url": "https://finance.yahoo.com/quote/CAT",
       "sectorPe": 20.2
     },
@@ -678,7 +678,7 @@
         1292.0,
         1278.2
       ],
-      "pe": 11.1,
+      "pe": 11.2,
       "debtEq": null,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
@@ -688,10 +688,10 @@
       "dividendYield": 2.41,
       "relStrength": -4.39,
       "volumeRatio": 0.57,
-      "newsScore": 0.1,
-      "newsHeadline": "Is HSBC Holdings (LSE:HSBA) Still Undervalued On Capital Returns?",
+      "newsScore": -0.1,
+      "newsHeadline": "Akamai Stock Is Up 20% This Week. HSBC Says It Can Go 50% Higher",
       "url": "https://finance.yahoo.com/quote/HSBA.L",
-      "sectorPe": 9.7
+      "sectorPe": 9.8
     },
     {
       "ticker": "AZN.L",
@@ -869,9 +869,9 @@
       "relStrength": -6.35,
       "volumeRatio": 0.67,
       "newsScore": 0.2,
-      "newsHeadline": "Hormel Foods (HRL) Stock Gets Fair Value Trim As Analysts Debate Margin Recovery",
+      "newsHeadline": "Barclays lists 10 U.S. policy wildcards for 2027",
       "url": "https://finance.yahoo.com/quote/BARC.L",
-      "sectorPe": 9.7
+      "sectorPe": 9.8
     }
   ],
   "benchmarks": {
