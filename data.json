@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T14:48:40.869374+00:00",
+  "updated": "2026-12-06T23:42:42.240144+00:00",
   "us": [
     {
       "ticker": "AAPL",
@@ -39,8 +39,8 @@
       "dividendYield": 0.31,
       "relStrength": 1.34,
       "volumeRatio": 0.77,
-      "newsScore": 0.5,
-      "newsHeadline": "Jim Cramer singles out one stock from Buffett's investing empire",
+      "newsScore": 0.2,
+      "newsHeadline": "Apple vs. ASML: Which Stock Is a Better Buy for 2027?",
       "url": "https://finance.yahoo.com/quote/AAPL",
       "sectorPe": 25.6
     },
@@ -82,8 +82,8 @@
       "dividendYield": 0.87,
       "relStrength": -15.1,
       "volumeRatio": 1.0,
-      "newsScore": -0.3,
-      "newsHeadline": "OpenAI’s CFO Annualized Its Ad Revenue Off “One Day.” That’s a Problem for Microsoft’s Biggest AI Stake",
+      "newsScore": 0.5,
+      "newsHeadline": "Microsoft And 2 Top Undervalued Stocks To Watch",
       "url": "https://finance.yahoo.com/quote/MSFT",
       "sectorPe": 25.6
     },
@@ -125,7 +125,7 @@
       "dividendYield": 0.72,
       "relStrength": -22.67,
       "volumeRatio": 0.9,
-      "newsScore": 0.1,
+      "newsScore": -0.3,
       "newsHeadline": "Jensen Huang's Washington disaster could become Nvidia investors' nightmare",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "sectorPe": 25.6
@@ -169,7 +169,7 @@
       "relStrength": -1.42,
       "volumeRatio": 0.79,
       "newsScore": 0.3,
-      "newsHeadline": "Jeff Bezos Sold Amazon Stock on the Day of Its 2026 High. His Stake Has Lost $26 Billion Since",
+      "newsHeadline": "Alibaba’s Qwen4 Matched Claude Sonnet 5.5 on Accounting at 1/167th of the Cost. Bad News for Anthropic",
       "url": "https://finance.yahoo.com/quote/AMZN",
       "sectorPe": 236.0
     },
@@ -211,8 +211,8 @@
       "dividendYield": 0.0,
       "relStrength": 20.25,
       "volumeRatio": 0.91,
-      "newsScore": -0.1,
-      "newsHeadline": "Jim Chanos Says Uber “Trades at Only 2x Revenues,” About What Waymo Is Worth. That’s a Warning for Tesla",
+      "newsScore": 0.8,
+      "newsHeadline": "Musk Says Anthropic’s Founders Left OpenAI Because They “Didn’t Trust Sam Altman for Good Reason.” Microsoft Backs OpenAI",
       "url": "https://finance.yahoo.com/quote/TSLA",
       "sectorPe": 236.0
     },
@@ -254,8 +254,8 @@
       "dividendYield": 2.08,
       "relStrength": -5.01,
       "volumeRatio": 0.91,
-      "newsScore": 0.2,
-      "newsHeadline": "Jobs report shakes up 2027 Fed rate bets",
+      "newsScore": 0.3,
+      "newsHeadline": "ArcelorMittal (ENXTAM:MT) Stock Sees Modest Fair Value Lift After Q3 Analyst Revisions",
       "url": "https://finance.yahoo.com/quote/JPM",
       "sectorPe": 24.1
     },
@@ -297,8 +297,8 @@
       "dividendYield": 0.72,
       "relStrength": 2.94,
       "volumeRatio": 0.68,
-      "newsScore": 0.4,
-      "newsHeadline": "Visa and ADP Both Raised Their Dividends by Double Digits Heading Into 2027",
+      "newsScore": 0.2,
+      "newsHeadline": "Visa (V): A Payments Compounder Adapting to Stablecoins",
       "url": "https://finance.yahoo.com/quote/V",
       "sectorPe": 24.1
     },
@@ -340,8 +340,8 @@
       "dividendYield": 2.0,
       "relStrength": -0.22,
       "volumeRatio": 0.88,
-      "newsScore": 0.8,
-      "newsHeadline": "10-Year TIPS Now Yield 2.95% Above Inflation, Raising the Bar for Dividend Growth Stocks",
+      "newsScore": 0.6,
+      "newsHeadline": "4 Healthcare Dividend Stocks for the Week Ahead",
       "url": "https://finance.yahoo.com/quote/JNJ",
       "sectorPe": 30.7
     },
@@ -383,8 +383,8 @@
       "dividendYield": 2.56,
       "relStrength": -7.71,
       "volumeRatio": 0.77,
-      "newsScore": 0.7,
-      "newsHeadline": "How Raised Profit Guidance Will Impact UnitedHealth Stock",
+      "newsScore": 0.6,
+      "newsHeadline": "4 Healthcare Dividend Stocks for the Week Ahead",
       "url": "https://finance.yahoo.com/quote/UNH",
       "sectorPe": 30.7
     },
@@ -426,8 +426,8 @@
       "dividendYield": 2.21,
       "relStrength": 1.32,
       "volumeRatio": 1.03,
-      "newsScore": -0.1,
-      "newsHeadline": "Jim Cramer singles out one stock from Buffett's investing empire",
+      "newsScore": 0.0,
+      "newsHeadline": "Warren Buffett Turned $1.3 Billion Into More Than $37 Billion With 1 Stock You Already Know",
       "url": "https://finance.yahoo.com/quote/KO",
       "sectorPe": 27.4
     },
@@ -512,8 +512,8 @@
       "dividendYield": 2.64,
       "relStrength": -0.42,
       "volumeRatio": 0.76,
-      "newsScore": 0.4,
-      "newsHeadline": "How Many Shares of Chevron, Exxon or National Fuel Gas Pay $1,000 a Month in Dividends?",
+      "newsScore": 0.3,
+      "newsHeadline": "How Retirees Can Turn $250,000 Into Passive Income With These 4 Dividend Stocks",
       "url": "https://finance.yahoo.com/quote/XOM",
       "sectorPe": 16.2
     },
@@ -555,8 +555,8 @@
       "dividendYield": 3.35,
       "relStrength": 1.31,
       "volumeRatio": 0.63,
-      "newsScore": -0.2,
-      "newsHeadline": "3 Top Dividend Stocks With Yields Over 3%",
+      "newsScore": 0.2,
+      "newsHeadline": "25% Upside for Chevron? Wells Fargo Thinks So, and Here’s How",
       "url": "https://finance.yahoo.com/quote/CVX",
       "sectorPe": 16.2
     },
@@ -688,8 +688,8 @@
       "dividendYield": 2.41,
       "relStrength": -4.39,
       "volumeRatio": 0.57,
-      "newsScore": 0.5,
-      "newsHeadline": "HSBC Targets Higher Returns as Wealth Growth and Digital Finance Fuel Its Next Chapter",
+      "newsScore": 0.6,
+      "newsHeadline": "Where Will Anthropic's Stock Be in 1 Year? Wall Street's Answer Might Surprise You.",
       "url": "https://finance.yahoo.com/quote/HSBA.L",
       "sectorPe": 9.8
     },
@@ -734,7 +734,7 @@
       "relStrength": 2.52,
       "volumeRatio": 0.59,
       "newsScore": 0.0,
-      "newsHeadline": "AstraZeneca’s Weight-Loss Pill Faces a Tolerability Test in Phase 3",
+      "newsHeadline": "Haleon And 2 British AI Healthcare Stocks To Watch",
       "url": "https://finance.yahoo.com/quote/AZN.L",
       "sectorPe": 27.3
     },
@@ -823,8 +823,8 @@
       "dividendYield": 3.06,
       "relStrength": 1.41,
       "volumeRatio": 0.66,
-      "newsScore": 0.7,
-      "newsHeadline": "Hormel Sank 14% on Its Profit Outlook. Hormel, General Mills and McCormick Now All Yield Over 4%",
+      "newsScore": 1.0,
+      "newsHeadline": "The Toothpaste, Lipstick and Soap in Your Bathroom: $90,000 Across These 3 Beauty and Personal Care Stocks Pays More Than $1,900 a Year",
       "url": "https://finance.yahoo.com/quote/ULVR.L",
       "sectorPe": 13.8
     },
