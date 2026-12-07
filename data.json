@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T23:42:42.240144+00:00",
+  "updated": "2026-12-07T04:57:16.346045+00:00",
   "us": [
     {
       "ticker": "AAPL",
@@ -40,7 +40,7 @@
       "relStrength": 1.34,
       "volumeRatio": 0.77,
       "newsScore": 0.2,
-      "newsHeadline": "Apple vs. ASML: Which Stock Is a Better Buy for 2027?",
+      "newsHeadline": "The Best 3 ETFs to Buy for 2027 That Don't Lean on AI Stocks",
       "url": "https://finance.yahoo.com/quote/AAPL",
       "sectorPe": 25.6
     },
@@ -82,8 +82,8 @@
       "dividendYield": 0.87,
       "relStrength": -15.1,
       "volumeRatio": 1.0,
-      "newsScore": 0.5,
-      "newsHeadline": "Microsoft And 2 Top Undervalued Stocks To Watch",
+      "newsScore": -0.2,
+      "newsHeadline": "Microsoft Just Had Its Worst Week Since 2020. A 68-Year-Old’s 2,200 Shares Fell Below $1 Million on Friday, and the Last Four Falls This Deep All Got Worse Before They Ended",
       "url": "https://finance.yahoo.com/quote/MSFT",
       "sectorPe": 25.6
     },
@@ -125,7 +125,7 @@
       "dividendYield": 0.72,
       "relStrength": -22.67,
       "volumeRatio": 0.9,
-      "newsScore": -0.3,
+      "newsScore": -0.1,
       "newsHeadline": "Jensen Huang's Washington disaster could become Nvidia investors' nightmare",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "sectorPe": 25.6
@@ -168,8 +168,8 @@
       "dividendYield": 0.0,
       "relStrength": -1.42,
       "volumeRatio": 0.79,
-      "newsScore": 0.3,
-      "newsHeadline": "Alibaba’s Qwen4 Matched Claude Sonnet 5.5 on Accounting at 1/167th of the Cost. Bad News for Anthropic",
+      "newsScore": -0.9,
+      "newsHeadline": "‘I Learned Some Bad Lessons From Him,’ Bill Ackman Says of Warren Buffett. Keeping Tech Stocks Out of a $500,000 Portfolio Has Cost About $556,000 Since 2015",
       "url": "https://finance.yahoo.com/quote/AMZN",
       "sectorPe": 236.0
     },
@@ -211,8 +211,8 @@
       "dividendYield": 0.0,
       "relStrength": 20.25,
       "volumeRatio": 0.91,
-      "newsScore": 0.8,
-      "newsHeadline": "Musk Says Anthropic’s Founders Left OpenAI Because They “Didn’t Trust Sam Altman for Good Reason.” Microsoft Backs OpenAI",
+      "newsScore": 0.6,
+      "newsHeadline": "South Korean battery maker LG Energy Solution shuts down global production following a cyberattack",
       "url": "https://finance.yahoo.com/quote/TSLA",
       "sectorPe": 236.0
     },
@@ -254,8 +254,8 @@
       "dividendYield": 2.08,
       "relStrength": -5.01,
       "volumeRatio": 0.91,
-      "newsScore": 0.3,
-      "newsHeadline": "ArcelorMittal (ENXTAM:MT) Stock Sees Modest Fair Value Lift After Q3 Analyst Revisions",
+      "newsScore": 0.4,
+      "newsHeadline": "Alnylam Pharmaceuticals Weighs AMVUTTRA Pricing Options as 340B Changes Loom",
       "url": "https://finance.yahoo.com/quote/JPM",
       "sectorPe": 24.1
     },
@@ -426,8 +426,8 @@
       "dividendYield": 2.21,
       "relStrength": 1.32,
       "volumeRatio": 1.03,
-      "newsScore": 0.0,
-      "newsHeadline": "Warren Buffett Turned $1.3 Billion Into More Than $37 Billion With 1 Stock You Already Know",
+      "newsScore": -0.3,
+      "newsHeadline": "How Pepsi is losing the soda war against Coca-Cola",
       "url": "https://finance.yahoo.com/quote/KO",
       "sectorPe": 27.4
     },
@@ -515,7 +515,7 @@
       "newsScore": 0.3,
       "newsHeadline": "How Retirees Can Turn $250,000 Into Passive Income With These 4 Dividend Stocks",
       "url": "https://finance.yahoo.com/quote/XOM",
-      "sectorPe": 16.2
+      "sectorPe": 16.1
     },
     {
       "ticker": "CVX",
@@ -545,7 +545,7 @@
         212.33,
         212.31
       ],
-      "pe": 15.8,
+      "pe": 15.5,
       "debtEq": 0.17,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
@@ -558,7 +558,7 @@
       "newsScore": 0.2,
       "newsHeadline": "25% Upside for Chevron? Wells Fargo Thinks So, and Here’s How",
       "url": "https://finance.yahoo.com/quote/CVX",
-      "sectorPe": 16.2
+      "sectorPe": 16.1
     },
     {
       "ticker": "CAT",
@@ -642,7 +642,7 @@
       "relStrength": -0.97,
       "volumeRatio": 0.84,
       "newsScore": 0.3,
-      "newsHeadline": "With ULA and Blue Origin Grounded, Can Europe Save Amazon's LEO Satellite Plans?",
+      "newsHeadline": "BAE Systems (LSE:BA.) Lands $6 Billion Pan European CV90 Vehicle Deal",
       "url": "https://finance.yahoo.com/quote/BA",
       "sectorPe": 20.2
     }
@@ -723,7 +723,7 @@
         14350.0,
         14568.0
       ],
-      "pe": 27.3,
+      "pe": 27.6,
       "debtEq": 0.66,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
@@ -733,10 +733,10 @@
       "dividendYield": 1.64,
       "relStrength": 2.52,
       "volumeRatio": 0.59,
-      "newsScore": 0.0,
-      "newsHeadline": "Haleon And 2 British AI Healthcare Stocks To Watch",
+      "newsScore": 0.1,
+      "newsHeadline": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
       "url": "https://finance.yahoo.com/quote/AZN.L",
-      "sectorPe": 27.3
+      "sectorPe": 27.6
     },
     {
       "ticker": "SHEL.L",
