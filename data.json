@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T12:46:15.361467+00:00",
+  "updated": "2026-12-13T07:09:30.890835+00:00",
   "us": [
     {
       "ticker": "AAPL",
@@ -39,8 +39,8 @@
       "dividendYield": 0.32,
       "relStrength": 2.36,
       "volumeRatio": 0.99,
-      "newsScore": 0.0,
-      "newsHeadline": "MarketBeat Week in Review - 12/7 - 12/11",
+      "newsScore": 0.1,
+      "newsHeadline": "An NSA Warning Just Rattled Crypto. 2 Cybersecurity Stocks Poised to Profit From the Fear Heading Into 2027",
       "url": "https://finance.yahoo.com/quote/AAPL",
       "sectorPe": 24.8
     },
@@ -83,7 +83,7 @@
       "relStrength": -8.79,
       "volumeRatio": 0.99,
       "newsScore": 0.2,
-      "newsHeadline": "Jensen Huang Faces Congress, Elon Musk Mocks SPCX-TSLA Merger Collapse, Sundar Pichai Bets On Quantum: Mag 7 Voices This Week",
+      "newsHeadline": "An NSA Warning Just Rattled Crypto. 2 Cybersecurity Stocks Poised to Profit From the Fear Heading Into 2027",
       "url": "https://finance.yahoo.com/quote/MSFT",
       "sectorPe": 24.8
     },
@@ -125,8 +125,8 @@
       "dividendYield": 0.78,
       "relStrength": -16.21,
       "volumeRatio": 0.74,
-      "newsScore": 0.4,
-      "newsHeadline": "Anthropic is winning as cracks emerge in the AI boom",
+      "newsScore": 0.0,
+      "newsHeadline": "These 4 Stocks Have Risen Since the Sell-Off Began. Here's What They Have in Common.",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "sectorPe": 24.8
     },
@@ -168,8 +168,8 @@
       "dividendYield": 0.0,
       "relStrength": 1.3,
       "volumeRatio": 0.85,
-      "newsScore": 0.3,
-      "newsHeadline": "IBM's quantum pitch now comes with a number",
+      "newsScore": 0.7,
+      "newsHeadline": "An NSA Warning Just Rattled Crypto. 2 Cybersecurity Stocks Poised to Profit From the Fear Heading Into 2027",
       "url": "https://finance.yahoo.com/quote/AMZN",
       "sectorPe": 204.1
     },
@@ -211,8 +211,8 @@
       "dividendYield": 0.0,
       "relStrength": -5.22,
       "volumeRatio": 0.89,
-      "newsScore": -0.2,
-      "newsHeadline": "Jensen Huang Faces Congress, Elon Musk Mocks SPCX-TSLA Merger Collapse, Sundar Pichai Bets On Quantum: Mag 7 Voices This Week",
+      "newsScore": -0.1,
+      "newsHeadline": "TSLA Stock Has Tumbled Over 22% This Year — Gary Black Sees It Falling Further: Here's Why",
       "url": "https://finance.yahoo.com/quote/TSLA",
       "sectorPe": 204.1
     },
@@ -297,8 +297,8 @@
       "dividendYield": 0.73,
       "relStrength": 9.09,
       "volumeRatio": 0.93,
-      "newsScore": 0.3,
-      "newsHeadline": "Visa (V) Stock Sees Modest Fair Value Lift After Higher Analyst Targets",
+      "newsScore": 0.5,
+      "newsHeadline": "Bank of America names the ‘Cloud 9 haven’ stocks that are collectively up 23% this year — nearly 8x the S&P 500",
       "url": "https://finance.yahoo.com/quote/V",
       "sectorPe": 23.8
     },
@@ -340,8 +340,8 @@
       "dividendYield": 2.07,
       "relStrength": -1.45,
       "volumeRatio": 0.96,
-      "newsScore": 0.1,
-      "newsHeadline": "Citi survey shows EP market share expectations for medtech players",
+      "newsScore": -0.0,
+      "newsHeadline": "5 Best Corporate Breakup Plays: Upcoming Stock Spinoffs in 2027",
       "url": "https://finance.yahoo.com/quote/JNJ",
       "sectorPe": 29.4
     },
@@ -383,8 +383,8 @@
       "dividendYield": 2.72,
       "relStrength": -8.18,
       "volumeRatio": 0.99,
-      "newsScore": 0.7,
-      "newsHeadline": "Humana Targets $42 in 2028 Earnings as Medicare Advantage Growth Boosts Outlook",
+      "newsScore": 0.2,
+      "newsHeadline": "UnitedHealth Has Slumped Since July: Why Morgan Stanley Still Sees 55% Upside",
       "url": "https://finance.yahoo.com/quote/UNH",
       "sectorPe": 29.4
     },
@@ -426,8 +426,8 @@
       "dividendYield": 2.25,
       "relStrength": 4.12,
       "volumeRatio": 0.74,
-      "newsScore": 0.5,
-      "newsHeadline": "Coca-Cola Stock Hit an All-Time High in November. Is It Too Late to Buy?",
+      "newsScore": -0.1,
+      "newsHeadline": "These 4 Stocks Have Risen Since the Sell-Off Began. Here's What They Have in Common.",
       "url": "https://finance.yahoo.com/quote/KO",
       "sectorPe": 26.9
     },
@@ -469,8 +469,8 @@
       "dividendYield": 2.52,
       "relStrength": 9.92,
       "volumeRatio": 0.93,
-      "newsScore": 0.6,
-      "newsHeadline": "$500,000 in SCHD Pays About $1,230 a Month and Keeps the Shares. An Annuity Pays a 65-Year-Old $3,555 and Leaves Nothing. Here Is What Each Looks Like at 85",
+      "newsScore": 0.3,
+      "newsHeadline": "Is Procter & Gamble (PG) Overvalued Following Its Cloud 9 Haven Label?",
       "url": "https://finance.yahoo.com/quote/PG",
       "sectorPe": 26.9
     },
@@ -512,8 +512,8 @@
       "dividendYield": 2.81,
       "relStrength": -2.66,
       "volumeRatio": 1.39,
-      "newsScore": 0.7,
-      "newsHeadline": "Dell, Nvidia, Chevron, United, GameStop, and More Stocks That Explain Today’s Market",
+      "newsScore": 0.0,
+      "newsHeadline": "Oil Sinks and Exxon Mobil Falls 5%. A 68-Year-Old Who Bought 2,000 Shares the Day the Dow Replaced It With Salesforce Lost $17,000 and Is Still Up $225,000",
       "url": "https://finance.yahoo.com/quote/XOM",
       "sectorPe": 15.1
     },
@@ -555,8 +555,8 @@
       "dividendYield": 3.59,
       "relStrength": -0.57,
       "volumeRatio": 1.4,
-      "newsScore": 0.5,
-      "newsHeadline": "“Today’s Price Has Very Little to Do With Our Capital Plans”, Says Chevron’s CEO. Oil Just Hit Its Lowest Since August",
+      "newsScore": 0.2,
+      "newsHeadline": "Better Dividend Stock for Retirees: PepsiCo vs. Chevron",
       "url": "https://finance.yahoo.com/quote/CVX",
       "sectorPe": 15.1
     },
@@ -823,8 +823,8 @@
       "dividendYield": 3.07,
       "relStrength": 4.12,
       "volumeRatio": 0.73,
-      "newsScore": 0.4,
-      "newsHeadline": "Orci Appoints Urbina As Strategy Head",
+      "newsScore": 0.0,
+      "newsHeadline": "McCormick or Starbucks: Only One Gets My Dividend Dollars for the Next 10 Years",
       "url": "https://finance.yahoo.com/quote/ULVR.L",
       "sectorPe": 13.8
     },
@@ -868,8 +868,8 @@
       "dividendYield": 2.86,
       "relStrength": -7.08,
       "volumeRatio": 1.02,
-      "newsScore": -0.4,
-      "newsHeadline": "Barclays’ $288 Target Says Sandisk’s Selloff Went Too Far",
+      "newsScore": 0.1,
+      "newsHeadline": "115% Upside for Marvell? Barclays Thinks So, and Here’s How",
       "url": "https://finance.yahoo.com/quote/BARC.L",
       "sectorPe": 9.3
     }
