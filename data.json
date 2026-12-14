@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T07:09:30.890835+00:00",
+  "updated": "2026-12-14T02:48:51.211457+00:00",
   "us": [
     {
       "ticker": "AAPL",
@@ -39,8 +39,8 @@
       "dividendYield": 0.32,
       "relStrength": 2.36,
       "volumeRatio": 0.99,
-      "newsScore": 0.1,
-      "newsHeadline": "An NSA Warning Just Rattled Crypto. 2 Cybersecurity Stocks Poised to Profit From the Fear Heading Into 2027",
+      "newsScore": -0.2,
+      "newsHeadline": "Apple vs. Intel: Here's What Revenue Trends Tell Investors About These Tech Giants",
       "url": "https://finance.yahoo.com/quote/AAPL",
       "sectorPe": 24.8
     },
@@ -82,8 +82,8 @@
       "dividendYield": 0.89,
       "relStrength": -8.79,
       "volumeRatio": 0.99,
-      "newsScore": 0.2,
-      "newsHeadline": "An NSA Warning Just Rattled Crypto. 2 Cybersecurity Stocks Poised to Profit From the Fear Heading Into 2027",
+      "newsScore": 0.5,
+      "newsHeadline": "Microsoft Azure Outage Disrupts Cloud Storage, Prompts Flight Cancellations",
       "url": "https://finance.yahoo.com/quote/MSFT",
       "sectorPe": 24.8
     },
@@ -125,8 +125,8 @@
       "dividendYield": 0.78,
       "relStrength": -16.21,
       "volumeRatio": 0.74,
-      "newsScore": 0.0,
-      "newsHeadline": "These 4 Stocks Have Risen Since the Sell-Off Began. Here's What They Have in Common.",
+      "newsScore": -0.3,
+      "newsHeadline": "Nvidia investors may be walking into a dangerous trap",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "sectorPe": 24.8
     },
@@ -168,8 +168,8 @@
       "dividendYield": 0.0,
       "relStrength": 1.3,
       "volumeRatio": 0.85,
-      "newsScore": 0.7,
-      "newsHeadline": "An NSA Warning Just Rattled Crypto. 2 Cybersecurity Stocks Poised to Profit From the Fear Heading Into 2027",
+      "newsScore": 0.1,
+      "newsHeadline": "As the Bank of Nvidia unwinds, Meta and Amazon might shop for neoclouds in 2027: Chart of the Day",
       "url": "https://finance.yahoo.com/quote/AMZN",
       "sectorPe": 204.1
     },
@@ -211,8 +211,8 @@
       "dividendYield": 0.0,
       "relStrength": -5.22,
       "volumeRatio": 0.89,
-      "newsScore": -0.1,
-      "newsHeadline": "TSLA Stock Has Tumbled Over 22% This Year — Gary Black Sees It Falling Further: Here's Why",
+      "newsScore": 0.0,
+      "newsHeadline": "Forget the SpaceX deal. Tesla's real jackpot could be robotaxis and humanoid robots.",
       "url": "https://finance.yahoo.com/quote/TSLA",
       "sectorPe": 204.1
     },
@@ -254,8 +254,8 @@
       "dividendYield": 2.18,
       "relStrength": -4.71,
       "volumeRatio": 1.12,
-      "newsScore": -0.2,
-      "newsHeadline": "Correcties en aanvullingen",
+      "newsScore": 0.3,
+      "newsHeadline": "JPMorgan Is Bullish on Memory Stocks but Starts Pricing in the Downturn",
       "url": "https://finance.yahoo.com/quote/JPM",
       "sectorPe": 23.8
     },
@@ -297,8 +297,8 @@
       "dividendYield": 0.73,
       "relStrength": 9.09,
       "volumeRatio": 0.93,
-      "newsScore": 0.5,
-      "newsHeadline": "Bank of America names the ‘Cloud 9 haven’ stocks that are collectively up 23% this year — nearly 8x the S&P 500",
+      "newsScore": 0.2,
+      "newsHeadline": "Warren Buffett Bought Mastercard 15 Years Ago and Sold All Of It This Year – $5,000 Invested Then is Now Worth This",
       "url": "https://finance.yahoo.com/quote/V",
       "sectorPe": 23.8
     },
@@ -340,8 +340,8 @@
       "dividendYield": 2.07,
       "relStrength": -1.45,
       "volumeRatio": 0.96,
-      "newsScore": -0.0,
-      "newsHeadline": "5 Best Corporate Breakup Plays: Upcoming Stock Spinoffs in 2027",
+      "newsScore": 0.2,
+      "newsHeadline": "A 58-Year-Old Will Buy Dividend Growth Stocks Now for Income at 67. Here’s What $300,000 Could Pay a Month by Then If the Raises Keep Coming",
       "url": "https://finance.yahoo.com/quote/JNJ",
       "sectorPe": 29.4
     },
@@ -383,8 +383,8 @@
       "dividendYield": 2.72,
       "relStrength": -8.18,
       "volumeRatio": 0.99,
-      "newsScore": 0.2,
-      "newsHeadline": "UnitedHealth Has Slumped Since July: Why Morgan Stanley Still Sees 55% Upside",
+      "newsScore": 0.3,
+      "newsHeadline": "Warren Buffett Bought Visa 15 Years Ago and Sold All Of It This Year – $5,000 Invested Then is Now Worth This",
       "url": "https://finance.yahoo.com/quote/UNH",
       "sectorPe": 29.4
     },
@@ -426,8 +426,8 @@
       "dividendYield": 2.25,
       "relStrength": 4.12,
       "volumeRatio": 0.74,
-      "newsScore": -0.1,
-      "newsHeadline": "These 4 Stocks Have Risen Since the Sell-Off Began. Here's What They Have in Common.",
+      "newsScore": 0.3,
+      "newsHeadline": "A 58-Year-Old Will Buy Dividend Growth Stocks Now for Income at 67. Here’s What $300,000 Could Pay a Month by Then If the Raises Keep Coming",
       "url": "https://finance.yahoo.com/quote/KO",
       "sectorPe": 26.9
     },
@@ -469,8 +469,8 @@
       "dividendYield": 2.52,
       "relStrength": 9.92,
       "volumeRatio": 0.93,
-      "newsScore": 0.3,
-      "newsHeadline": "Is Procter & Gamble (PG) Overvalued Following Its Cloud 9 Haven Label?",
+      "newsScore": 0.2,
+      "newsHeadline": "A 58-Year-Old Will Buy Dividend Growth Stocks Now for Income at 67. Here’s What $300,000 Could Pay a Month by Then If the Raises Keep Coming",
       "url": "https://finance.yahoo.com/quote/PG",
       "sectorPe": 26.9
     },
@@ -512,8 +512,8 @@
       "dividendYield": 2.81,
       "relStrength": -2.66,
       "volumeRatio": 1.39,
-      "newsScore": 0.0,
-      "newsHeadline": "Oil Sinks and Exxon Mobil Falls 5%. A 68-Year-Old Who Bought 2,000 Shares the Day the Dow Replaced It With Salesforce Lost $17,000 and Is Still Up $225,000",
+      "newsScore": -0.2,
+      "newsHeadline": "Exxon Hits 1.1 Million Bpd in Guyana, but Its Newest Block Is in Limbo",
       "url": "https://finance.yahoo.com/quote/XOM",
       "sectorPe": 15.1
     },
@@ -555,8 +555,8 @@
       "dividendYield": 3.59,
       "relStrength": -0.57,
       "volumeRatio": 1.4,
-      "newsScore": 0.2,
-      "newsHeadline": "Better Dividend Stock for Retirees: PepsiCo vs. Chevron",
+      "newsScore": -0.1,
+      "newsHeadline": "XOM, CVX, COP Stocks Recover Overnight After Crude’s Sharp Weekly Drop: This Analyst Trims Targets But Keeps Buy Ratings",
       "url": "https://finance.yahoo.com/quote/CVX",
       "sectorPe": 15.1
     },
@@ -598,8 +598,8 @@
       "dividendYield": 1.23,
       "relStrength": -5.51,
       "volumeRatio": 1.03,
-      "newsScore": -0.1,
-      "newsHeadline": "Stocks Are Mixed Despite Crude Oil's Collapse: Stock Market Today",
+      "newsScore": 0.3,
+      "newsHeadline": "The Market Says AI Capex Is “Being Downgraded for Next Year,” per David Rosenberg. That Hits Growth and Nvidia",
       "url": "https://finance.yahoo.com/quote/CAT",
       "sectorPe": 18.6
     },
@@ -642,7 +642,7 @@
       "relStrength": 0.12,
       "volumeRatio": 1.03,
       "newsScore": -0.1,
-      "newsHeadline": "Southwest Is About to Get Its First 737 MAX 7 After Years of Delays. Here's Why That 1 Delivery Matters So Much for Boeing Stock.",
+      "newsHeadline": "SpaceX Flies Its Second NRO Spy-Satellite Mission in Six Days. Government Launch Is a Steady Paycheck",
       "url": "https://finance.yahoo.com/quote/BA",
       "sectorPe": 18.6
     }
@@ -682,7 +682,7 @@
       "debtEq": null,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
-      "marketCap": 208012214272,
+      "marketCap": 207995158528,
       "weekHigh52": 1610.0,
       "weekLow52": 1106.4,
       "dividendYield": 2.53,
@@ -733,8 +733,8 @@
       "dividendYield": 1.66,
       "relStrength": 3.95,
       "volumeRatio": 0.73,
-      "newsScore": 0.3,
-      "newsHeadline": "Top 3 British Healthcare Stocks To Watch In December 2026",
+      "newsScore": 0.6,
+      "newsHeadline": "AstraZeneca’s Latest Drug Deal Could Advance Push Into This High Growth Market",
       "url": "https://finance.yahoo.com/quote/AZN.L",
       "sectorPe": 27.3
     },
@@ -868,8 +868,8 @@
       "dividendYield": 2.86,
       "relStrength": -7.08,
       "volumeRatio": 1.02,
-      "newsScore": 0.1,
-      "newsHeadline": "115% Upside for Marvell? Barclays Thinks So, and Here’s How",
+      "newsScore": 0.0,
+      "newsHeadline": "Barclays (LSE:BARC) Stock Still Looks Reasonable On Earnings",
       "url": "https://finance.yahoo.com/quote/BARC.L",
       "sectorPe": 9.3
     }
