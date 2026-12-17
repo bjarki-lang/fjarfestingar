@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T03:45:46.113887+00:00",
+  "updated": "2026-12-17T12:00:25.861817+00:00",
   "us": [
     {
       "ticker": "AAPL",
@@ -29,7 +29,7 @@
         327.68,
         326.57
       ],
-      "pe": 36.9,
+      "pe": 36.4,
       "debtEq": 0.84,
       "sector": "Technology",
       "industry": "Consumer Electronics",
@@ -39,10 +39,10 @@
       "dividendYield": 0.33,
       "relStrength": -2.21,
       "volumeRatio": 1.32,
-      "newsScore": 0.3,
-      "newsHeadline": "This might be your last chance to buy a Vision Pro — one of Apple's biggest flops",
+      "newsScore": -0.1,
+      "newsHeadline": "Apple stock could be in serious trouble in 2027 as these risks loom",
       "url": "https://finance.yahoo.com/quote/AAPL",
-      "sectorPe": 24.2
+      "sectorPe": 23.9
     },
     {
       "ticker": "MSFT",
@@ -79,13 +79,13 @@
       "marketCap": 3136007700480,
       "weekHigh52": 559.15,
       "weekLow52": 349.2,
-      "dividendYield": 0.92,
+      "dividendYield": 0.93,
       "relStrength": -11.43,
       "volumeRatio": 1.12,
-      "newsScore": 1.0,
-      "newsHeadline": "Cybersecurity experts say don't panic about recent AI announcements",
+      "newsScore": 0.5,
+      "newsHeadline": "NVDA Halts China Shipments: How Much Revenue At Risk?",
       "url": "https://finance.yahoo.com/quote/MSFT",
-      "sectorPe": 24.2
+      "sectorPe": 23.9
     },
     {
       "ticker": "NVDA",
@@ -115,20 +115,20 @@
         119.22,
         123.28
       ],
-      "pe": 13.7,
+      "pe": 13.2,
       "debtEq": 0.15,
       "sector": "Technology",
       "industry": "Semiconductors",
       "marketCap": 2958719975424,
       "weekHigh52": 243.37,
       "weekLow52": 118.25,
-      "dividendYield": 0.84,
+      "dividendYield": 0.81,
       "relStrength": -15.58,
       "volumeRatio": 0.93,
-      "newsScore": -0.2,
-      "newsHeadline": "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery",
+      "newsScore": -0.0,
+      "newsHeadline": "Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck",
       "url": "https://finance.yahoo.com/quote/NVDA",
-      "sectorPe": 24.2
+      "sectorPe": 23.9
     },
     {
       "ticker": "AMZN",
@@ -158,7 +158,7 @@
         250.87,
         250.29
       ],
-      "pe": 19.9,
+      "pe": 20.2,
       "debtEq": 0.5,
       "sector": "Consumer Cyclical",
       "industry": "Internet Retail",
@@ -168,10 +168,10 @@
       "dividendYield": 0.0,
       "relStrength": 2.04,
       "volumeRatio": 1.16,
-      "newsScore": 0.8,
-      "newsHeadline": "NYC Delivery Protection Act poised to license, regulate Amazon delivery drivers",
+      "newsScore": -0.1,
+      "newsHeadline": "Amazon doubles down on threat to move delivery operations out of NYC if Mamdani-backed bill passes",
       "url": "https://finance.yahoo.com/quote/AMZN",
-      "sectorPe": 211.9
+      "sectorPe": 212.1
     },
     {
       "ticker": "TSLA",
@@ -211,10 +211,10 @@
       "dividendYield": 0.0,
       "relStrength": 0.64,
       "volumeRatio": 0.76,
-      "newsScore": -0.2,
+      "newsScore": 0.2,
       "newsHeadline": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
       "url": "https://finance.yahoo.com/quote/TSLA",
-      "sectorPe": 211.9
+      "sectorPe": 212.1
     },
     {
       "ticker": "JPM",
@@ -244,18 +244,18 @@
         290.41,
         292.01
       ],
-      "pe": 12.3,
+      "pe": 12.2,
       "debtEq": null,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
       "marketCap": 775464615936,
       "weekHigh52": 366.5,
       "weekLow52": 279.1,
-      "dividendYield": 2.27,
+      "dividendYield": 2.26,
       "relStrength": -6.51,
       "volumeRatio": 1.35,
-      "newsScore": -0.4,
-      "newsHeadline": "The S&P 500 Is Fighting to Stay Positive for 2026 and Joe Terranova Sees One Source of Selling Pressure Fading",
+      "newsScore": 0.3,
+      "newsHeadline": "AI stocks are sinking. You may own more than you know",
       "url": "https://finance.yahoo.com/quote/JPM",
       "sectorPe": 23.1
     },
@@ -330,20 +330,20 @@
         255.67,
         253.5
       ],
-      "pe": 39.4,
+      "pe": 38.5,
       "debtEq": 0.55,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
       "marketCap": 610253144064,
       "weekHigh52": 290.25,
       "weekLow52": 200.91,
-      "dividendYield": 2.1,
+      "dividendYield": 2.11,
       "relStrength": -3.6,
       "volumeRatio": 1.32,
       "newsScore": 0.4,
       "newsHeadline": "A Couple With $1 Million Can Live Off Dividends or Sell a Little Each Year. Here’s What Each Approach Pays a Month, and Which One Lasts",
       "url": "https://finance.yahoo.com/quote/JNJ",
-      "sectorPe": 29.4
+      "sectorPe": 28.9
     },
     {
       "ticker": "UNH",
@@ -373,20 +373,20 @@
         337.76,
         338.88
       ],
-      "pe": 19.4,
+      "pe": 19.3,
       "debtEq": 0.7,
       "sector": "Healthcare",
       "industry": "Healthcare Plans",
       "marketCap": 303644147712,
       "weekHigh52": 461.62,
       "weekLow52": 255.97,
-      "dividendYield": 2.75,
+      "dividendYield": 2.74,
       "relStrength": -7.48,
       "volumeRatio": 0.85,
-      "newsScore": -0.0,
-      "newsHeadline": "UnitedHealth's 2027 Targets Mark 'Solid' Starting Point, Truist Says",
+      "newsScore": 0.1,
+      "newsHeadline": "UnitedHealth Unveils Major Pharmacy Business Overhaul",
       "url": "https://finance.yahoo.com/quote/UNH",
-      "sectorPe": 29.4
+      "sectorPe": 28.9
     },
     {
       "ticker": "KO",
@@ -423,13 +423,13 @@
       "marketCap": 400679174144,
       "weekHigh52": 100.56,
       "weekLow52": 67.27,
-      "dividendYield": 2.27,
+      "dividendYield": 2.28,
       "relStrength": -0.2,
       "volumeRatio": 0.97,
-      "newsScore": 0.5,
-      "newsHeadline": "A Couple With $1 Million Can Live Off Dividends or Sell a Little Each Year. Here’s What Each Approach Pays a Month, and Which One Lasts",
+      "newsScore": 0.3,
+      "newsHeadline": "What Could Send Coca-Cola Stock Higher?",
       "url": "https://finance.yahoo.com/quote/KO",
-      "sectorPe": 26.7
+      "sectorPe": 26.6
     },
     {
       "ticker": "PG",
@@ -459,7 +459,7 @@
         171.84,
         172.78
       ],
-      "pe": 26.1,
+      "pe": 26.0,
       "debtEq": 0.7,
       "sector": "Consumer Defensive",
       "industry": "Household & Personal Products",
@@ -472,7 +472,7 @@
       "newsScore": 0.1,
       "newsHeadline": "Sector Rotation Alert: 10 Reliable Dividend Stocks Hedge Funds Are Piling Into",
       "url": "https://finance.yahoo.com/quote/PG",
-      "sectorPe": 26.7
+      "sectorPe": 26.6
     },
     {
       "ticker": "XOM",
@@ -503,20 +503,20 @@
         146.63,
         146.9
       ],
-      "pe": 15.6,
+      "pe": 15.1,
       "debtEq": 0.13,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
       "marketCap": 599237787648,
       "weekHigh52": 188.5,
-      "weekLow52": 115.17,
-      "dividendYield": 2.83,
+      "weekLow52": 115.63,
+      "dividendYield": 2.91,
       "relStrength": NaN,
       "volumeRatio": 1.54,
       "newsScore": 0.4,
-      "newsHeadline": "5 Energy Stocks Hedge Funds Are Buying Hand Over Fist Before 2027",
+      "newsHeadline": "Santos, JV Partners Take Final Investment Decision on $13.85 Billion Papua LNG Project",
       "url": "https://finance.yahoo.com/quote/XOM",
-      "sectorPe": 14.9
+      "sectorPe": 14.6
     },
     {
       "ticker": "CVX",
@@ -546,20 +546,20 @@
         191.42,
         192.81
       ],
-      "pe": 14.2,
+      "pe": 14.1,
       "debtEq": 0.17,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
       "marketCap": 376221204480,
       "weekHigh52": 236.48,
       "weekLow52": 147.08,
-      "dividendYield": 3.62,
+      "dividendYield": 3.69,
       "relStrength": -5.06,
       "volumeRatio": 1.3,
       "newsScore": 0.5,
       "newsHeadline": "Chevron (CVX) Gets Texas Approval For 2.7 Gigawatt Power Plant In Permian Basin",
       "url": "https://finance.yahoo.com/quote/CVX",
-      "sectorPe": 14.9
+      "sectorPe": 14.6
     },
     {
       "ticker": "CAT",
@@ -589,20 +589,20 @@
         528.5,
         544.63
       ],
-      "pe": 21.5,
+      "pe": 21.4,
       "debtEq": 2.1,
       "sector": "Industrials",
       "industry": "Farm & Heavy Construction Machinery",
       "marketCap": 249219514368,
       "weekHigh52": 1073.46,
       "weekLow52": 508.11,
-      "dividendYield": 1.23,
+      "dividendYield": 1.2,
       "relStrength": 0.41,
       "volumeRatio": 1.16,
       "newsScore": 0.4,
       "newsHeadline": "Stock Market Today: Dow Snaps Five-Day Slide; Crypto And Homebuilder Plays Stumble",
       "url": "https://finance.yahoo.com/quote/CAT",
-      "sectorPe": 18.6
+      "sectorPe": 18.4
     },
     {
       "ticker": "BA",
@@ -632,7 +632,7 @@
         150.17,
         150.52
       ],
-      "pe": 15.6,
+      "pe": 15.5,
       "debtEq": 7.39,
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
@@ -642,20 +642,19 @@
       "dividendYield": 0.0,
       "relStrength": -3.18,
       "volumeRatio": 1.59,
-      "newsScore": 0.1,
-      "newsHeadline": "Prediction: Here's What a $2,500 Investment in Archer Aviation Will Be Worth in 5 Years Now That It Owns 3 Boeing Businesses",
+      "newsScore": 0.0,
+      "newsHeadline": "Archer Aviation Launches Retail Voting Program After 63% Stock Slide",
       "url": "https://finance.yahoo.com/quote/BA",
-      "sectorPe": 18.6
+      "sectorPe": 18.4
     }
   ],
   "uk": [
     {
       "ticker": "HSBA.L",
       "name": "HSBC HOLDINGS PLC ORD $0.50 (UK",
-      "price": NaN,
-      "chg": NaN,
+      "price": 1165.34,
+      "chg": 0.93,
       "hist": [
-        1347.0,
         1319.8,
         1292.2,
         1280.4,
@@ -677,30 +676,30 @@
         1218.4,
         1215.2,
         1180.2,
-        NaN
+        1154.6,
+        1165.34
       ],
-      "pe": 10.1,
+      "pe": 10.2,
       "debtEq": null,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
-      "marketCap": 197088722944,
+      "marketCap": 198912704512,
       "weekHigh52": 1610.0,
       "weekLow52": 1119.0,
       "dividendYield": 2.61,
-      "relStrength": NaN,
-      "volumeRatio": 1.39,
+      "relStrength": -10.22,
+      "volumeRatio": 0.22,
       "newsScore": -0.1,
       "newsHeadline": "London’s FTSE 100 slides to 3-week low ahead expected BoE hike",
       "url": "https://finance.yahoo.com/quote/HSBA.L",
-      "sectorPe": 8.9
+      "sectorPe": 9.0
     },
     {
       "ticker": "AZN.L",
       "name": "ASTRAZENECA PLC ORD SHS $0.25",
-      "price": NaN,
-      "chg": NaN,
+      "price": 13481.0,
+      "chg": -1.35,
       "hist": [
-        14034.0,
         13802.0,
         13646.0,
         13304.0,
@@ -722,30 +721,30 @@
         14388.0,
         14174.0,
         13928.0,
-        NaN
+        13666.0,
+        13481.0
       ],
-      "pe": 25.9,
+      "pe": 25.6,
       "debtEq": 0.66,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
-      "marketCap": 211949355008,
+      "marketCap": 209080156160,
       "weekHigh52": 15732.0,
       "weekLow52": 9892.0,
       "dividendYield": 1.72,
-      "relStrength": NaN,
-      "volumeRatio": 1.13,
+      "relStrength": -0.85,
+      "volumeRatio": 0.18,
       "newsScore": 0.6,
       "newsHeadline": "Astrazeneca (AZN) Stock Sinks As Market Gains: What You Should Know",
       "url": "https://finance.yahoo.com/quote/AZN.L",
-      "sectorPe": 25.9
+      "sectorPe": 25.6
     },
     {
       "ticker": "SHEL.L",
       "name": "SHELL PLC ORD EUR0.07",
-      "price": NaN,
-      "chg": NaN,
+      "price": 3557.0,
+      "chg": 1.92,
       "hist": [
-        3705.5,
         3673.5,
         3595.5,
         3574.5,
@@ -767,30 +766,30 @@
         3591.5,
         3594.5,
         3509.0,
-        NaN
+        3490.0,
+        3557.0
       ],
-      "pe": 8.1,
+      "pe": 8.3,
       "debtEq": 0.38,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
-      "marketCap": 195746004992,
+      "marketCap": 199427309568,
       "weekHigh52": 4110.0,
       "weekLow52": 2553.77,
       "dividendYield": 3.43,
-      "relStrength": NaN,
-      "volumeRatio": 1.64,
+      "relStrength": -1.69,
+      "volumeRatio": 0.19,
       "newsScore": -0.1,
       "newsHeadline": "Shell (SHEL) Loses 7.6% in 4 Weeks, Here's Why a Trend Reversal May be Around the Corner",
       "url": "https://finance.yahoo.com/quote/SHEL.L",
-      "sectorPe": 8.1
+      "sectorPe": 8.3
     },
     {
       "ticker": "ULVR.L",
       "name": "UNILEVER PLC ORD 3.5P",
-      "price": NaN,
-      "chg": NaN,
+      "price": 4994.0,
+      "chg": -1.42,
       "hist": [
-        5048.0,
         4955.5,
         4892.5,
         4784.0,
@@ -812,30 +811,30 @@
         5098.0,
         5132.0,
         5091.0,
-        NaN
+        5066.0,
+        4994.0
       ],
-      "pe": 13.7,
+      "pe": 13.5,
       "debtEq": 1.75,
       "sector": "Consumer Defensive",
       "industry": "Household & Personal Products",
-      "marketCap": 109089611776,
+      "marketCap": 107539185664,
       "weekHigh52": 5542.11,
       "weekLow52": 3644.0,
       "dividendYield": 3.07,
-      "relStrength": NaN,
-      "volumeRatio": 0.62,
+      "relStrength": 2.26,
+      "volumeRatio": 0.08,
       "newsScore": -0.1,
       "newsHeadline": "Nexstar Media or McCormick: Only One Gets My Dividend Dollars for the Next 20 Years",
       "url": "https://finance.yahoo.com/quote/ULVR.L",
-      "sectorPe": 13.7
+      "sectorPe": 13.5
     },
     {
       "ticker": "BARC.L",
       "name": "BARCLAYS PLC ORD 25P",
-      "price": NaN,
-      "chg": NaN,
+      "price": 388.6,
+      "chg": 1.46,
       "hist": [
-        427.9,
         416.9,
         411.1,
         410.95,
@@ -857,26 +856,27 @@
         402.2,
         400.7,
         385.9,
-        NaN
+        383.0,
+        388.6
       ],
-      "pe": 7.7,
+      "pe": 7.8,
       "debtEq": null,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
-      "marketCap": 50623373312,
+      "marketCap": 51363561472,
       "weekHigh52": 538.3,
       "weekLow52": 361.35,
       "dividendYield": 2.98,
-      "relStrength": NaN,
-      "volumeRatio": 1.38,
+      "relStrength": -5.31,
+      "volumeRatio": 0.18,
       "newsScore": 0.6,
-      "newsHeadline": "Procore (PCOR) Stock Gets Fair Value Bump As Analysts Lift 2027 Views",
+      "newsHeadline": "The Zacks Analyst Blog Highlights Barclays, UBS Group, ING Group, Banco Santander and Deutsche Bank",
       "url": "https://finance.yahoo.com/quote/BARC.L",
-      "sectorPe": 8.9
+      "sectorPe": 9.0
     }
   ],
   "benchmarks": {
     "us": -4.99,
-    "uk": -3.54
+    "uk": -1.48
   }
 }
