@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T16:11:07.451776+00:00",
+  "updated": "2026-12-19T20:40:25.967280+00:00",
   "us": [
     {
       "ticker": "AAPL",
@@ -39,8 +39,8 @@
       "dividendYield": 0.33,
       "relStrength": -5.03,
       "volumeRatio": 3.31,
-      "newsScore": -0.2,
-      "newsHeadline": "Apple Is “Doing Nothing in AI” and Still Led Big Tech This Year. Microsoft’s Capex Has Some Explaining to Do",
+      "newsScore": -0.0,
+      "newsHeadline": "Apple Is in the Magnificent Seven and Michael Hartnett's \"Cloud 9.\" Which One Is It Really?",
       "url": "https://finance.yahoo.com/quote/AAPL",
       "sectorPe": 25.0
     },
@@ -82,8 +82,8 @@
       "dividendYield": 0.89,
       "relStrength": -11.01,
       "volumeRatio": 2.2,
-      "newsScore": -0.2,
-      "newsHeadline": "Apple Is “Doing Nothing in AI” and Still Led Big Tech This Year. Microsoft’s Capex Has Some Explaining to Do",
+      "newsScore": 0.0,
+      "newsHeadline": "Satya Nadella Sold Half His Microsoft Stock for $285 Million in 2021, Weeks Before Washington’s 7% Capital Gains Tax. A 66-Year-Old With 2,500 Shares Can Sell Half and Owe the State $0",
       "url": "https://finance.yahoo.com/quote/MSFT",
       "sectorPe": 25.0
     },
@@ -125,8 +125,8 @@
       "dividendYield": 0.73,
       "relStrength": -4.86,
       "volumeRatio": 1.14,
-      "newsScore": 0.1,
-      "newsHeadline": "Oracle Is Down by 50% This Year, but Now Might Be the Best Time to Buy",
+      "newsScore": 0.6,
+      "newsHeadline": "CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy More?",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "sectorPe": 25.0
     },
@@ -168,8 +168,8 @@
       "dividendYield": 0.0,
       "relStrength": 0.97,
       "volumeRatio": 2.06,
-      "newsScore": 0.4,
-      "newsHeadline": "AI Is “Driving a Third of the Growth of the Economy,” per Rick Rieder. A Capex Pause Hits Everyone",
+      "newsScore": 0.1,
+      "newsHeadline": "Amazon.com (AMZN) Joined The White House Super Intelligence Accord",
       "url": "https://finance.yahoo.com/quote/AMZN",
       "sectorPe": 229.2
     },
@@ -211,8 +211,8 @@
       "dividendYield": 0.0,
       "relStrength": 3.3,
       "volumeRatio": 1.59,
-      "newsScore": 0.4,
-      "newsHeadline": "Elon Musk’s SpaceX stock giveaway just hit a new twist",
+      "newsScore": -0.0,
+      "newsHeadline": "Bill Ackman Owns 30 Million Uber Shares. Jim Cramer Says Avoid the Stock as Waymo and Tesla Robotaxis Close In",
       "url": "https://finance.yahoo.com/quote/TSLA",
       "sectorPe": 229.2
     },
@@ -254,8 +254,8 @@
       "dividendYield": 2.19,
       "relStrength": -6.74,
       "volumeRatio": 1.71,
-      "newsScore": -0.2,
-      "newsHeadline": "AeroVironment Is Down Two-Thirds From Its January High. JPMorgan Still Sees $185",
+      "newsScore": -0.4,
+      "newsHeadline": "Banks Face “a Massive Capex Cycle” for a Post-Quantum World, per Josh Brown. That’s Bad News for JPMorgan",
       "url": "https://finance.yahoo.com/quote/JPM",
       "sectorPe": 23.7
     },
@@ -340,8 +340,8 @@
       "dividendYield": 2.12,
       "relStrength": -6.15,
       "volumeRatio": 1.95,
-      "newsScore": 0.3,
-      "newsHeadline": "Retirees Can Lock In $52,000 a Year From $1 Million in 30-Year Treasuries. Here’s What Dividend Stocks Pay by 2056",
+      "newsScore": 0.1,
+      "newsHeadline": "Why Is Johnson & Johnson (JNJ) Backing $285 Million In Biologics And Robotics?",
       "url": "https://finance.yahoo.com/quote/JNJ",
       "sectorPe": 29.1
     },
@@ -384,7 +384,7 @@
       "relStrength": 4.01,
       "volumeRatio": 1.11,
       "newsScore": 0.2,
-      "newsHeadline": "UnitedHealth Sees 2027 EPS Above $23.50 as It Plans to Shrink Membership",
+      "newsHeadline": "How Many Shares of CVS, Cigna or UnitedHealth Pay $1,000 a Month in Dividends?",
       "url": "https://finance.yahoo.com/quote/UNH",
       "sectorPe": 29.1
     },
@@ -426,8 +426,8 @@
       "dividendYield": 2.28,
       "relStrength": -4.03,
       "volumeRatio": 1.99,
-      "newsScore": 0.1,
-      "newsHeadline": "Retirees Can Lock In $52,000 a Year From $1 Million in 30-Year Treasuries. Here’s What Dividend Stocks Pay by 2056",
+      "newsScore": 0.2,
+      "newsHeadline": "Coca-Cola Stock Has Survived Every Crash Since 1919. Here's How It Held Up in the Last 3.",
       "url": "https://finance.yahoo.com/quote/KO",
       "sectorPe": 26.6
     },
@@ -469,8 +469,8 @@
       "dividendYield": 2.53,
       "relStrength": 2.08,
       "volumeRatio": 2.92,
-      "newsScore": 0.4,
-      "newsHeadline": "Retirees Can Lock In $52,000 a Year From $1 Million in 30-Year Treasuries. Here’s What Dividend Stocks Pay by 2056",
+      "newsScore": 0.7,
+      "newsHeadline": "Their House Is Paid Off and Two Pensions Cover the Bills. A $350,000 Dividend Portfolio Is Their Travel Fund",
       "url": "https://finance.yahoo.com/quote/PG",
       "sectorPe": 26.6
     },
@@ -512,8 +512,8 @@
       "dividendYield": 2.85,
       "relStrength": -4.66,
       "volumeRatio": 2.61,
-      "newsScore": 0.1,
-      "newsHeadline": "Retirees Can Lock In $52,000 a Year From $1 Million in 30-Year Treasuries. Here’s What Dividend Stocks Pay by 2056",
+      "newsScore": 0.3,
+      "newsHeadline": "Iraq clears preliminary Chevron, Exxon oilfield deals tied to oil prices - report",
       "url": "https://finance.yahoo.com/quote/XOM",
       "sectorPe": 15.1
     },
@@ -556,8 +556,8 @@
       "dividendYield": 3.62,
       "relStrength": NaN,
       "volumeRatio": 2.7,
-      "newsScore": 0.0,
-      "newsHeadline": "Goldman Likes “Heavy Assets, Low Obsolescence” Stocks AI Can’t Disrupt. Caterpillar and Exxon Fit the Bill",
+      "newsScore": 0.5,
+      "newsHeadline": "Berkshire Hathaway Collects $600 Million a Year in Chevron Dividends. Retirees Can Build the Same Paycheck With $300,000",
       "url": "https://finance.yahoo.com/quote/CVX",
       "sectorPe": 15.1
     },
@@ -643,7 +643,7 @@
       "relStrength": -4.35,
       "volumeRatio": 1.75,
       "newsScore": 0.3,
-      "newsHeadline": "Can Boeing Stock Recover From Its Latest Setback?",
+      "newsHeadline": "Boeing and Airbus Can’t Build Planes Without These Dividend Growers. Retirees Should Look at Them for 2027",
       "url": "https://finance.yahoo.com/quote/BA",
       "sectorPe": 19.0
     }
@@ -724,7 +724,7 @@
         13712.0,
         13652.0
       ],
-      "pe": 25.9,
+      "pe": 26.0,
       "debtEq": 0.66,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
@@ -737,7 +737,7 @@
       "newsScore": 0.2,
       "newsHeadline": "MLYS Stock Hits Fresh 52-Week Lows Ahead Of FDA Decision On Hypertension Drug: Retail Pins Selloff To Rival AstraZeneca Drug’s Soft Launch",
       "url": "https://finance.yahoo.com/quote/AZN.L",
-      "sectorPe": 25.9
+      "sectorPe": 26.0
     },
     {
       "ticker": "SHEL.L",
@@ -779,7 +779,7 @@
       "dividendYield": 3.36,
       "relStrength": 0.66,
       "volumeRatio": 2.9,
-      "newsScore": 0.1,
+      "newsScore": 0.2,
       "newsHeadline": "Shell (LSE:SHEL) Could Be 15% Below Fair Value As Buybacks Continue",
       "url": "https://finance.yahoo.com/quote/SHEL.L",
       "sectorPe": 8.5
