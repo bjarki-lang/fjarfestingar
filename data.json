@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T11:18:42.428448+00:00",
+  "updated": "2026-12-20T16:27:48.815847+00:00",
   "us": [
     {
       "ticker": "AAPL",
@@ -39,8 +39,8 @@
       "dividendYield": 0.33,
       "relStrength": -5.03,
       "volumeRatio": 3.31,
-      "newsScore": 0.3,
-      "newsHeadline": "Own one of these iPhones? Claim your share of Apple's $250M",
+      "newsScore": 0.2,
+      "newsHeadline": "Opinion: AI Will Be “15 to 20 Percent” of Apple Services, per Dan Ives. Time to Buy?",
       "url": "https://finance.yahoo.com/quote/AAPL",
       "sectorPe": 25.0
     },
@@ -82,8 +82,8 @@
       "dividendYield": 0.89,
       "relStrength": -11.01,
       "volumeRatio": 2.2,
-      "newsScore": 0.1,
-      "newsHeadline": "Investors need to stop chasing the next hot stock in 2027",
+      "newsScore": 0.6,
+      "newsHeadline": "63% of Businesses Expect Anthropic to Take the Biggest Share of New AI Spend. That’s Great News for Amazon",
       "url": "https://finance.yahoo.com/quote/MSFT",
       "sectorPe": 25.0
     },
@@ -125,8 +125,8 @@
       "dividendYield": 0.73,
       "relStrength": -4.86,
       "volumeRatio": 1.14,
-      "newsScore": -0.1,
-      "newsHeadline": "Export controls are the new hottest issue in AI: What to watch this week",
+      "newsScore": 0.1,
+      "newsHeadline": "Senate passes chip export control legislation, sends package to House",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "sectorPe": 25.0
     },
@@ -168,10 +168,10 @@
       "dividendYield": 0.0,
       "relStrength": 0.97,
       "volumeRatio": 2.06,
-      "newsScore": 0.1,
-      "newsHeadline": "SpaceX Tried to Buy Tesla and Failed. Jeff Bezos Has a Better Idea for Amazon and Blue Origin.",
+      "newsScore": 0.3,
+      "newsHeadline": "Amazon and Google Now Own About $575 Billion of Anthropic Stock",
       "url": "https://finance.yahoo.com/quote/AMZN",
-      "sectorPe": 229.2
+      "sectorPe": 217.7
     },
     {
       "ticker": "TSLA",
@@ -201,7 +201,7 @@
         376.03,
         393.33
       ],
-      "pe": 437.0,
+      "pe": 414.0,
       "debtEq": 0.18,
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
@@ -211,10 +211,10 @@
       "dividendYield": 0.0,
       "relStrength": 3.3,
       "volumeRatio": 1.59,
-      "newsScore": 0.0,
-      "newsHeadline": "SpaceX Tried to Buy Tesla and Failed. Jeff Bezos Has a Better Idea for Amazon and Blue Origin.",
+      "newsScore": 1.0,
+      "newsHeadline": "Why Sunrun (RUN) Fell 58% Even As Profit Rose",
       "url": "https://finance.yahoo.com/quote/TSLA",
-      "sectorPe": 229.2
+      "sectorPe": 217.7
     },
     {
       "ticker": "JPM",
@@ -254,10 +254,10 @@
       "dividendYield": 2.19,
       "relStrength": -6.74,
       "volumeRatio": 1.71,
-      "newsScore": -0.3,
-      "newsHeadline": "Amarin (AMRN) Stock Fair Value Falls After JPMorgan Turns More Cautious",
+      "newsScore": -0.0,
+      "newsHeadline": "Goldman Sachs Has Raised Its Dividend Over 7-Fold in 10 Years. Here’s What $100,000 Pays Retirees Now",
       "url": "https://finance.yahoo.com/quote/JPM",
-      "sectorPe": 23.7
+      "sectorPe": 23.5
     },
     {
       "ticker": "V",
@@ -287,7 +287,7 @@
         423.64,
         428.21
       ],
-      "pe": 34.8,
+      "pe": 34.4,
       "debtEq": 0.64,
       "sector": "Financial Services",
       "industry": "Credit Services",
@@ -297,10 +297,10 @@
       "dividendYield": 0.74,
       "relStrength": 4.7,
       "volumeRatio": 2.05,
-      "newsScore": 0.1,
-      "newsHeadline": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+      "newsScore": 0.2,
+      "newsHeadline": "Visa (V) Could Be 76% Overvalued Following Governance Pressure",
       "url": "https://finance.yahoo.com/quote/V",
-      "sectorPe": 23.7
+      "sectorPe": 23.5
     },
     {
       "ticker": "JNJ",
@@ -340,8 +340,8 @@
       "dividendYield": 2.12,
       "relStrength": -6.15,
       "volumeRatio": 1.95,
-      "newsScore": 0.1,
-      "newsHeadline": "Why Is Johnson & Johnson (JNJ) Backing $285 Million In Biologics And Robotics?",
+      "newsScore": 0.2,
+      "newsHeadline": "At 80, She Never Wants to Sell a Share Again. How a $600,000 Portfolio Built Only for Income Covers Her Bills",
       "url": "https://finance.yahoo.com/quote/JNJ",
       "sectorPe": 29.1
     },
@@ -427,7 +427,7 @@
       "relStrength": -4.03,
       "volumeRatio": 1.99,
       "newsScore": 0.1,
-      "newsHeadline": "3 Dividend Stocks to Buy in December and Hold Forever",
+      "newsHeadline": "Prediction: Nike Will Get Removed From the Dow in 2027. Here Are 3 Stocks That Could Replace It.",
       "url": "https://finance.yahoo.com/quote/KO",
       "sectorPe": 26.6
     },
@@ -469,8 +469,8 @@
       "dividendYield": 2.53,
       "relStrength": 2.08,
       "volumeRatio": 2.92,
-      "newsScore": 0.5,
-      "newsHeadline": "This Dividend King Has Raised Its Payout Every Year Since 1956. Here's Why It's Still Worth Owning.",
+      "newsScore": 0.6,
+      "newsHeadline": "How Many Shares of Procter & Gamble, Clorox or Kimberly-Clark Pay $1,000 a Month in Dividends?",
       "url": "https://finance.yahoo.com/quote/PG",
       "sectorPe": 26.6
     },
@@ -556,8 +556,8 @@
       "dividendYield": 3.62,
       "relStrength": NaN,
       "volumeRatio": 2.7,
-      "newsScore": 0.3,
-      "newsHeadline": "Chevron (CVX) Signs Iraq Oilfield Deal Covering Three Major Southern Fields",
+      "newsScore": -0.2,
+      "newsHeadline": "Iraq Clears Preliminary Oilfield Deals for Exxon and Chevron Tied to Oil Prices. With Crude Sliding, That Cuts Both Ways",
       "url": "https://finance.yahoo.com/quote/CVX",
       "sectorPe": 15.1
     },
@@ -642,8 +642,8 @@
       "dividendYield": 0.0,
       "relStrength": -4.35,
       "volumeRatio": 1.75,
-      "newsScore": 0.2,
-      "newsHeadline": "What Could Boeing (BA) Gain From Its 20 Freighter Order?",
+      "newsScore": 0.1,
+      "newsHeadline": "Boeing Trades Within a Few Dollars of Its 52-Week Low With a $745 Billion Backlog. Here's the Price That Would Get Me to Buy.",
       "url": "https://finance.yahoo.com/quote/BA",
       "sectorPe": 19.0
     }
@@ -683,14 +683,14 @@
       "debtEq": null,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
-      "marketCap": 203453792256,
+      "marketCap": 203440078848,
       "weekHigh52": 1610.0,
       "weekLow52": 1119.0,
       "dividendYield": 2.62,
       "relStrength": -9.02,
       "volumeRatio": 2.25,
-      "newsScore": 0.3,
-      "newsHeadline": "Citi and HSBC See Record Winning Streak for European Stocks",
+      "newsScore": 0.4,
+      "newsHeadline": "HSBC Sees Few Near-Term Drivers for a Sustained Recovery in Equity Market Sentiment",
       "url": "https://finance.yahoo.com/quote/HSBA.L",
       "sectorPe": 9.2
     },
@@ -724,7 +724,7 @@
         13712.0,
         13652.0
       ],
-      "pe": 26.0,
+      "pe": 25.9,
       "debtEq": 0.66,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
@@ -737,7 +737,7 @@
       "newsScore": 0.2,
       "newsHeadline": "MLYS Stock Hits Fresh 52-Week Lows Ahead Of FDA Decision On Hypertension Drug: Retail Pins Selloff To Rival AstraZeneca Drug’s Soft Launch",
       "url": "https://finance.yahoo.com/quote/AZN.L",
-      "sectorPe": 26.0
+      "sectorPe": 25.9
     },
     {
       "ticker": "SHEL.L",
