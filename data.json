@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T02:40:11.348897+00:00",
+  "updated": "2026-12-20T11:18:42.428448+00:00",
   "us": [
     {
       "ticker": "AAPL",
@@ -39,8 +39,8 @@
       "dividendYield": 0.33,
       "relStrength": -5.03,
       "volumeRatio": 3.31,
-      "newsScore": -0.0,
-      "newsHeadline": "Apple Is in the Magnificent Seven and Michael Hartnett's \"Cloud 9.\" Which One Is It Really?",
+      "newsScore": 0.3,
+      "newsHeadline": "Own one of these iPhones? Claim your share of Apple's $250M",
       "url": "https://finance.yahoo.com/quote/AAPL",
       "sectorPe": 25.0
     },
@@ -82,8 +82,8 @@
       "dividendYield": 0.89,
       "relStrength": -11.01,
       "volumeRatio": 2.2,
-      "newsScore": 0.0,
-      "newsHeadline": "IREN Is Down 80% From Its June High. What Will It Take to Get Back to $70?",
+      "newsScore": 0.1,
+      "newsHeadline": "Investors need to stop chasing the next hot stock in 2027",
       "url": "https://finance.yahoo.com/quote/MSFT",
       "sectorPe": 25.0
     },
@@ -125,8 +125,8 @@
       "dividendYield": 0.73,
       "relStrength": -4.86,
       "volumeRatio": 1.14,
-      "newsScore": 0.6,
-      "newsHeadline": "My Top 5 ETFs for 2027, Ranked. This Year's Biggest Winner Comes in Last.",
+      "newsScore": -0.1,
+      "newsHeadline": "Export controls are the new hottest issue in AI: What to watch this week",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "sectorPe": 25.0
     },
@@ -169,7 +169,7 @@
       "relStrength": 0.97,
       "volumeRatio": 2.06,
       "newsScore": 0.1,
-      "newsHeadline": "Amazon Could Be the Catalyst Vistra Stock Needs",
+      "newsHeadline": "SpaceX Tried to Buy Tesla and Failed. Jeff Bezos Has a Better Idea for Amazon and Blue Origin.",
       "url": "https://finance.yahoo.com/quote/AMZN",
       "sectorPe": 229.2
     },
@@ -212,7 +212,7 @@
       "relStrength": 3.3,
       "volumeRatio": 1.59,
       "newsScore": 0.0,
-      "newsHeadline": "Micron Says One Humanoid Could Need Over 100GB of DRAM. Robot Fleets Would Compete With AI Servers for Its Wafers",
+      "newsHeadline": "SpaceX Tried to Buy Tesla and Failed. Jeff Bezos Has a Better Idea for Amazon and Blue Origin.",
       "url": "https://finance.yahoo.com/quote/TSLA",
       "sectorPe": 229.2
     },
@@ -254,8 +254,8 @@
       "dividendYield": 2.19,
       "relStrength": -6.74,
       "volumeRatio": 1.71,
-      "newsScore": -0.4,
-      "newsHeadline": "Wall Street bets on Chinese stock market recovery after bruising 2026 selloff",
+      "newsScore": -0.3,
+      "newsHeadline": "Amarin (AMRN) Stock Fair Value Falls After JPMorgan Turns More Cautious",
       "url": "https://finance.yahoo.com/quote/JPM",
       "sectorPe": 23.7
     },
@@ -426,8 +426,8 @@
       "dividendYield": 2.28,
       "relStrength": -4.03,
       "volumeRatio": 1.99,
-      "newsScore": 0.2,
-      "newsHeadline": "Coca-Cola (KO) Could Be 6% Undervalued On Nordic Bottling Realignment",
+      "newsScore": 0.1,
+      "newsHeadline": "3 Dividend Stocks to Buy in December and Hold Forever",
       "url": "https://finance.yahoo.com/quote/KO",
       "sectorPe": 26.6
     },
@@ -469,8 +469,8 @@
       "dividendYield": 2.53,
       "relStrength": 2.08,
       "volumeRatio": 2.92,
-      "newsScore": 0.7,
-      "newsHeadline": "Their House Is Paid Off and Two Pensions Cover the Bills. A $350,000 Dividend Portfolio Is Their Travel Fund",
+      "newsScore": 0.5,
+      "newsHeadline": "This Dividend King Has Raised Its Payout Every Year Since 1956. Here's Why It's Still Worth Owning.",
       "url": "https://finance.yahoo.com/quote/PG",
       "sectorPe": 26.6
     },
@@ -556,8 +556,8 @@
       "dividendYield": 3.62,
       "relStrength": NaN,
       "volumeRatio": 2.7,
-      "newsScore": 0.5,
-      "newsHeadline": "Berkshire Hathaway Collects $600 Million a Year in Chevron Dividends. Retirees Can Build the Same Paycheck With $300,000",
+      "newsScore": 0.3,
+      "newsHeadline": "Chevron (CVX) Signs Iraq Oilfield Deal Covering Three Major Southern Fields",
       "url": "https://finance.yahoo.com/quote/CVX",
       "sectorPe": 15.1
     },
@@ -599,8 +599,8 @@
       "dividendYield": 1.14,
       "relStrength": 4.53,
       "volumeRatio": 1.75,
-      "newsScore": -0.0,
-      "newsHeadline": "Archrock: 3 Key Takeaways for Long-Term Investors",
+      "newsScore": -0.1,
+      "newsHeadline": "Investors need to stop chasing the next hot stock in 2027",
       "url": "https://finance.yahoo.com/quote/CAT",
       "sectorPe": 19.0
     },
@@ -642,8 +642,8 @@
       "dividendYield": 0.0,
       "relStrength": -4.35,
       "volumeRatio": 1.75,
-      "newsScore": 0.0,
-      "newsHeadline": "Is Boeing (BA) Cheap After The New 777X Engine Setback?",
+      "newsScore": 0.2,
+      "newsHeadline": "What Could Boeing (BA) Gain From Its 20 Freighter Order?",
       "url": "https://finance.yahoo.com/quote/BA",
       "sectorPe": 19.0
     }
