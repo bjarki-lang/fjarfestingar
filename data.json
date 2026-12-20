@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T20:40:25.967280+00:00",
+  "updated": "2026-12-20T02:40:11.348897+00:00",
   "us": [
     {
       "ticker": "AAPL",
@@ -83,7 +83,7 @@
       "relStrength": -11.01,
       "volumeRatio": 2.2,
       "newsScore": 0.0,
-      "newsHeadline": "Satya Nadella Sold Half His Microsoft Stock for $285 Million in 2021, Weeks Before Washington’s 7% Capital Gains Tax. A 66-Year-Old With 2,500 Shares Can Sell Half and Owe the State $0",
+      "newsHeadline": "IREN Is Down 80% From Its June High. What Will It Take to Get Back to $70?",
       "url": "https://finance.yahoo.com/quote/MSFT",
       "sectorPe": 25.0
     },
@@ -126,7 +126,7 @@
       "relStrength": -4.86,
       "volumeRatio": 1.14,
       "newsScore": 0.6,
-      "newsHeadline": "CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy More?",
+      "newsHeadline": "My Top 5 ETFs for 2027, Ranked. This Year's Biggest Winner Comes in Last.",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "sectorPe": 25.0
     },
@@ -169,7 +169,7 @@
       "relStrength": 0.97,
       "volumeRatio": 2.06,
       "newsScore": 0.1,
-      "newsHeadline": "Amazon.com (AMZN) Joined The White House Super Intelligence Accord",
+      "newsHeadline": "Amazon Could Be the Catalyst Vistra Stock Needs",
       "url": "https://finance.yahoo.com/quote/AMZN",
       "sectorPe": 229.2
     },
@@ -211,8 +211,8 @@
       "dividendYield": 0.0,
       "relStrength": 3.3,
       "volumeRatio": 1.59,
-      "newsScore": -0.0,
-      "newsHeadline": "Bill Ackman Owns 30 Million Uber Shares. Jim Cramer Says Avoid the Stock as Waymo and Tesla Robotaxis Close In",
+      "newsScore": 0.0,
+      "newsHeadline": "Micron Says One Humanoid Could Need Over 100GB of DRAM. Robot Fleets Would Compete With AI Servers for Its Wafers",
       "url": "https://finance.yahoo.com/quote/TSLA",
       "sectorPe": 229.2
     },
@@ -255,7 +255,7 @@
       "relStrength": -6.74,
       "volumeRatio": 1.71,
       "newsScore": -0.4,
-      "newsHeadline": "Banks Face “a Massive Capex Cycle” for a Post-Quantum World, per Josh Brown. That’s Bad News for JPMorgan",
+      "newsHeadline": "Wall Street bets on Chinese stock market recovery after bruising 2026 selloff",
       "url": "https://finance.yahoo.com/quote/JPM",
       "sectorPe": 23.7
     },
@@ -427,7 +427,7 @@
       "relStrength": -4.03,
       "volumeRatio": 1.99,
       "newsScore": 0.2,
-      "newsHeadline": "Coca-Cola Stock Has Survived Every Crash Since 1919. Here's How It Held Up in the Last 3.",
+      "newsHeadline": "Coca-Cola (KO) Could Be 6% Undervalued On Nordic Bottling Realignment",
       "url": "https://finance.yahoo.com/quote/KO",
       "sectorPe": 26.6
     },
@@ -599,8 +599,8 @@
       "dividendYield": 1.14,
       "relStrength": 4.53,
       "volumeRatio": 1.75,
-      "newsScore": 0.1,
-      "newsHeadline": "Goldman Likes “Heavy Assets, Low Obsolescence” Stocks AI Can’t Disrupt. Caterpillar and Exxon Fit the Bill",
+      "newsScore": -0.0,
+      "newsHeadline": "Archrock: 3 Key Takeaways for Long-Term Investors",
       "url": "https://finance.yahoo.com/quote/CAT",
       "sectorPe": 19.0
     },
@@ -642,8 +642,8 @@
       "dividendYield": 0.0,
       "relStrength": -4.35,
       "volumeRatio": 1.75,
-      "newsScore": 0.3,
-      "newsHeadline": "Boeing and Airbus Can’t Build Planes Without These Dividend Growers. Retirees Should Look at Them for 2027",
+      "newsScore": 0.0,
+      "newsHeadline": "Is Boeing (BA) Cheap After The New 777X Engine Setback?",
       "url": "https://finance.yahoo.com/quote/BA",
       "sectorPe": 19.0
     }
