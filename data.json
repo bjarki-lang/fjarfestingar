@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T16:27:48.815847+00:00",
+  "updated": "2026-12-20T20:52:14.720733+00:00",
   "us": [
     {
       "ticker": "AAPL",
@@ -40,7 +40,7 @@
       "relStrength": -5.03,
       "volumeRatio": 3.31,
       "newsScore": 0.2,
-      "newsHeadline": "Opinion: AI Will Be “15 to 20 Percent” of Apple Services, per Dan Ives. Time to Buy?",
+      "newsHeadline": "Steve Liesman Says Americans Feel Better Than Any Time Since February. Retirees With $1 Million Should Watch One Number Instead",
       "url": "https://finance.yahoo.com/quote/AAPL",
       "sectorPe": 25.0
     },
@@ -82,8 +82,8 @@
       "dividendYield": 0.89,
       "relStrength": -11.01,
       "volumeRatio": 2.2,
-      "newsScore": 0.6,
-      "newsHeadline": "63% of Businesses Expect Anthropic to Take the Biggest Share of New AI Spend. That’s Great News for Amazon",
+      "newsScore": 0.3,
+      "newsHeadline": "CrowdStrike leads a stock rally few saw coming",
       "url": "https://finance.yahoo.com/quote/MSFT",
       "sectorPe": 25.0
     },
@@ -125,7 +125,7 @@
       "dividendYield": 0.73,
       "relStrength": -4.86,
       "volumeRatio": 1.14,
-      "newsScore": 0.1,
+      "newsScore": 0.3,
       "newsHeadline": "Senate passes chip export control legislation, sends package to House",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "sectorPe": 25.0
@@ -168,10 +168,10 @@
       "dividendYield": 0.0,
       "relStrength": 0.97,
       "volumeRatio": 2.06,
-      "newsScore": 0.3,
-      "newsHeadline": "Amazon and Google Now Own About $575 Billion of Anthropic Stock",
+      "newsScore": 0.0,
+      "newsHeadline": "Netflix Said It Didn't Need Big Sports Rights. Then It Won the World Cup.",
       "url": "https://finance.yahoo.com/quote/AMZN",
-      "sectorPe": 217.7
+      "sectorPe": 229.2
     },
     {
       "ticker": "TSLA",
@@ -201,7 +201,7 @@
         376.03,
         393.33
       ],
-      "pe": 414.0,
+      "pe": 437.0,
       "debtEq": 0.18,
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
@@ -211,10 +211,10 @@
       "dividendYield": 0.0,
       "relStrength": 3.3,
       "volumeRatio": 1.59,
-      "newsScore": 1.0,
-      "newsHeadline": "Why Sunrun (RUN) Fell 58% Even As Profit Rose",
+      "newsScore": 0.3,
+      "newsHeadline": "Opinion: The Market Is Pricing In “an AV Apocalypse” for Uber That Isn’t Coming, per Scott Galloway",
       "url": "https://finance.yahoo.com/quote/TSLA",
-      "sectorPe": 217.7
+      "sectorPe": 229.2
     },
     {
       "ticker": "JPM",
@@ -254,10 +254,10 @@
       "dividendYield": 2.19,
       "relStrength": -6.74,
       "volumeRatio": 1.71,
-      "newsScore": -0.0,
-      "newsHeadline": "Goldman Sachs Has Raised Its Dividend Over 7-Fold in 10 Years. Here’s What $100,000 Pays Retirees Now",
+      "newsScore": 0.3,
+      "newsHeadline": "Wells Fargo Is Down 17.6% in 2026. Why JPMorgan Just Upgraded It Anyway",
       "url": "https://finance.yahoo.com/quote/JPM",
-      "sectorPe": 23.5
+      "sectorPe": 23.7
     },
     {
       "ticker": "V",
@@ -287,7 +287,7 @@
         423.64,
         428.21
       ],
-      "pe": 34.4,
+      "pe": 34.8,
       "debtEq": 0.64,
       "sector": "Financial Services",
       "industry": "Credit Services",
@@ -300,7 +300,7 @@
       "newsScore": 0.2,
       "newsHeadline": "Visa (V) Could Be 76% Overvalued Following Governance Pressure",
       "url": "https://finance.yahoo.com/quote/V",
-      "sectorPe": 23.5
+      "sectorPe": 23.7
     },
     {
       "ticker": "JNJ",
@@ -341,7 +341,7 @@
       "relStrength": -6.15,
       "volumeRatio": 1.95,
       "newsScore": 0.2,
-      "newsHeadline": "At 80, She Never Wants to Sell a Share Again. How a $600,000 Portfolio Built Only for Income Covers Her Bills",
+      "newsHeadline": "Did Johnson & Johnson Beat the S&P 500 Over a Decade? $1,000 From 2016 Is Worth Less Than $3,000 Today",
       "url": "https://finance.yahoo.com/quote/JNJ",
       "sectorPe": 29.1
     },
@@ -384,7 +384,7 @@
       "relStrength": 4.01,
       "volumeRatio": 1.11,
       "newsScore": 0.2,
-      "newsHeadline": "How Many Shares of CVS, Cigna or UnitedHealth Pay $1,000 a Month in Dividends?",
+      "newsHeadline": "5 Stocks Jim Cramer Changed His Mind About in 2026",
       "url": "https://finance.yahoo.com/quote/UNH",
       "sectorPe": 29.1
     },
@@ -426,8 +426,8 @@
       "dividendYield": 2.28,
       "relStrength": -4.03,
       "volumeRatio": 1.99,
-      "newsScore": 0.1,
-      "newsHeadline": "Prediction: Nike Will Get Removed From the Dow in 2027. Here Are 3 Stocks That Could Replace It.",
+      "newsScore": -0.3,
+      "newsHeadline": "3 US Defensive Stocks for Investors Worried About Inflation and Higher Rates",
       "url": "https://finance.yahoo.com/quote/KO",
       "sectorPe": 26.6
     },
@@ -469,8 +469,8 @@
       "dividendYield": 2.53,
       "relStrength": 2.08,
       "volumeRatio": 2.92,
-      "newsScore": 0.6,
-      "newsHeadline": "How Many Shares of Procter & Gamble, Clorox or Kimberly-Clark Pay $1,000 a Month in Dividends?",
+      "newsScore": 0.5,
+      "newsHeadline": "5 Stocks Jim Cramer Changed His Mind About in 2026",
       "url": "https://finance.yahoo.com/quote/PG",
       "sectorPe": 26.6
     },
@@ -556,8 +556,8 @@
       "dividendYield": 3.62,
       "relStrength": NaN,
       "volumeRatio": 2.7,
-      "newsScore": -0.2,
-      "newsHeadline": "Iraq Clears Preliminary Oilfield Deals for Exxon and Chevron Tied to Oil Prices. With Crude Sliding, That Cuts Both Ways",
+      "newsScore": -0.1,
+      "newsHeadline": "Better Dividend Stock for Retirees: Altria vs. Chevron",
       "url": "https://finance.yahoo.com/quote/CVX",
       "sectorPe": 15.1
     },
@@ -724,7 +724,7 @@
         13712.0,
         13652.0
       ],
-      "pe": 25.9,
+      "pe": 26.0,
       "debtEq": 0.66,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
@@ -737,7 +737,7 @@
       "newsScore": 0.2,
       "newsHeadline": "MLYS Stock Hits Fresh 52-Week Lows Ahead Of FDA Decision On Hypertension Drug: Retail Pins Selloff To Rival AstraZeneca Drug’s Soft Launch",
       "url": "https://finance.yahoo.com/quote/AZN.L",
-      "sectorPe": 25.9
+      "sectorPe": 26.0
     },
     {
       "ticker": "SHEL.L",
