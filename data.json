@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T20:52:14.720733+00:00",
+  "updated": "2026-12-21T02:56:30.648189+00:00",
   "us": [
     {
       "ticker": "AAPL",
@@ -39,8 +39,8 @@
       "dividendYield": 0.33,
       "relStrength": -5.03,
       "volumeRatio": 3.31,
-      "newsScore": 0.2,
-      "newsHeadline": "Steve Liesman Says Americans Feel Better Than Any Time Since February. Retirees With $1 Million Should Watch One Number Instead",
+      "newsScore": 0.3,
+      "newsHeadline": "Asian stocks start week on front foot to extend rebound",
       "url": "https://finance.yahoo.com/quote/AAPL",
       "sectorPe": 25.0
     },
@@ -82,7 +82,7 @@
       "dividendYield": 0.89,
       "relStrength": -11.01,
       "volumeRatio": 2.2,
-      "newsScore": 0.3,
+      "newsScore": 0.1,
       "newsHeadline": "CrowdStrike leads a stock rally few saw coming",
       "url": "https://finance.yahoo.com/quote/MSFT",
       "sectorPe": 25.0
@@ -125,7 +125,7 @@
       "dividendYield": 0.73,
       "relStrength": -4.86,
       "volumeRatio": 1.14,
-      "newsScore": 0.3,
+      "newsScore": 0.2,
       "newsHeadline": "Senate passes chip export control legislation, sends package to House",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "sectorPe": 25.0
@@ -168,10 +168,10 @@
       "dividendYield": 0.0,
       "relStrength": 0.97,
       "volumeRatio": 2.06,
-      "newsScore": 0.0,
-      "newsHeadline": "Netflix Said It Didn't Need Big Sports Rights. Then It Won the World Cup.",
+      "newsScore": 0.3,
+      "newsHeadline": "Musk: “All Signs Suggest” Grok 4.9 “Will Be Strong,” Due in About a Month. Anthropic Should Watch January",
       "url": "https://finance.yahoo.com/quote/AMZN",
-      "sectorPe": 229.2
+      "sectorPe": 217.7
     },
     {
       "ticker": "TSLA",
@@ -201,7 +201,7 @@
         376.03,
         393.33
       ],
-      "pe": 437.0,
+      "pe": 414.0,
       "debtEq": 0.18,
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
@@ -211,10 +211,10 @@
       "dividendYield": 0.0,
       "relStrength": 3.3,
       "volumeRatio": 1.59,
-      "newsScore": 0.3,
-      "newsHeadline": "Opinion: The Market Is Pricing In “an AV Apocalypse” for Uber That Isn’t Coming, per Scott Galloway",
+      "newsScore": 0.0,
+      "newsHeadline": "Tom Lee Calls Tesla A ‘Granny Shot’ As Musk Sees Used Model S And X Outpricing New Ones",
       "url": "https://finance.yahoo.com/quote/TSLA",
-      "sectorPe": 229.2
+      "sectorPe": 217.7
     },
     {
       "ticker": "JPM",
@@ -254,10 +254,10 @@
       "dividendYield": 2.19,
       "relStrength": -6.74,
       "volumeRatio": 1.71,
-      "newsScore": 0.3,
-      "newsHeadline": "Wells Fargo Is Down 17.6% in 2026. Why JPMorgan Just Upgraded It Anyway",
+      "newsScore": 0.1,
+      "newsHeadline": "Jamie Dimon Sounds Quantum Encryption Alarm, Sets July 2027 Target for JPMorgan’s Security Revamp: Report",
       "url": "https://finance.yahoo.com/quote/JPM",
-      "sectorPe": 23.7
+      "sectorPe": 23.5
     },
     {
       "ticker": "V",
@@ -287,7 +287,7 @@
         423.64,
         428.21
       ],
-      "pe": 34.8,
+      "pe": 34.4,
       "debtEq": 0.64,
       "sector": "Financial Services",
       "industry": "Credit Services",
@@ -297,10 +297,10 @@
       "dividendYield": 0.74,
       "relStrength": 4.7,
       "volumeRatio": 2.05,
-      "newsScore": 0.2,
+      "newsScore": -0.1,
       "newsHeadline": "Visa (V) Could Be 76% Overvalued Following Governance Pressure",
       "url": "https://finance.yahoo.com/quote/V",
-      "sectorPe": 23.7
+      "sectorPe": 23.5
     },
     {
       "ticker": "JNJ",
@@ -340,8 +340,8 @@
       "dividendYield": 2.12,
       "relStrength": -6.15,
       "volumeRatio": 1.95,
-      "newsScore": 0.2,
-      "newsHeadline": "Did Johnson & Johnson Beat the S&P 500 Over a Decade? $1,000 From 2016 Is Worth Less Than $3,000 Today",
+      "newsScore": 0.1,
+      "newsHeadline": "Retirees Who Bought Bristol Myers for the Dividend Just Lost 10% in a Week. Abbvie Holders Got a 5% Raise",
       "url": "https://finance.yahoo.com/quote/JNJ",
       "sectorPe": 29.1
     },
@@ -426,8 +426,8 @@
       "dividendYield": 2.28,
       "relStrength": -4.03,
       "volumeRatio": 1.99,
-      "newsScore": -0.3,
-      "newsHeadline": "3 US Defensive Stocks for Investors Worried About Inflation and Higher Rates",
+      "newsScore": -0.4,
+      "newsHeadline": "Coca-Cola Stock Has Ended Its Longest Losing Streak in More Than 3 Years. History Says What It Usually Does Next.",
       "url": "https://finance.yahoo.com/quote/KO",
       "sectorPe": 26.6
     },
@@ -469,8 +469,8 @@
       "dividendYield": 2.53,
       "relStrength": 2.08,
       "volumeRatio": 2.92,
-      "newsScore": 0.5,
-      "newsHeadline": "5 Stocks Jim Cramer Changed His Mind About in 2026",
+      "newsScore": 0.2,
+      "newsHeadline": "Why Is Procter & Gamble (PG) Tracking Influencer Content To Sales?",
       "url": "https://finance.yahoo.com/quote/PG",
       "sectorPe": 26.6
     },
@@ -642,8 +642,8 @@
       "dividendYield": 0.0,
       "relStrength": -4.35,
       "volumeRatio": 1.75,
-      "newsScore": 0.1,
-      "newsHeadline": "Boeing Trades Within a Few Dollars of Its 52-Week Low With a $745 Billion Backlog. Here's the Price That Would Get Me to Buy.",
+      "newsScore": 0.3,
+      "newsHeadline": "Dear Boeing Stock Fans, Mark Your Calendars for January 19",
       "url": "https://finance.yahoo.com/quote/BA",
       "sectorPe": 19.0
     }
@@ -692,7 +692,7 @@
       "newsScore": 0.4,
       "newsHeadline": "HSBC Sees Few Near-Term Drivers for a Sustained Recovery in Equity Market Sentiment",
       "url": "https://finance.yahoo.com/quote/HSBA.L",
-      "sectorPe": 9.2
+      "sectorPe": 9.1
     },
     {
       "ticker": "AZN.L",
@@ -724,7 +724,7 @@
         13712.0,
         13652.0
       ],
-      "pe": 26.0,
+      "pe": 25.9,
       "debtEq": 0.66,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
@@ -734,10 +734,10 @@
       "dividendYield": 1.74,
       "relStrength": -1.23,
       "volumeRatio": 2.31,
-      "newsScore": 0.2,
-      "newsHeadline": "MLYS Stock Hits Fresh 52-Week Lows Ahead Of FDA Decision On Hypertension Drug: Retail Pins Selloff To Rival AstraZeneca Drug’s Soft Launch",
+      "newsScore": -0.1,
+      "newsHeadline": "Gilead’s $7.8B Cancer Bet, 3 FDA Deadlines And A New S&P 500 Entrant — Biotech Stocks To Watch This Week",
       "url": "https://finance.yahoo.com/quote/AZN.L",
-      "sectorPe": 26.0
+      "sectorPe": 25.9
     },
     {
       "ticker": "SHEL.L",
@@ -859,7 +859,7 @@
         397.2,
         401.0
       ],
-      "pe": 8.0,
+      "pe": 7.9,
       "debtEq": null,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
@@ -872,7 +872,7 @@
       "newsScore": 0.6,
       "newsHeadline": "Barclays to buy Investec UK corporate broking and equities arm",
       "url": "https://finance.yahoo.com/quote/BARC.L",
-      "sectorPe": 9.2
+      "sectorPe": 9.1
     }
   ],
   "benchmarks": {
