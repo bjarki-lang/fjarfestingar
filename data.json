@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T03:56:26.547828+00:00",
+  "updated": "2026-12-24T12:54:28.527543+00:00",
   "us": [
     {
       "ticker": "AAPL",
@@ -29,7 +29,7 @@
         341.54,
         342.43
       ],
-      "pe": 38.2,
+      "pe": 38.1,
       "debtEq": 0.84,
       "sector": "Technology",
       "industry": "Consumer Electronics",
@@ -39,10 +39,10 @@
       "dividendYield": 0.33,
       "relStrength": -5.75,
       "volumeRatio": 0.53,
-      "newsScore": 0.1,
-      "newsHeadline": "Jim Cramer’s 5 Stocks to Gift a Child for the Next 10 to 20 Years",
+      "newsScore": 0.0,
+      "newsHeadline": "What Is Driving Dell Stock's Wild Year?",
       "url": "https://finance.yahoo.com/quote/AAPL",
-      "sectorPe": 26.0
+      "sectorPe": 25.7
     },
     {
       "ticker": "MSFT",
@@ -82,10 +82,10 @@
       "dividendYield": 0.89,
       "relStrength": -9.7,
       "volumeRatio": 0.44,
-      "newsScore": -0.1,
-      "newsHeadline": "Any Investor Could Have Made Money on Palo Alto’s Earnings, If They Looked",
+      "newsScore": 0.3,
+      "newsHeadline": "The 10 biggest AI moments of 2026, ranked",
       "url": "https://finance.yahoo.com/quote/MSFT",
-      "sectorPe": 26.0
+      "sectorPe": 25.7
     },
     {
       "ticker": "NVDA",
@@ -115,7 +115,7 @@
         134.93,
         140.81
       ],
-      "pe": 15.9,
+      "pe": 15.1,
       "debtEq": 0.15,
       "sector": "Technology",
       "industry": "Semiconductors",
@@ -125,10 +125,10 @@
       "dividendYield": 0.73,
       "relStrength": -11.69,
       "volumeRatio": 0.7,
-      "newsScore": 0.7,
-      "newsHeadline": "First quarter red flags, cheap stocks winning out, Jensen Huang apology tour",
+      "newsScore": 0.3,
+      "newsHeadline": "The 10 biggest AI moments of 2026, ranked",
       "url": "https://finance.yahoo.com/quote/NVDA",
-      "sectorPe": 26.0
+      "sectorPe": 25.7
     },
     {
       "ticker": "AMZN",
@@ -169,9 +169,9 @@
       "relStrength": 5.84,
       "volumeRatio": 0.53,
       "newsScore": 0.3,
-      "newsHeadline": "Mamdani's win over Amazon could spark a broader Big Tech battle, Uber veteran says",
+      "newsHeadline": "E-Commerce Update - Digital Transformation Reshapes the Global Retail Landscape",
       "url": "https://finance.yahoo.com/quote/AMZN",
-      "sectorPe": 227.6
+      "sectorPe": 230.0
     },
     {
       "ticker": "TSLA",
@@ -201,20 +201,20 @@
         392.16,
         394.02
       ],
-      "pe": 433.0,
+      "pe": 437.8,
       "debtEq": 0.18,
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
       "marketCap": 1557465661440,
-      "weekHigh52": 490.9,
+      "weekHigh52": 489.09,
       "weekLow52": 297.38,
       "dividendYield": 0.0,
       "relStrength": -0.03,
       "volumeRatio": 0.59,
-      "newsScore": 0.2,
+      "newsScore": 0.1,
       "newsHeadline": "Tesla delivers its first Cybercab to a private owner",
       "url": "https://finance.yahoo.com/quote/TSLA",
-      "sectorPe": 227.6
+      "sectorPe": 230.0
     },
     {
       "ticker": "JPM",
@@ -244,7 +244,7 @@
         307.5,
         308.99
       ],
-      "pe": 12.9,
+      "pe": 13.0,
       "debtEq": null,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
@@ -254,10 +254,10 @@
       "dividendYield": 2.19,
       "relStrength": -5.02,
       "volumeRatio": 0.83,
-      "newsScore": 0.3,
-      "newsHeadline": "3 Stocks Linked To Rising Rate Demand For Short Term Bond ETFs",
+      "newsScore": 0.1,
+      "newsHeadline": "Former CFTC Chair: Nothing you do with money is private anymore",
       "url": "https://finance.yahoo.com/quote/JPM",
-      "sectorPe": 24.1
+      "sectorPe": 24.4
     },
     {
       "ticker": "V",
@@ -287,7 +287,7 @@
         438.72,
         440.76
       ],
-      "pe": 35.4,
+      "pe": 35.8,
       "debtEq": 0.64,
       "sector": "Financial Services",
       "industry": "Credit Services",
@@ -297,10 +297,10 @@
       "dividendYield": 0.74,
       "relStrength": 3.29,
       "volumeRatio": 0.57,
-      "newsScore": 0.5,
-      "newsHeadline": "Why lower-income shoppers are driving holiday spending",
+      "newsScore": 0.6,
+      "newsHeadline": "Visa Sees Canadian E-Commerce Growth Outpace U.S.: A Growth Catalyst?",
       "url": "https://finance.yahoo.com/quote/V",
-      "sectorPe": 24.1
+      "sectorPe": 24.4
     },
     {
       "ticker": "JNJ",
@@ -340,8 +340,8 @@
       "dividendYield": 2.12,
       "relStrength": -9.8,
       "volumeRatio": 0.57,
-      "newsScore": 0.5,
-      "newsHeadline": "Is Johnson & Johnson Stock A Safe Investment?",
+      "newsScore": 0.3,
+      "newsHeadline": "Jim Cramer Has a Rule for Buying Stocks After Lawsuits and 3M Is Putting It to the Test",
       "url": "https://finance.yahoo.com/quote/JNJ",
       "sectorPe": 29.4
     },
@@ -373,7 +373,7 @@
         344.11,
         346.31
       ],
-      "pe": 20.0,
+      "pe": 19.8,
       "debtEq": 0.7,
       "sector": "Healthcare",
       "industry": "Healthcare Plans",
@@ -427,7 +427,7 @@
       "relStrength": -6.05,
       "volumeRatio": 0.5,
       "newsScore": 0.4,
-      "newsHeadline": "Two Retirees Each Collect $6,000 a Month in Dividends. One Owes the IRS About $10,000 a Year. The Other Owes Nothing, Because Hers Come Out of a Roth",
+      "newsHeadline": "Warren Buffett's Successor, Greg Abel, Is Entering 2027 With 56% of Berkshire Hathaway's $343 Billion Portfolio in 4 Proven Winners",
       "url": "https://finance.yahoo.com/quote/KO",
       "sectorPe": 26.9
     },
@@ -515,7 +515,7 @@
       "newsScore": -0.0,
       "newsHeadline": "Two Retirees Each Collect $6,000 a Month in Dividends. One Owes the IRS About $10,000 a Year. The Other Owes Nothing, Because Hers Come Out of a Roth",
       "url": "https://finance.yahoo.com/quote/XOM",
-      "sectorPe": 15.6
+      "sectorPe": 15.7
     },
     {
       "ticker": "CVX",
@@ -545,7 +545,7 @@
         208.29,
         208.5
       ],
-      "pe": 15.0,
+      "pe": 15.3,
       "debtEq": 0.17,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
@@ -555,10 +555,10 @@
       "dividendYield": 3.62,
       "relStrength": -2.57,
       "volumeRatio": 0.56,
-      "newsScore": 0.5,
-      "newsHeadline": "Sector Update: Energy",
+      "newsScore": 0.3,
+      "newsHeadline": "Why Is Chevron (CVX) Exploring Gas In Kazakhstan With Global Partners?",
       "url": "https://finance.yahoo.com/quote/CVX",
-      "sectorPe": 15.6
+      "sectorPe": 15.7
     },
     {
       "ticker": "CAT",
@@ -588,7 +588,7 @@
         574.32,
         586.4
       ],
-      "pe": 23.3,
+      "pe": 23.0,
       "debtEq": 2.1,
       "sector": "Industrials",
       "industry": "Farm & Heavy Construction Machinery",
@@ -601,7 +601,7 @@
       "newsScore": 0.5,
       "newsHeadline": "Caterpillar vs. Vertiv: Which Industrial Stock Is a Better Buy for 2027?",
       "url": "https://finance.yahoo.com/quote/CAT",
-      "sectorPe": 20.0
+      "sectorPe": 19.8
     },
     {
       "ticker": "BA",
@@ -631,7 +631,7 @@
         161.02,
         161.19
       ],
-      "pe": 16.7,
+      "pe": 16.6,
       "debtEq": 7.39,
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
@@ -641,20 +641,19 @@
       "dividendYield": 0.0,
       "relStrength": -3.93,
       "volumeRatio": 0.58,
-      "newsScore": 0.2,
-      "newsHeadline": "Does Ten Year Typhoon Support Deal Change The Bull Case For BAE Systems (LSE:BA.)?",
+      "newsScore": 0.7,
+      "newsHeadline": "Could Buying Archer Aviation Stock Under $3 Make You Rich by 2035?",
       "url": "https://finance.yahoo.com/quote/BA",
-      "sectorPe": 20.0
+      "sectorPe": 19.8
     }
   ],
   "uk": [
     {
       "ticker": "HSBA.L",
       "name": "HSBC HOLDINGS PLC ORD $0.50 (UK",
-      "price": NaN,
-      "chg": NaN,
+      "price": 1230.6,
+      "chg": 1.03,
       "hist": [
-        1274.0,
         1239.2,
         1217.2,
         1245.4,
@@ -676,30 +675,30 @@
         1192.0,
         1196.4,
         1201.0,
-        NaN
+        1218.0,
+        1230.6
       ],
-      "pe": 10.6,
+      "pe": 10.8,
       "debtEq": null,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
-      "marketCap": 207877554176,
+      "marketCap": 210027986944,
       "weekHigh52": 1610.0,
       "weekLow52": 1119.0,
-      "dividendYield": 2.57,
-      "relStrength": NaN,
-      "volumeRatio": 0.7,
+      "dividendYield": 2.53,
+      "relStrength": -5.27,
+      "volumeRatio": 0.2,
       "newsScore": 0.3,
       "newsHeadline": "Citi, HSBC and JPMorgan Back $1 Billion India Energy Deal",
       "url": "https://finance.yahoo.com/quote/HSBA.L",
-      "sectorPe": 9.3
+      "sectorPe": 9.5
     },
     {
       "ticker": "AZN.L",
       "name": "ASTRAZENECA PLC ORD SHS $0.25",
-      "price": NaN,
-      "chg": NaN,
+      "price": 13916.0,
+      "chg": 0.42,
       "hist": [
-        13540.0,
         13932.0,
         13926.0,
         14010.0,
@@ -721,18 +720,19 @@
         13652.0,
         13678.0,
         13714.0,
-        NaN
+        13858.0,
+        13916.0
       ],
       "pe": 26.3,
       "debtEq": 0.66,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
-      "marketCap": 214927147008,
+      "marketCap": 215826677760,
       "weekHigh52": 15732.0,
       "weekLow52": 9892.0,
-      "dividendYield": 1.75,
-      "relStrength": NaN,
-      "volumeRatio": 0.47,
+      "dividendYield": 1.72,
+      "relStrength": -4.69,
+      "volumeRatio": 0.15,
       "newsScore": 0.3,
       "newsHeadline": "BMY versus AZN: Which Pharma/Biotech Stock Is the Better Buy Now?",
       "url": "https://finance.yahoo.com/quote/AZN.L",
@@ -741,10 +741,9 @@
     {
       "ticker": "SHEL.L",
       "name": "SHELL PLC ORD EUR0.07",
-      "price": NaN,
-      "chg": NaN,
+      "price": 3836.0,
+      "chg": 0.38,
       "hist": [
-        3567.0,
         3552.0,
         3555.5,
         3623.5,
@@ -766,30 +765,30 @@
         3665.0,
         3722.5,
         3811.5,
-        NaN
+        3821.5,
+        3836.0
       ],
       "pe": 8.9,
       "debtEq": 0.38,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
-      "marketCap": 214087516160,
+      "marketCap": 214899818496,
       "weekHigh52": 4110.0,
       "weekLow52": 2553.77,
-      "dividendYield": 3.23,
-      "relStrength": NaN,
-      "volumeRatio": 0.47,
-      "newsScore": 0.6,
-      "newsHeadline": "Why Is BP (LSE:BP.) Entering Venezuela’s Offshore Gas Market Now?",
+      "dividendYield": 3.15,
+      "relStrength": 3.42,
+      "volumeRatio": 0.21,
+      "newsScore": 0.2,
+      "newsHeadline": "Why Is Chevron (CVX) Exploring Gas In Kazakhstan With Global Partners?",
       "url": "https://finance.yahoo.com/quote/SHEL.L",
       "sectorPe": 8.9
     },
     {
       "ticker": "ULVR.L",
       "name": "UNILEVER PLC ORD 3.5P",
-      "price": NaN,
-      "chg": NaN,
+      "price": 5111.0,
+      "chg": -0.29,
       "hist": [
-        4861.0,
         4956.0,
         5067.0,
         5062.0,
@@ -811,30 +810,30 @@
         5011.0,
         5015.0,
         5067.0,
-        NaN
+        5126.0,
+        5111.0
       ],
-      "pe": 13.7,
+      "pe": 13.9,
       "debtEq": 1.75,
       "sector": "Consumer Defensive",
       "industry": "Household & Personal Products",
-      "marketCap": 110381637632,
+      "marketCap": 110058635264,
       "weekHigh52": 5526.0,
       "weekLow52": 3644.0,
-      "dividendYield": 3.12,
-      "relStrength": NaN,
-      "volumeRatio": 0.88,
+      "dividendYield": 3.05,
+      "relStrength": -1.45,
+      "volumeRatio": 0.13,
       "newsScore": 0.6,
       "newsHeadline": "What Does Unilever (LSE:ULVR) Food Exit Mean For Its Gen Z Beauty Push?",
       "url": "https://finance.yahoo.com/quote/ULVR.L",
-      "sectorPe": 13.7
+      "sectorPe": 13.9
     },
     {
       "ticker": "BARC.L",
       "name": "BARCLAYS PLC ORD 25P",
-      "price": NaN,
-      "chg": NaN,
+      "price": 409.75,
+      "chg": 0.39,
       "hist": [
-        411.75,
         401.3,
         391.15,
         401.5,
@@ -856,26 +855,27 @@
         401.0,
         404.5,
         403.45,
-        NaN
+        408.15,
+        409.75
       ],
-      "pe": 8.0,
+      "pe": 8.2,
       "debtEq": null,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
-      "marketCap": 53947600896,
+      "marketCap": 54159081472,
       "weekHigh52": 538.3,
       "weekLow52": 361.35,
-      "dividendYield": 2.84,
-      "relStrength": NaN,
-      "volumeRatio": 0.28,
+      "dividendYield": 2.82,
+      "relStrength": -2.47,
+      "volumeRatio": 0.13,
       "newsScore": 0.1,
       "newsHeadline": "73% of Investors Expect AI Spending to Peak by 2028. Should You Sell Nvidia, Microsoft, or Oracle Stock?",
       "url": "https://finance.yahoo.com/quote/BARC.L",
-      "sectorPe": 9.3
+      "sectorPe": 9.5
     }
   ],
   "benchmarks": {
     "us": 2.46,
-    "uk": 4.07
+    "uk": 4.58
   }
 }
