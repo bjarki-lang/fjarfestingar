@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T12:02:06.119418+00:00",
+  "updated": "2026-12-26T21:10:34.465920+00:00",
   "us": [
     {
       "ticker": "AAPL",
@@ -39,8 +39,8 @@
       "dividendYield": 0.31,
       "relStrength": -6.24,
       "volumeRatio": 0.29,
-      "newsScore": 0.8,
-      "newsHeadline": "Should You Sell Apple Stock Like Warren Buffett Did?",
+      "newsScore": 0.5,
+      "newsHeadline": "Apple and Warren Buffett's Berkshire Hathaway were the AI trade's best hedges in 2026: Chart of the Day",
       "url": "https://finance.yahoo.com/quote/AAPL",
       "sectorPe": 26.0
     },
@@ -82,8 +82,8 @@
       "dividendYield": 0.84,
       "relStrength": -8.21,
       "volumeRatio": 0.26,
-      "newsScore": 0.5,
-      "newsHeadline": "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
+      "newsScore": 0.4,
+      "newsHeadline": "He Swears He’ll Never Give an AI Company a Dime. His $900,000 401(k) Just Bought One Without Asking Him, and the Wrong Way Out Comes With a $120,600 Tax Bill",
       "url": "https://finance.yahoo.com/quote/MSFT",
       "sectorPe": 26.0
     },
@@ -125,8 +125,8 @@
       "dividendYield": 0.71,
       "relStrength": -8.3,
       "volumeRatio": 0.42,
-      "newsScore": 0.1,
-      "newsHeadline": "Should You Sell Apple Stock Like Warren Buffett Did?",
+      "newsScore": 0.4,
+      "newsHeadline": "Michael Burry Sold His Nvidia Stake Within a Week, and He’s Building a New Position in This AI Chip Stock Instead",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "sectorPe": 26.0
     },
@@ -168,8 +168,8 @@
       "dividendYield": 0.0,
       "relStrength": 8.73,
       "volumeRatio": 0.33,
-      "newsScore": 0.3,
-      "newsHeadline": "Opinion: Top Five Hyperscalers Spend “Over $1 Trillion” Next Year, per Jim Lebenthal. That Floor Should Steady Nvidia Holders",
+      "newsScore": 0.4,
+      "newsHeadline": "Should Joint Employer Ruling Require Action From Amazon (AMZN) Investors?",
       "url": "https://finance.yahoo.com/quote/AMZN",
       "sectorPe": 229.7
     },
@@ -211,8 +211,8 @@
       "dividendYield": 0.0,
       "relStrength": 0.07,
       "volumeRatio": 0.4,
-      "newsScore": 0.4,
-      "newsHeadline": "Tesla (TSLA) Could Top 500,000 Deliveries In Q4 2026",
+      "newsScore": 0.1,
+      "newsHeadline": "Truckers have been waiting for electric semis. Now Tesla’s are ready to roll.",
       "url": "https://finance.yahoo.com/quote/TSLA",
       "sectorPe": 229.7
     },
@@ -254,8 +254,8 @@
       "dividendYield": 2.12,
       "relStrength": -5.1,
       "volumeRatio": 0.25,
-      "newsScore": 0.4,
-      "newsHeadline": "Jamie Dimon Warns “a Lot of Cards Are Canceled” Under Trump’s 10% Rate Cap. That’s Bad News for JPMorgan",
+      "newsScore": -0.3,
+      "newsHeadline": "DoorDash Needs $13 Billion in Cash for Instacart. It Has $6 Billion",
       "url": "https://finance.yahoo.com/quote/JPM",
       "sectorPe": 24.7
     },
@@ -297,8 +297,8 @@
       "dividendYield": 0.7,
       "relStrength": 1.97,
       "volumeRatio": 0.31,
-      "newsScore": -0.3,
-      "newsHeadline": "Jamie Dimon Warns “a Lot of Cards Are Canceled” Under Trump’s 10% Rate Cap. That’s Bad News for JPMorgan",
+      "newsScore": -0.1,
+      "newsHeadline": "S&P Global vs. Visa: Which Financial Stock Is a Better Buy for 2027?",
       "url": "https://finance.yahoo.com/quote/V",
       "sectorPe": 24.7
     },
@@ -341,8 +341,8 @@
       "dividendYield": 2.08,
       "relStrength": NaN,
       "volumeRatio": 0.19,
-      "newsScore": -0.1,
-      "newsHeadline": "What Is Johnson & Johnson (JNJ) Signaling With Its New Blood Cancer Data?",
+      "newsScore": -0.2,
+      "newsHeadline": "He Inherited Family Money, Wrote Science Fiction in Tahiti and Set One Goal in 1995: Live on His Dividends. They Paid About $14,200 That Year and $86,600 in 2017",
       "url": "https://finance.yahoo.com/quote/JNJ",
       "sectorPe": 29.6
     },
@@ -470,8 +470,8 @@
       "dividendYield": 2.47,
       "relStrength": -1.57,
       "volumeRatio": 0.23,
-      "newsScore": -0.0,
-      "newsHeadline": "The 4 Best Stocks to Hold If the Market Gets Rough in 2027",
+      "newsScore": 0.3,
+      "newsHeadline": "Need $3,200 a Month When You Retire at 65? Here’s How Much You Need in Your Portfolio.",
       "url": "https://finance.yahoo.com/quote/PG",
       "sectorPe": 27.1
     },
@@ -514,7 +514,7 @@
       "relStrength": -2.13,
       "volumeRatio": 0.33,
       "newsScore": 0.1,
-      "newsHeadline": "Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip?",
+      "newsHeadline": "Need $3,200 a Month When You Retire at 65? Here’s How Much You Need in Your Portfolio.",
       "url": "https://finance.yahoo.com/quote/XOM",
       "sectorPe": 15.9
     },
@@ -556,8 +556,8 @@
       "dividendYield": 3.39,
       "relStrength": -4.03,
       "volumeRatio": 0.26,
-      "newsScore": 0.2,
-      "newsHeadline": "Chevron or Ingredion: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine",
+      "newsScore": 0.5,
+      "newsHeadline": "Chevron vs. Enbridge: Which Energy Stock Is a Better Buy for 2027?",
       "url": "https://finance.yahoo.com/quote/CVX",
       "sectorPe": 15.9
     },
@@ -599,8 +599,8 @@
       "dividendYield": 1.11,
       "relStrength": 4.84,
       "volumeRatio": 0.25,
-      "newsScore": 0.4,
-      "newsHeadline": "Caterpillar (CAT) Could Be a Hidden AI Winner as Data Center Demand Surges",
+      "newsScore": 0.1,
+      "newsHeadline": "Billionaire Bill Gates’ Foundation Saw $1.6 Billion Disappear From a Single Stock in Just 3 Months",
       "url": "https://finance.yahoo.com/quote/CAT",
       "sectorPe": 19.9
     },
@@ -642,8 +642,8 @@
       "dividendYield": 0.0,
       "relStrength": -4.85,
       "volumeRatio": 0.37,
-      "newsScore": 0.1,
-      "newsHeadline": "Why Is Boeing (BA) Winning Fresh Dreamliner Orders So Important Now?",
+      "newsScore": 0.3,
+      "newsHeadline": "UPS Pays $5.4 Billion in Dividends and Just Ordered 20 Boeing 777s. Can Its Cash Cover Both?",
       "url": "https://finance.yahoo.com/quote/BA",
       "sectorPe": 19.9
     }
@@ -683,7 +683,7 @@
       "debtEq": null,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
-      "marketCap": 210027986944,
+      "marketCap": 209971953664,
       "weekHigh52": 1610.0,
       "weekLow52": 1119.0,
       "dividendYield": 2.5,
@@ -773,7 +773,7 @@
       "debtEq": 0.38,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
-      "marketCap": 214899818496,
+      "marketCap": 214832267264,
       "weekHigh52": 4110.0,
       "weekLow52": 2553.77,
       "dividendYield": 3.14,
