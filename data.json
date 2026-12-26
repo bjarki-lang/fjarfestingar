@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T03:39:56.759657+00:00",
+  "updated": "2026-12-26T12:02:06.119418+00:00",
   "us": [
     {
       "ticker": "AAPL",
@@ -39,8 +39,8 @@
       "dividendYield": 0.31,
       "relStrength": -6.24,
       "volumeRatio": 0.29,
-      "newsScore": 0.9,
-      "newsHeadline": "Apple shoppers face a surprising deadline after Christmas",
+      "newsScore": 0.8,
+      "newsHeadline": "Should You Sell Apple Stock Like Warren Buffett Did?",
       "url": "https://finance.yahoo.com/quote/AAPL",
       "sectorPe": 26.0
     },
@@ -125,8 +125,8 @@
       "dividendYield": 0.71,
       "relStrength": -8.3,
       "volumeRatio": 0.42,
-      "newsScore": 0.5,
-      "newsHeadline": "My Christmas message to investors: Jensen Huang isn't your investment strategy",
+      "newsScore": 0.1,
+      "newsHeadline": "Should You Sell Apple Stock Like Warren Buffett Did?",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "sectorPe": 26.0
     },
@@ -168,8 +168,8 @@
       "dividendYield": 0.0,
       "relStrength": 8.73,
       "volumeRatio": 0.33,
-      "newsScore": 0.6,
-      "newsHeadline": "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
+      "newsScore": 0.3,
+      "newsHeadline": "Opinion: Top Five Hyperscalers Spend “Over $1 Trillion” Next Year, per Jim Lebenthal. That Floor Should Steady Nvidia Holders",
       "url": "https://finance.yahoo.com/quote/AMZN",
       "sectorPe": 229.7
     },
@@ -206,7 +206,7 @@
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
       "marketCap": 1555489226752,
-      "weekHigh52": 489.09,
+      "weekHigh52": 469.4,
       "weekLow52": 297.38,
       "dividendYield": 0.0,
       "relStrength": 0.07,
@@ -254,8 +254,8 @@
       "dividendYield": 2.12,
       "relStrength": -5.1,
       "volumeRatio": 0.25,
-      "newsScore": 0.7,
-      "newsHeadline": "Bernie Sanders Renews Push for 10% Credit Card Rate Cap: ‘Would Save Americans $100 Billion a Year’",
+      "newsScore": 0.4,
+      "newsHeadline": "Jamie Dimon Warns “a Lot of Cards Are Canceled” Under Trump’s 10% Rate Cap. That’s Bad News for JPMorgan",
       "url": "https://finance.yahoo.com/quote/JPM",
       "sectorPe": 24.7
     },
@@ -297,8 +297,8 @@
       "dividendYield": 0.7,
       "relStrength": 1.97,
       "volumeRatio": 0.31,
-      "newsScore": -0.0,
-      "newsHeadline": "PayPal Stock at 11 Times Earnings, Below a Rejected Buyout Price: Is It a Bargain?",
+      "newsScore": -0.3,
+      "newsHeadline": "Jamie Dimon Warns “a Lot of Cards Are Canceled” Under Trump’s 10% Rate Cap. That’s Bad News for JPMorgan",
       "url": "https://finance.yahoo.com/quote/V",
       "sectorPe": 24.7
     },
@@ -470,8 +470,8 @@
       "dividendYield": 2.47,
       "relStrength": -1.57,
       "volumeRatio": 0.23,
-      "newsScore": -0.2,
-      "newsHeadline": "Market Volatility Is Accelerating as the Year Nears a Close. 3 Consumer Stocks That Have What It Takes to Weather the Storm.",
+      "newsScore": -0.0,
+      "newsHeadline": "The 4 Best Stocks to Hold If the Market Gets Rough in 2027",
       "url": "https://finance.yahoo.com/quote/PG",
       "sectorPe": 27.1
     },
@@ -552,7 +552,7 @@
       "industry": "Oil & Gas Integrated",
       "marketCap": 409236406272,
       "weekHigh52": 236.48,
-      "weekLow52": 149.65,
+      "weekLow52": 150.09,
       "dividendYield": 3.39,
       "relStrength": -4.03,
       "volumeRatio": 0.26,
@@ -642,8 +642,8 @@
       "dividendYield": 0.0,
       "relStrength": -4.85,
       "volumeRatio": 0.37,
-      "newsScore": -0.0,
-      "newsHeadline": "Cathie Wood Bought Archer Aviation Four Sessions in a Row. Here’s What It Means for a 65-Year-Old With $100,000 in ACHR",
+      "newsScore": 0.1,
+      "newsHeadline": "Why Is Boeing (BA) Winning Fresh Dreamliner Orders So Important Now?",
       "url": "https://finance.yahoo.com/quote/BA",
       "sectorPe": 19.9
     }
