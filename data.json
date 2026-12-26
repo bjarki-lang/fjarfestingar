@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T22:16:14.262163+00:00",
+  "updated": "2026-12-26T03:39:56.759657+00:00",
   "us": [
     {
       "ticker": "AAPL",
@@ -39,8 +39,8 @@
       "dividendYield": 0.31,
       "relStrength": -6.24,
       "volumeRatio": 0.29,
-      "newsScore": 0.7,
-      "newsHeadline": "Billionaire George Soros’ Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
+      "newsScore": 0.9,
+      "newsHeadline": "Apple shoppers face a surprising deadline after Christmas",
       "url": "https://finance.yahoo.com/quote/AAPL",
       "sectorPe": 26.0
     },
@@ -82,8 +82,8 @@
       "dividendYield": 0.84,
       "relStrength": -8.21,
       "volumeRatio": 0.26,
-      "newsScore": 0.4,
-      "newsHeadline": "Is Microsoft (MSFT) Fully Valued Following Its Bosch AI Partnership?",
+      "newsScore": 0.5,
+      "newsHeadline": "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
       "url": "https://finance.yahoo.com/quote/MSFT",
       "sectorPe": 26.0
     },
@@ -125,7 +125,7 @@
       "dividendYield": 0.71,
       "relStrength": -8.3,
       "volumeRatio": 0.42,
-      "newsScore": 0.2,
+      "newsScore": 0.5,
       "newsHeadline": "My Christmas message to investors: Jensen Huang isn't your investment strategy",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "sectorPe": 26.0
@@ -168,8 +168,8 @@
       "dividendYield": 0.0,
       "relStrength": 8.73,
       "volumeRatio": 0.33,
-      "newsScore": 0.5,
-      "newsHeadline": "Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022?",
+      "newsScore": 0.6,
+      "newsHeadline": "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
       "url": "https://finance.yahoo.com/quote/AMZN",
       "sectorPe": 229.7
     },
@@ -211,8 +211,8 @@
       "dividendYield": 0.0,
       "relStrength": 0.07,
       "volumeRatio": 0.4,
-      "newsScore": 0.0,
-      "newsHeadline": "Tesla's new $29,990 car comes with an expensive catch",
+      "newsScore": 0.4,
+      "newsHeadline": "Tesla (TSLA) Could Top 500,000 Deliveries In Q4 2026",
       "url": "https://finance.yahoo.com/quote/TSLA",
       "sectorPe": 229.7
     },
@@ -254,8 +254,8 @@
       "dividendYield": 2.12,
       "relStrength": -5.1,
       "volumeRatio": 0.25,
-      "newsScore": 0.2,
-      "newsHeadline": "Grupo Financiero Galicia (GGAL) Stock Gets Fair Value Trim After Analyst Target Cuts",
+      "newsScore": 0.7,
+      "newsHeadline": "Bernie Sanders Renews Push for 10% Credit Card Rate Cap: ‘Would Save Americans $100 Billion a Year’",
       "url": "https://finance.yahoo.com/quote/JPM",
       "sectorPe": 24.7
     },
@@ -341,8 +341,8 @@
       "dividendYield": 2.08,
       "relStrength": NaN,
       "volumeRatio": 0.19,
-      "newsScore": 0.1,
-      "newsHeadline": "If a Stock Market Crash Is Coming, These 3 Healthcare Stocks Are the Smartest Places to Hide",
+      "newsScore": -0.1,
+      "newsHeadline": "What Is Johnson & Johnson (JNJ) Signaling With Its New Blood Cancer Data?",
       "url": "https://finance.yahoo.com/quote/JNJ",
       "sectorPe": 29.6
     },
