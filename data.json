@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T12:16:32.194787+00:00",
+  "updated": "2026-12-27T21:39:36.200652+00:00",
   "us": [
     {
       "ticker": "AAPL",
@@ -39,8 +39,8 @@
       "dividendYield": 0.31,
       "relStrength": -6.24,
       "volumeRatio": 0.29,
-      "newsScore": 0.5,
-      "newsHeadline": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
+      "newsScore": 0.8,
+      "newsHeadline": "3 Stocks I'd Be Comfortable Holding Forever, Starting With Berkshire Hathaway",
       "url": "https://finance.yahoo.com/quote/AAPL",
       "sectorPe": 26.0
     },
@@ -82,8 +82,8 @@
       "dividendYield": 0.84,
       "relStrength": -8.21,
       "volumeRatio": 0.26,
-      "newsScore": 0.5,
-      "newsHeadline": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
+      "newsScore": -0.0,
+      "newsHeadline": "Microsoft Is Down 1.3% in 2026 Despite 48% Azure Growth. January’s Report Must Show Capex Pays",
       "url": "https://finance.yahoo.com/quote/MSFT",
       "sectorPe": 26.0
     },
@@ -125,8 +125,8 @@
       "dividendYield": 0.71,
       "relStrength": -8.3,
       "volumeRatio": 0.42,
-      "newsScore": -0.5,
-      "newsHeadline": "Should You Buy Nvidia Stock Right Now?",
+      "newsScore": 0.1,
+      "newsHeadline": "3 ETFs to Buy and Hold for the Next Decade, According to Vanguard Analysts",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "sectorPe": 26.0
     },
@@ -168,10 +168,10 @@
       "dividendYield": 0.0,
       "relStrength": 8.73,
       "volumeRatio": 0.33,
-      "newsScore": 0.4,
-      "newsHeadline": "UiPath vs. SentinelOne: Here's What Revenue Trends Over the Last Eight Quarters Reveal for Investors",
+      "newsScore": 0.5,
+      "newsHeadline": "Microsoft Is Down 1.3% in 2026 Despite 48% Azure Growth. January’s Report Must Show Capex Pays",
       "url": "https://finance.yahoo.com/quote/AMZN",
-      "sectorPe": 227.3
+      "sectorPe": 229.7
     },
     {
       "ticker": "TSLA",
@@ -201,7 +201,7 @@
         394.02,
         393.52
       ],
-      "pe": 432.4,
+      "pe": 437.2,
       "debtEq": 0.18,
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
@@ -211,10 +211,10 @@
       "dividendYield": 0.0,
       "relStrength": 0.07,
       "volumeRatio": 0.4,
-      "newsScore": 0.6,
-      "newsHeadline": "Tesla, Uber And Lyft’s Robotaxis Could Leave You Stuck In More Traffic — Why ARK Invest Sees Elon Musk’s Tunnels Winning",
+      "newsScore": 0.3,
+      "newsHeadline": "Tesla Sold Its First Cybercab for $29,990. Now January 2 Deliveries Have to Clear 477,000",
       "url": "https://finance.yahoo.com/quote/TSLA",
-      "sectorPe": 227.3
+      "sectorPe": 229.7
     },
     {
       "ticker": "JPM",
@@ -254,10 +254,10 @@
       "dividendYield": 2.12,
       "relStrength": -5.1,
       "volumeRatio": 0.25,
-      "newsScore": -0.1,
-      "newsHeadline": "Forget JPMorgan: SoFi Has More to Lose From a 10% Credit Card Rate Cap",
+      "newsScore": 0.0,
+      "newsHeadline": "What Changed JPMorgan’s View on SmartStop (SMA)?",
       "url": "https://finance.yahoo.com/quote/JPM",
-      "sectorPe": 24.5
+      "sectorPe": 24.7
     },
     {
       "ticker": "V",
@@ -287,7 +287,7 @@
         440.76,
         447.41
       ],
-      "pe": 35.9,
+      "pe": 36.3,
       "debtEq": 0.64,
       "sector": "Financial Services",
       "industry": "Credit Services",
@@ -297,10 +297,10 @@
       "dividendYield": 0.7,
       "relStrength": 1.97,
       "volumeRatio": 0.31,
-      "newsScore": -0.1,
-      "newsHeadline": "S&P Global vs. Visa: Which Financial Stock Is a Better Buy for 2027?",
+      "newsScore": 0.3,
+      "newsHeadline": "3 Stocks I'd Be Comfortable Holding Forever, Starting With Berkshire Hathaway",
       "url": "https://finance.yahoo.com/quote/V",
-      "sectorPe": 24.5
+      "sectorPe": 24.7
     },
     {
       "ticker": "JNJ",
@@ -341,8 +341,8 @@
       "dividendYield": 2.08,
       "relStrength": NaN,
       "volumeRatio": 0.19,
-      "newsScore": -0.3,
-      "newsHeadline": "Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm",
+      "newsScore": 0.1,
+      "newsHeadline": "Starting From $0: The Exact Blueprint to Build $2,000 a Month in Dividend Passive Income",
       "url": "https://finance.yahoo.com/quote/JNJ",
       "sectorPe": 29.6
     },
@@ -428,7 +428,7 @@
       "relStrength": -6.52,
       "volumeRatio": 0.36,
       "newsScore": -0.2,
-      "newsHeadline": "“He Told Us About Coca-Cola And Egged Us On To Buy The Stock.” Ty Cobb’s Baseball Salary Never Topped $40,000, But When He Died In 1961, His Estate Was Worth An Estimated $11.78 Million, All Because Of Two Stocks",
+      "newsHeadline": "Bank of America Picks Top U.S. Consumer Staples Stocks for 2027",
       "url": "https://finance.yahoo.com/quote/KO",
       "sectorPe": 27.1
     },
@@ -470,8 +470,8 @@
       "dividendYield": 2.47,
       "relStrength": -1.57,
       "volumeRatio": 0.23,
-      "newsScore": 0.3,
-      "newsHeadline": "Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm",
+      "newsScore": 0.5,
+      "newsHeadline": "Is Procter & Gamble Stock a Buy Before 2027?",
       "url": "https://finance.yahoo.com/quote/PG",
       "sectorPe": 27.1
     },
@@ -513,10 +513,10 @@
       "dividendYield": 2.67,
       "relStrength": -2.13,
       "volumeRatio": 0.33,
-      "newsScore": 0.1,
-      "newsHeadline": "Is the Stock Market Overvalued? 5 Cheap Stocks According to Hedge Funds",
+      "newsScore": 0.2,
+      "newsHeadline": "Here’s How Much Phillips 66 Stock You’d Need to Own to Collect $2,000 a Month in Passive Income",
       "url": "https://finance.yahoo.com/quote/XOM",
-      "sectorPe": 15.8
+      "sectorPe": 15.9
     },
     {
       "ticker": "CVX",
@@ -546,7 +546,7 @@
         208.5,
         209.73
       ],
-      "pe": 15.1,
+      "pe": 15.4,
       "debtEq": 0.17,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
@@ -556,10 +556,10 @@
       "dividendYield": 3.39,
       "relStrength": -4.03,
       "volumeRatio": 0.26,
-      "newsScore": 0.6,
-      "newsHeadline": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
+      "newsScore": 0.3,
+      "newsHeadline": "4 Dividend Stocks Retirees Should Own in the Final Week of the Year",
       "url": "https://finance.yahoo.com/quote/CVX",
-      "sectorPe": 15.8
+      "sectorPe": 15.9
     },
     {
       "ticker": "CAT",
@@ -642,8 +642,8 @@
       "dividendYield": 0.0,
       "relStrength": -4.85,
       "volumeRatio": 0.37,
-      "newsScore": 0.3,
-      "newsHeadline": "3 Key Takeaways Investors Should Know About Archer Aviation Stock",
+      "newsScore": -0.3,
+      "newsHeadline": "Musk: “Truth Is the First Casualty in War.” A Bill to Pause SpaceX’s Federal Funds Is the Bigger Risk",
       "url": "https://finance.yahoo.com/quote/BA",
       "sectorPe": 19.9
     }
@@ -692,7 +692,7 @@
       "newsScore": 0.3,
       "newsHeadline": "Citi, HSBC and JPMorgan Back $1 Billion India Energy Deal",
       "url": "https://finance.yahoo.com/quote/HSBA.L",
-      "sectorPe": 9.4
+      "sectorPe": 9.5
     },
     {
       "ticker": "AZN.L",
@@ -724,7 +724,7 @@
         13858.0,
         13916.0
       ],
-      "pe": 26.4,
+      "pe": 26.3,
       "debtEq": 0.66,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
@@ -737,7 +737,7 @@
       "newsScore": 0.6,
       "newsHeadline": "AstraZeneca’s (AZN) Broad Base and R&D Pipeline Anchor Growth Outlook",
       "url": "https://finance.yahoo.com/quote/AZN.L",
-      "sectorPe": 26.4
+      "sectorPe": 26.3
     },
     {
       "ticker": "SHEL.L",
@@ -780,7 +780,7 @@
       "relStrength": 3.5,
       "volumeRatio": 0.21,
       "newsScore": 0.6,
-      "newsHeadline": "Are Investors Undervaluing OMV (OMVKY) Right Now?",
+      "newsHeadline": "How Investors Are Reacting To Shopify (SHOP) Shell Launch And Holiday Sales",
       "url": "https://finance.yahoo.com/quote/SHEL.L",
       "sectorPe": 8.9
     },
@@ -859,7 +859,7 @@
         408.15,
         409.75
       ],
-      "pe": 8.0,
+      "pe": 8.2,
       "debtEq": null,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
@@ -869,10 +869,10 @@
       "dividendYield": 2.81,
       "relStrength": -2.39,
       "volumeRatio": 0.13,
-      "newsScore": 0.1,
-      "newsHeadline": "73% of Investors Expect AI Spending to Peak by 2028. Should You Sell Nvidia, Microsoft, or Oracle Stock?",
+      "newsScore": 0.0,
+      "newsHeadline": "Barclays Sees Anthropic’s Quarterly Growth Slowing to About 14%: “We See 4Q as the Trough.” Time to Buy?",
       "url": "https://finance.yahoo.com/quote/BARC.L",
-      "sectorPe": 9.4
+      "sectorPe": 9.5
     }
   ],
   "benchmarks": {
