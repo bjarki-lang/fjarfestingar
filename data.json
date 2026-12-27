@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T03:11:08.450346+00:00",
+  "updated": "2026-12-27T12:16:32.194787+00:00",
   "us": [
     {
       "ticker": "AAPL",
@@ -39,8 +39,8 @@
       "dividendYield": 0.31,
       "relStrength": -6.24,
       "volumeRatio": 0.29,
-      "newsScore": 0.6,
-      "newsHeadline": "Apple and Warren Buffett's Berkshire Hathaway were the AI trade's best hedges in 2026: Chart of the Day",
+      "newsScore": 0.5,
+      "newsHeadline": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
       "url": "https://finance.yahoo.com/quote/AAPL",
       "sectorPe": 26.0
     },
@@ -125,8 +125,8 @@
       "dividendYield": 0.71,
       "relStrength": -8.3,
       "volumeRatio": 0.42,
-      "newsScore": 0.2,
-      "newsHeadline": "Cathie Wood Just Sold Nvidia Stock and Bought Archer Aviation. Should Investors Follow Suit for 2027?",
+      "newsScore": -0.5,
+      "newsHeadline": "Should You Buy Nvidia Stock Right Now?",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "sectorPe": 26.0
     },
@@ -168,8 +168,8 @@
       "dividendYield": 0.0,
       "relStrength": 8.73,
       "volumeRatio": 0.33,
-      "newsScore": 0.5,
-      "newsHeadline": "Jeff Bezos Paid $10,000 for His Amazon Founder’s Stock. MacKenzie Scott Left Their Divorce With $38 Billion of It, Untaxed. The Same IRS Rule Leaves a 69-Year-Old Who Took 2,000 Shares in Hers With a $100,000 Tax Bill",
+      "newsScore": 0.4,
+      "newsHeadline": "UiPath vs. SentinelOne: Here's What Revenue Trends Over the Last Eight Quarters Reveal for Investors",
       "url": "https://finance.yahoo.com/quote/AMZN",
       "sectorPe": 227.3
     },
@@ -211,8 +211,8 @@
       "dividendYield": 0.0,
       "relStrength": 0.07,
       "volumeRatio": 0.4,
-      "newsScore": 0.3,
-      "newsHeadline": "America Got Left Behind on EV Tech",
+      "newsScore": 0.6,
+      "newsHeadline": "Tesla, Uber And Lyft’s Robotaxis Could Leave You Stuck In More Traffic — Why ARK Invest Sees Elon Musk’s Tunnels Winning",
       "url": "https://finance.yahoo.com/quote/TSLA",
       "sectorPe": 227.3
     },
@@ -255,7 +255,7 @@
       "relStrength": -5.1,
       "volumeRatio": 0.25,
       "newsScore": -0.1,
-      "newsHeadline": "Is the Stock Market Overvalued? 5 Cheap Stocks According to Hedge Funds",
+      "newsHeadline": "Forget JPMorgan: SoFi Has More to Lose From a 10% Credit Card Rate Cap",
       "url": "https://finance.yahoo.com/quote/JPM",
       "sectorPe": 24.5
     },
@@ -427,8 +427,8 @@
       "dividendYield": 2.25,
       "relStrength": -6.52,
       "volumeRatio": 0.36,
-      "newsScore": 0.2,
-      "newsHeadline": "Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm",
+      "newsScore": -0.2,
+      "newsHeadline": "“He Told Us About Coca-Cola And Egged Us On To Buy The Stock.” Ty Cobb’s Baseball Salary Never Topped $40,000, But When He Died In 1961, His Estate Was Worth An Estimated $11.78 Million, All Because Of Two Stocks",
       "url": "https://finance.yahoo.com/quote/KO",
       "sectorPe": 27.1
     },
@@ -773,7 +773,7 @@
       "debtEq": 0.38,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
-      "marketCap": 214832267264,
+      "marketCap": 214753755136,
       "weekHigh52": 4110.0,
       "weekLow52": 2553.77,
       "dividendYield": 3.14,
@@ -824,8 +824,8 @@
       "dividendYield": 3.06,
       "relStrength": -1.37,
       "volumeRatio": 0.13,
-      "newsScore": 0.4,
-      "newsHeadline": "McCormick Stock Hasn’t Had a Year This Bad Since Nixon Resigned",
+      "newsScore": 0.1,
+      "newsHeadline": "Why McCormick (MKC) Is Getting Attention Today",
       "url": "https://finance.yahoo.com/quote/ULVR.L",
       "sectorPe": 13.9
     },
