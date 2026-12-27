@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T21:10:34.465920+00:00",
+  "updated": "2026-12-27T03:11:08.450346+00:00",
   "us": [
     {
       "ticker": "AAPL",
@@ -39,7 +39,7 @@
       "dividendYield": 0.31,
       "relStrength": -6.24,
       "volumeRatio": 0.29,
-      "newsScore": 0.5,
+      "newsScore": 0.6,
       "newsHeadline": "Apple and Warren Buffett's Berkshire Hathaway were the AI trade's best hedges in 2026: Chart of the Day",
       "url": "https://finance.yahoo.com/quote/AAPL",
       "sectorPe": 26.0
@@ -82,8 +82,8 @@
       "dividendYield": 0.84,
       "relStrength": -8.21,
       "volumeRatio": 0.26,
-      "newsScore": 0.4,
-      "newsHeadline": "He Swears He’ll Never Give an AI Company a Dime. His $900,000 401(k) Just Bought One Without Asking Him, and the Wrong Way Out Comes With a $120,600 Tax Bill",
+      "newsScore": 0.5,
+      "newsHeadline": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
       "url": "https://finance.yahoo.com/quote/MSFT",
       "sectorPe": 26.0
     },
@@ -125,8 +125,8 @@
       "dividendYield": 0.71,
       "relStrength": -8.3,
       "volumeRatio": 0.42,
-      "newsScore": 0.4,
-      "newsHeadline": "Michael Burry Sold His Nvidia Stake Within a Week, and He’s Building a New Position in This AI Chip Stock Instead",
+      "newsScore": 0.2,
+      "newsHeadline": "Cathie Wood Just Sold Nvidia Stock and Bought Archer Aviation. Should Investors Follow Suit for 2027?",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "sectorPe": 26.0
     },
@@ -168,10 +168,10 @@
       "dividendYield": 0.0,
       "relStrength": 8.73,
       "volumeRatio": 0.33,
-      "newsScore": 0.4,
-      "newsHeadline": "Should Joint Employer Ruling Require Action From Amazon (AMZN) Investors?",
+      "newsScore": 0.5,
+      "newsHeadline": "Jeff Bezos Paid $10,000 for His Amazon Founder’s Stock. MacKenzie Scott Left Their Divorce With $38 Billion of It, Untaxed. The Same IRS Rule Leaves a 69-Year-Old Who Took 2,000 Shares in Hers With a $100,000 Tax Bill",
       "url": "https://finance.yahoo.com/quote/AMZN",
-      "sectorPe": 229.7
+      "sectorPe": 227.3
     },
     {
       "ticker": "TSLA",
@@ -201,7 +201,7 @@
         394.02,
         393.52
       ],
-      "pe": 437.2,
+      "pe": 432.4,
       "debtEq": 0.18,
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
@@ -211,10 +211,10 @@
       "dividendYield": 0.0,
       "relStrength": 0.07,
       "volumeRatio": 0.4,
-      "newsScore": 0.1,
-      "newsHeadline": "Truckers have been waiting for electric semis. Now Tesla’s are ready to roll.",
+      "newsScore": 0.3,
+      "newsHeadline": "America Got Left Behind on EV Tech",
       "url": "https://finance.yahoo.com/quote/TSLA",
-      "sectorPe": 229.7
+      "sectorPe": 227.3
     },
     {
       "ticker": "JPM",
@@ -254,10 +254,10 @@
       "dividendYield": 2.12,
       "relStrength": -5.1,
       "volumeRatio": 0.25,
-      "newsScore": -0.3,
-      "newsHeadline": "DoorDash Needs $13 Billion in Cash for Instacart. It Has $6 Billion",
+      "newsScore": -0.1,
+      "newsHeadline": "Is the Stock Market Overvalued? 5 Cheap Stocks According to Hedge Funds",
       "url": "https://finance.yahoo.com/quote/JPM",
-      "sectorPe": 24.7
+      "sectorPe": 24.5
     },
     {
       "ticker": "V",
@@ -287,7 +287,7 @@
         440.76,
         447.41
       ],
-      "pe": 36.3,
+      "pe": 35.9,
       "debtEq": 0.64,
       "sector": "Financial Services",
       "industry": "Credit Services",
@@ -300,7 +300,7 @@
       "newsScore": -0.1,
       "newsHeadline": "S&P Global vs. Visa: Which Financial Stock Is a Better Buy for 2027?",
       "url": "https://finance.yahoo.com/quote/V",
-      "sectorPe": 24.7
+      "sectorPe": 24.5
     },
     {
       "ticker": "JNJ",
@@ -341,8 +341,8 @@
       "dividendYield": 2.08,
       "relStrength": NaN,
       "volumeRatio": 0.19,
-      "newsScore": -0.2,
-      "newsHeadline": "He Inherited Family Money, Wrote Science Fiction in Tahiti and Set One Goal in 1995: Live on His Dividends. They Paid About $14,200 That Year and $86,600 in 2017",
+      "newsScore": -0.3,
+      "newsHeadline": "Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm",
       "url": "https://finance.yahoo.com/quote/JNJ",
       "sectorPe": 29.6
     },
@@ -427,8 +427,8 @@
       "dividendYield": 2.25,
       "relStrength": -6.52,
       "volumeRatio": 0.36,
-      "newsScore": 0.1,
-      "newsHeadline": "3 Reasons to Buy Coca-Cola Stock Before 2027",
+      "newsScore": 0.2,
+      "newsHeadline": "Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm",
       "url": "https://finance.yahoo.com/quote/KO",
       "sectorPe": 27.1
     },
@@ -471,7 +471,7 @@
       "relStrength": -1.57,
       "volumeRatio": 0.23,
       "newsScore": 0.3,
-      "newsHeadline": "Need $3,200 a Month When You Retire at 65? Here’s How Much You Need in Your Portfolio.",
+      "newsHeadline": "Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm",
       "url": "https://finance.yahoo.com/quote/PG",
       "sectorPe": 27.1
     },
@@ -514,9 +514,9 @@
       "relStrength": -2.13,
       "volumeRatio": 0.33,
       "newsScore": 0.1,
-      "newsHeadline": "Need $3,200 a Month When You Retire at 65? Here’s How Much You Need in Your Portfolio.",
+      "newsHeadline": "Is the Stock Market Overvalued? 5 Cheap Stocks According to Hedge Funds",
       "url": "https://finance.yahoo.com/quote/XOM",
-      "sectorPe": 15.9
+      "sectorPe": 15.8
     },
     {
       "ticker": "CVX",
@@ -546,7 +546,7 @@
         208.5,
         209.73
       ],
-      "pe": 15.4,
+      "pe": 15.1,
       "debtEq": 0.17,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
@@ -556,10 +556,10 @@
       "dividendYield": 3.39,
       "relStrength": -4.03,
       "volumeRatio": 0.26,
-      "newsScore": 0.5,
-      "newsHeadline": "Chevron vs. Enbridge: Which Energy Stock Is a Better Buy for 2027?",
+      "newsScore": 0.6,
+      "newsHeadline": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
       "url": "https://finance.yahoo.com/quote/CVX",
-      "sectorPe": 15.9
+      "sectorPe": 15.8
     },
     {
       "ticker": "CAT",
@@ -643,7 +643,7 @@
       "relStrength": -4.85,
       "volumeRatio": 0.37,
       "newsScore": 0.3,
-      "newsHeadline": "UPS Pays $5.4 Billion in Dividends and Just Ordered 20 Boeing 777s. Can Its Cash Cover Both?",
+      "newsHeadline": "3 Key Takeaways Investors Should Know About Archer Aviation Stock",
       "url": "https://finance.yahoo.com/quote/BA",
       "sectorPe": 19.9
     }
@@ -692,7 +692,7 @@
       "newsScore": 0.3,
       "newsHeadline": "Citi, HSBC and JPMorgan Back $1 Billion India Energy Deal",
       "url": "https://finance.yahoo.com/quote/HSBA.L",
-      "sectorPe": 9.5
+      "sectorPe": 9.4
     },
     {
       "ticker": "AZN.L",
@@ -724,7 +724,7 @@
         13858.0,
         13916.0
       ],
-      "pe": 26.3,
+      "pe": 26.4,
       "debtEq": 0.66,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
@@ -737,7 +737,7 @@
       "newsScore": 0.6,
       "newsHeadline": "AstraZeneca’s (AZN) Broad Base and R&D Pipeline Anchor Growth Outlook",
       "url": "https://finance.yahoo.com/quote/AZN.L",
-      "sectorPe": 26.3
+      "sectorPe": 26.4
     },
     {
       "ticker": "SHEL.L",
@@ -779,8 +779,8 @@
       "dividendYield": 3.14,
       "relStrength": 3.5,
       "volumeRatio": 0.21,
-      "newsScore": 0.5,
-      "newsHeadline": "Shell (SHEL) Is Up 1.16% in One Week: What You Should Know",
+      "newsScore": 0.6,
+      "newsHeadline": "Are Investors Undervaluing OMV (OMVKY) Right Now?",
       "url": "https://finance.yahoo.com/quote/SHEL.L",
       "sectorPe": 8.9
     },
@@ -859,7 +859,7 @@
         408.15,
         409.75
       ],
-      "pe": 8.2,
+      "pe": 8.0,
       "debtEq": null,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
@@ -872,7 +872,7 @@
       "newsScore": 0.1,
       "newsHeadline": "73% of Investors Expect AI Spending to Peak by 2028. Should You Sell Nvidia, Microsoft, or Oracle Stock?",
       "url": "https://finance.yahoo.com/quote/BARC.L",
-      "sectorPe": 9.5
+      "sectorPe": 9.4
     }
   ],
   "benchmarks": {
