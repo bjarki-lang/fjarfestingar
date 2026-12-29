@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-28T14:59:20.436869+00:00",
+  "updated": "2026-12-29T01:20:20.497741+00:00",
   "us": [
     {
       "ticker": "AAPL",
       "name": "Apple Inc.",
-      "price": 343.65,
-      "chg": -0.58,
+      "price": NaN,
+      "chg": NaN,
       "hist": [
         354.0,
         351.19,
@@ -26,28 +26,28 @@
         341.54,
         342.43,
         345.67,
-        343.65
+        NaN
       ],
       "pe": 38.3,
       "debtEq": 0.84,
       "sector": "Technology",
       "industry": "Consumer Electronics",
-      "marketCap": 4994057109504,
+      "marketCap": 4995582787584,
       "weekHigh52": 360.83,
       "weekLow52": 243.42,
       "dividendYield": 0.31,
-      "relStrength": -3.56,
-      "volumeRatio": 0.08,
-      "newsScore": -0.2,
+      "relStrength": NaN,
+      "volumeRatio": 0.51,
+      "newsScore": -0.4,
       "newsHeadline": "Lamborghini sells 10,000+ cars a year: Why its CEO says no to EVs",
       "url": "https://finance.yahoo.com/quote/AAPL",
-      "sectorPe": 25.8
+      "sectorPe": 25.9
     },
     {
       "ticker": "MSFT",
       "name": "Microsoft Corporation",
-      "price": 463.14,
-      "chg": -0.75,
+      "price": NaN,
+      "chg": NaN,
       "hist": [
         487.2,
         475.46,
@@ -68,28 +68,28 @@
         458.91,
         460.21,
         466.63,
-        463.14
+        NaN
       ],
       "pe": 24.2,
       "debtEq": 0.28,
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "marketCap": 3439367815168,
+      "marketCap": 3443749289984,
       "weekHigh52": 559.15,
       "weekLow52": 349.2,
       "dividendYield": 0.84,
-      "relStrength": -5.58,
-      "volumeRatio": 0.05,
-      "newsScore": -0.3,
+      "relStrength": NaN,
+      "volumeRatio": 0.39,
+      "newsScore": -0.6,
       "newsHeadline": "Microsoft CEO Satya Nadella just delivered a warning on the AI spending frenzy",
       "url": "https://finance.yahoo.com/quote/MSFT",
-      "sectorPe": 25.8
+      "sectorPe": 25.9
     },
     {
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 139.24,
-      "chg": -1.83,
+      "price": NaN,
+      "chg": NaN,
       "hist": [
         152.31,
         156.42,
@@ -110,28 +110,28 @@
         134.93,
         140.81,
         141.83,
-        139.24
+        NaN
       ],
-      "pe": 15.0,
+      "pe": 15.2,
       "debtEq": 0.15,
       "sector": "Technology",
       "industry": "Semiconductors",
-      "marketCap": 3341760069632,
+      "marketCap": 3404400164864,
       "weekHigh52": 243.37,
       "weekLow52": 118.25,
       "dividendYield": 0.71,
-      "relStrength": -9.22,
-      "volumeRatio": 0.11,
-      "newsScore": 0.1,
-      "newsHeadline": "Dollar climbs on chip curbs, Cuba strikes",
+      "relStrength": NaN,
+      "volumeRatio": 0.52,
+      "newsScore": -0.4,
+      "newsHeadline": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?",
       "url": "https://finance.yahoo.com/quote/NVDA",
-      "sectorPe": 25.8
+      "sectorPe": 25.9
     },
     {
       "ticker": "AMZN",
       "name": "Amazon.com, Inc.",
-      "price": 272.85,
-      "chg": -0.5,
+      "price": NaN,
+      "chg": NaN,
       "hist": [
         258.74,
         262.48,
@@ -152,28 +152,28 @@
         272.83,
         273.24,
         274.21,
-        272.85
+        NaN
       ],
-      "pe": 22.1,
+      "pe": 22.2,
       "debtEq": 0.5,
       "sector": "Consumer Cyclical",
       "industry": "Internet Retail",
-      "marketCap": 2950364659712,
+      "marketCap": 2963232522240,
       "weekHigh52": 287.2,
       "weekLow52": 196.0,
       "dividendYield": 0.0,
-      "relStrength": 4.81,
-      "volumeRatio": 0.06,
-      "newsScore": 0.1,
-      "newsHeadline": "Inflation Could Fall To Near 2%. Buy Long Bonds?",
+      "relStrength": NaN,
+      "volumeRatio": 0.51,
+      "newsScore": -0.3,
+      "newsHeadline": "Amazon AI health assistant flaw could have exposed patient data, FT reports",
       "url": "https://finance.yahoo.com/quote/AMZN",
-      "sectorPe": 222.6
+      "sectorPe": 223.1
     },
     {
       "ticker": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 380.72,
-      "chg": -3.25,
+      "price": NaN,
+      "chg": NaN,
       "hist": [
         413.73,
         424.46,
@@ -194,28 +194,28 @@
         392.16,
         394.02,
         393.52,
-        380.72
+        NaN
       ],
-      "pe": 423.0,
+      "pe": 424.0,
       "debtEq": 0.18,
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
-      "marketCap": 1504893992960,
+      "marketCap": 1525092581376,
       "weekHigh52": 469.4,
       "weekLow52": 297.38,
       "dividendYield": 0.0,
-      "relStrength": -8.62,
-      "volumeRatio": 0.17,
-      "newsScore": -0.3,
-      "newsHeadline": "Michael Burry Puts Uber in His “Fat Pitches” Zone. AI Robotaxis Don’t Scare Him",
+      "relStrength": NaN,
+      "volumeRatio": 0.64,
+      "newsScore": 0.0,
+      "newsHeadline": "Alphabet’s Waymo Robotaxis Get Green Light In Pennsylvania Ahead Of Tesla Or Zoox",
       "url": "https://finance.yahoo.com/quote/TSLA",
-      "sectorPe": 222.6
+      "sectorPe": 223.1
     },
     {
       "ticker": "JPM",
       "name": "JP Morgan Chase & Co.",
-      "price": 310.86,
-      "chg": -0.28,
+      "price": NaN,
+      "chg": NaN,
       "hist": [
         322.31,
         324.11,
@@ -236,28 +236,28 @@
         307.5,
         308.99,
         311.5,
-        310.86
+        NaN
       ],
-      "pe": 13.0,
+      "pe": 13.1,
       "debtEq": null,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
-      "marketCap": 825522782208,
+      "marketCap": 827009990656,
       "weekHigh52": 366.5,
       "weekLow52": 279.1,
       "dividendYield": 2.12,
-      "relStrength": -4.19,
-      "volumeRatio": 0.03,
-      "newsScore": 0.4,
-      "newsHeadline": "Wells Fargo Eyes Stablecoin Launch in 2027: Will Fee Income Benefit?",
+      "relStrength": NaN,
+      "volumeRatio": 0.47,
+      "newsScore": 0.1,
+      "newsHeadline": "JPMorgan Chase (JPM), What Is Behind The Fresh Attention Now?",
       "url": "https://finance.yahoo.com/quote/JPM",
-      "sectorPe": 24.6
+      "sectorPe": 24.5
     },
     {
       "ticker": "V",
       "name": "Visa Inc.",
-      "price": 447.22,
-      "chg": -0.05,
+      "price": NaN,
+      "chg": NaN,
       "hist": [
         428.75,
         424.97,
@@ -278,28 +278,28 @@
         438.72,
         440.76,
         447.41,
-        447.22
+        NaN
       ],
-      "pe": 36.3,
+      "pe": 35.9,
       "debtEq": 0.64,
       "sector": "Financial Services",
       "industry": "Credit Services",
-      "marketCap": 833751875584,
-      "weekHigh52": 447.92,
+      "marketCap": 833490845696,
+      "weekHigh52": 448.63,
       "weekLow52": 293.89,
       "dividendYield": 0.7,
-      "relStrength": 3.67,
-      "volumeRatio": 0.05,
-      "newsScore": 0.3,
-      "newsHeadline": "3 Stocks I'd Be Comfortable Holding Forever, Starting With Berkshire Hathaway",
+      "relStrength": NaN,
+      "volumeRatio": 0.5,
+      "newsScore": 0.2,
+      "newsHeadline": "Top Analyst Reports for Apple, Visa & Cisco",
       "url": "https://finance.yahoo.com/quote/V",
-      "sectorPe": 24.6
+      "sectorPe": 24.5
     },
     {
       "ticker": "JNJ",
       "name": "Johnson & Johnson",
-      "price": 258.61,
-      "chg": 0.35,
+      "price": NaN,
+      "chg": NaN,
       "hist": [
         270.96,
         265.81,
@@ -320,28 +320,28 @@
         254.42,
         256.17,
         257.76,
-        258.61
+        NaN
       ],
-      "pe": 39.2,
+      "pe": 39.3,
       "debtEq": 0.55,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
-      "marketCap": 622542520320,
+      "marketCap": 623806316544,
       "weekHigh52": 290.25,
       "weekLow52": 200.91,
       "dividendYield": 2.08,
-      "relStrength": -5.2,
-      "volumeRatio": 0.03,
-      "newsScore": -0.3,
-      "newsHeadline": "Learn Why The Bull Case For J&J Stock Could Change Following Ollin Biosciences Acquisition",
+      "relStrength": NaN,
+      "volumeRatio": 0.49,
+      "newsScore": -0.4,
+      "newsHeadline": "You Could Have Seen Halozyme Stock's Run Coming",
       "url": "https://finance.yahoo.com/quote/JNJ",
-      "sectorPe": 29.6
+      "sectorPe": 29.8
     },
     {
       "ticker": "UNH",
       "name": "UnitedHealth Group Incorporated",
-      "price": 350.84,
-      "chg": 0.16,
+      "price": NaN,
+      "chg": NaN,
       "hist": [
         352.86,
         348.35,
@@ -362,28 +362,28 @@
         344.11,
         346.31,
         350.35,
-        350.84
+        NaN
       ],
-      "pe": 20.0,
+      "pe": 20.3,
       "debtEq": 0.7,
       "sector": "Healthcare",
       "industry": "Healthcare Plans",
-      "marketCap": 314360561664,
+      "marketCap": 318276173824,
       "weekHigh52": 461.62,
       "weekLow52": 255.97,
       "dividendYield": 2.65,
-      "relStrength": -1.21,
-      "volumeRatio": 0.03,
-      "newsScore": 0.7,
-      "newsHeadline": "Why CVS Health Stock Costs Less Than Slower-Growing Peers",
+      "relStrength": NaN,
+      "volumeRatio": 0.59,
+      "newsScore": 0.4,
+      "newsHeadline": "UnitedHealth (UNH) Stock May Look Reasonable After Higher Bid News",
       "url": "https://finance.yahoo.com/quote/UNH",
-      "sectorPe": 29.6
+      "sectorPe": 29.8
     },
     {
       "ticker": "KO",
       "name": "Coca-Cola Company (The)",
-      "price": 94.6,
-      "chg": 0.47,
+      "price": NaN,
+      "chg": NaN,
       "hist": [
         95.41,
         93.98,
@@ -404,28 +404,28 @@
         93.28,
         93.59,
         94.07,
-        94.6
+        NaN
       ],
-      "pe": 27.7,
+      "pe": 27.8,
       "debtEq": 1.07,
       "sector": "Consumer Defensive",
       "industry": "Beverages - Non-Alcoholic",
-      "marketCap": 406959947776,
+      "marketCap": 408078450688,
       "weekHigh52": 100.56,
       "weekLow52": 67.27,
       "dividendYield": 2.25,
-      "relStrength": -1.49,
-      "volumeRatio": 0.06,
-      "newsScore": 0.8,
-      "newsHeadline": "What Would $10,000 in Coca-Cola Look Like After Reinvesting Every Dividend for 15 Years?",
+      "relStrength": NaN,
+      "volumeRatio": 0.48,
+      "newsScore": 0.4,
+      "newsHeadline": "What Coca-Cola (KO) Holders Bought Into",
       "url": "https://finance.yahoo.com/quote/KO",
       "sectorPe": 27.1
     },
     {
       "ticker": "PG",
       "name": "Procter & Gamble Company (The)",
-      "price": 175.82,
-      "chg": -0.32,
+      "price": NaN,
+      "chg": NaN,
       "hist": [
         172.96,
         172.02,
@@ -446,28 +446,28 @@
         173.94,
         175.13,
         176.49,
-        175.82
+        NaN
       ],
-      "pe": 26.5,
+      "pe": 26.4,
       "debtEq": 0.7,
       "sector": "Consumer Defensive",
       "industry": "Household & Personal Products",
-      "marketCap": 407512645632,
+      "marketCap": 406423273472,
       "weekHigh52": 178.24,
       "weekLow52": 137.62,
       "dividendYield": 2.47,
-      "relStrength": 1.01,
-      "volumeRatio": 0.04,
-      "newsScore": 0.3,
-      "newsHeadline": "Kimberly-Clark Stock At $103: Is The Dividend Safe?",
+      "relStrength": NaN,
+      "volumeRatio": 0.59,
+      "newsScore": 0.5,
+      "newsHeadline": "Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm",
       "url": "https://finance.yahoo.com/quote/PG",
       "sectorPe": 27.1
     },
     {
       "ticker": "XOM",
       "name": "ExxonMobil Holdings Corporation",
-      "price": 161.13,
-      "chg": 0.59,
+      "price": NaN,
+      "chg": NaN,
       "hist": [
         161.5,
         162.11,
@@ -488,28 +488,28 @@
         158.67,
         159.18,
         160.16,
-        161.13
+        NaN
       ],
       "pe": 16.6,
       "debtEq": 0.13,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
-      "marketCap": 657285120000,
+      "marketCap": 658386518016,
       "weekHigh52": 188.5,
       "weekLow52": 118.27,
       "dividendYield": 2.67,
-      "relStrength": -0.87,
-      "volumeRatio": 0.05,
-      "newsScore": 0.1,
-      "newsHeadline": "Chevron Stock And Other Oil Giants With More Ways To Profit From Crude",
+      "relStrength": NaN,
+      "volumeRatio": 0.68,
+      "newsScore": 0.2,
+      "newsHeadline": "Will The Cuba Strike Raise Gas Prices From $3.32 A Gallon?",
       "url": "https://finance.yahoo.com/quote/XOM",
-      "sectorPe": 16.1
+      "sectorPe": 16.0
     },
     {
       "ticker": "CVX",
       "name": "Chevron Corporation",
-      "price": 211.88,
-      "chg": 0.99,
+      "price": NaN,
+      "chg": NaN,
       "hist": [
         211.99,
         213.61,
@@ -530,28 +530,28 @@
         208.29,
         208.5,
         209.73,
-        211.88
+        NaN
       ],
-      "pe": 15.6,
+      "pe": 15.3,
       "debtEq": 0.17,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
-      "marketCap": 413431627776,
+      "marketCap": 416026787840,
       "weekHigh52": 236.48,
       "weekLow52": 150.09,
       "dividendYield": 3.39,
-      "relStrength": -0.69,
-      "volumeRatio": 0.05,
-      "newsScore": 0.3,
-      "newsHeadline": "These Blue Chip Dividend Stocks Have a Habit of Raising Payouts in January",
+      "relStrength": NaN,
+      "volumeRatio": 0.75,
+      "newsScore": 0.1,
+      "newsHeadline": "Could You Have Seen Venture Global Stock's Run Coming?",
       "url": "https://finance.yahoo.com/quote/CVX",
-      "sectorPe": 16.1
+      "sectorPe": 16.0
     },
     {
       "ticker": "CAT",
       "name": "Caterpillar, Inc.",
-      "price": 583.32,
-      "chg": -0.9,
+      "price": NaN,
+      "chg": NaN,
       "hist": [
         572.28,
         590.01,
@@ -572,28 +572,28 @@
         574.32,
         586.4,
         588.78,
-        583.32
+        NaN
       ],
-      "pe": 22.9,
+      "pe": 23.0,
       "debtEq": 2.1,
       "sector": "Industrials",
       "industry": "Farm & Heavy Construction Machinery",
-      "marketCap": 266923835392,
+      "marketCap": 268292046848,
       "weekHigh52": 1073.46,
       "weekLow52": 508.11,
       "dividendYield": 1.11,
-      "relStrength": 1.29,
-      "volumeRatio": 0.05,
-      "newsScore": 0.1,
-      "newsHeadline": "Billionaire Bill Gates’ Foundation Saw $1.6 Billion Disappear From a Single Stock in Just 3 Months",
+      "relStrength": NaN,
+      "volumeRatio": 0.61,
+      "newsScore": -0.0,
+      "newsHeadline": "Musk: AI’s Limiting Factor Is “Fundamentally Electric Power.” That’s Good News for GE Vernova",
       "url": "https://finance.yahoo.com/quote/CAT",
-      "sectorPe": 19.8
+      "sectorPe": 19.9
     },
     {
       "ticker": "BA",
       "name": "Boeing Company (The)",
-      "price": 161.1,
-      "chg": -0.61,
+      "price": NaN,
+      "chg": NaN,
       "hist": [
         171.02,
         173.57,
@@ -614,22 +614,22 @@
         161.02,
         161.19,
         162.22,
-        161.1
+        NaN
       ],
-      "pe": 16.6,
+      "pe": 16.7,
       "debtEq": 7.39,
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
-      "marketCap": 127663685632,
+      "marketCap": 128170852352,
       "weekHigh52": 254.35,
       "weekLow52": 147.97,
       "dividendYield": 0.0,
-      "relStrength": -6.44,
-      "volumeRatio": 0.05,
-      "newsScore": 0.9,
-      "newsHeadline": "What Really Moves Joby Stock Before FAA Approval?",
+      "relStrength": NaN,
+      "volumeRatio": 0.65,
+      "newsScore": 0.0,
+      "newsHeadline": "Archer Aviation (ACHR) Stock: Boeing Deal, Defense Expansion and Cash Burn Shape 2027 Outlook",
       "url": "https://finance.yahoo.com/quote/BA",
-      "sectorPe": 19.8
+      "sectorPe": 19.9
     }
   ],
   "uk": [
@@ -676,7 +676,7 @@
       "newsScore": 0.3,
       "newsHeadline": "Citi, HSBC and JPMorgan Back $1 Billion India Energy Deal",
       "url": "https://finance.yahoo.com/quote/HSBA.L",
-      "sectorPe": 9.5
+      "sectorPe": 9.4
     },
     {
       "ticker": "AZN.L",
@@ -708,7 +708,7 @@
         13858.0,
         13916.0
       ],
-      "pe": 26.3,
+      "pe": 26.4,
       "debtEq": 0.66,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
@@ -721,7 +721,7 @@
       "newsScore": 0.6,
       "newsHeadline": "AstraZeneca’s (AZN) Broad Base and R&D Pipeline Anchor Growth Outlook",
       "url": "https://finance.yahoo.com/quote/AZN.L",
-      "sectorPe": 26.3
+      "sectorPe": 26.4
     },
     {
       "ticker": "SHEL.L",
@@ -763,8 +763,8 @@
       "dividendYield": 3.14,
       "relStrength": 3.5,
       "volumeRatio": 0.21,
-      "newsScore": 0.3,
-      "newsHeadline": "Chevron Stock And Other Oil Giants With More Ways To Profit From Crude",
+      "newsScore": 0.1,
+      "newsHeadline": "Hornbeck Offshore Signs Five-Year Shell Agreements",
       "url": "https://finance.yahoo.com/quote/SHEL.L",
       "sectorPe": 8.9
     },
@@ -843,7 +843,7 @@
         408.15,
         409.75
       ],
-      "pe": 8.2,
+      "pe": 8.0,
       "debtEq": null,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
@@ -853,14 +853,14 @@
       "dividendYield": 2.81,
       "relStrength": -2.39,
       "volumeRatio": 0.13,
-      "newsScore": 0.0,
-      "newsHeadline": "Barclays Sees Anthropic’s Quarterly Growth Slowing to About 14%: “We See 4Q as the Trough.” Time to Buy?",
+      "newsScore": -0.0,
+      "newsHeadline": "Barclays (LSE:BARC), Why Is It Getting Attention Today?",
       "url": "https://finance.yahoo.com/quote/BARC.L",
-      "sectorPe": 9.5
+      "sectorPe": 9.4
     }
   ],
   "benchmarks": {
-    "us": 0.64,
+    "us": 1.01,
     "uk": 4.5
   }
 }
