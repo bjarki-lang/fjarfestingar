@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T22:55:15.887965+00:00",
+  "updated": "2026-12-30T03:58:07.764304+00:00",
   "us": [
     {
       "ticker": "AAPL",
@@ -39,8 +39,8 @@
       "dividendYield": 0.31,
       "relStrength": -3.65,
       "volumeRatio": 0.48,
-      "newsScore": 0.4,
-      "newsHeadline": "Tim Cook Was Told He’d Be ‘a Fool’ to Leave Compaq for Apple in 1998. Apple Promised to Buy Back His Stock Options for $3 Million if He Wanted Out. He Cashed Them In Early, and They Would Be Worth $27 Billion Today",
+      "newsScore": 0.5,
+      "newsHeadline": "Dow, S&P 500, Nasdaq Futures Recover Overnight Ahead Of Fed December Minutes — PANW, RBLX, AAPL, FTNT In Focus",
       "url": "https://finance.yahoo.com/quote/AAPL",
       "sectorPe": 25.8
     },
@@ -82,7 +82,7 @@
       "dividendYield": 0.85,
       "relStrength": -5.87,
       "volumeRatio": 0.43,
-      "newsScore": -0.0,
+      "newsScore": 0.3,
       "newsHeadline": "Can Oracle survive its massive AI bet?",
       "url": "https://finance.yahoo.com/quote/MSFT",
       "sectorPe": 25.8
@@ -115,7 +115,7 @@
         141.85,
         140.11
       ],
-      "pe": 15.0,
+      "pe": 15.2,
       "debtEq": 0.15,
       "sector": "Technology",
       "industry": "Semiconductors",
@@ -125,8 +125,8 @@
       "dividendYield": 0.71,
       "relStrength": -8.67,
       "volumeRatio": 0.52,
-      "newsScore": -0.2,
-      "newsHeadline": "New Year's investing resolutions, OpenAI revenue problems, and Disney's healthcare cuts",
+      "newsScore": 0.0,
+      "newsHeadline": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "sectorPe": 25.8
     },
@@ -168,10 +168,10 @@
       "dividendYield": 0.0,
       "relStrength": 5.23,
       "volumeRatio": 0.47,
-      "newsScore": 0.6,
+      "newsScore": 0.2,
       "newsHeadline": "The AI trade has swallowed the stock market. Investors are barely noticing — yet.",
       "url": "https://finance.yahoo.com/quote/AMZN",
-      "sectorPe": 224.5
+      "sectorPe": 222.2
     },
     {
       "ticker": "TSLA",
@@ -201,7 +201,7 @@
         385.83,
         384.24
       ],
-      "pe": 426.9,
+      "pe": 422.2,
       "debtEq": 0.18,
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
@@ -210,11 +210,11 @@
       "weekLow52": 297.38,
       "dividendYield": 0.0,
       "relStrength": -7.79,
-      "volumeRatio": 0.46,
+      "volumeRatio": 0.47,
       "newsScore": 0.2,
       "newsHeadline": "Some of the wildest stuff tech CEOs said in 2026",
       "url": "https://finance.yahoo.com/quote/TSLA",
-      "sectorPe": 224.5
+      "sectorPe": 222.2
     },
     {
       "ticker": "JPM",
@@ -257,7 +257,7 @@
       "newsScore": 0.3,
       "newsHeadline": "Banks Are Readying for “a Post-Quantum Future by July of 2027,” per Josh Brown. That’s Great News for IBM",
       "url": "https://finance.yahoo.com/quote/JPM",
-      "sectorPe": 24.7
+      "sectorPe": 24.5
     },
     {
       "ticker": "V",
@@ -287,7 +287,7 @@
         447.08,
         446.89
       ],
-      "pe": 36.3,
+      "pe": 35.9,
       "debtEq": 0.64,
       "sector": "Financial Services",
       "industry": "Credit Services",
@@ -300,7 +300,7 @@
       "newsScore": 0.1,
       "newsHeadline": "Polygon Tops $1 Trillion in Stablecoin Transfers in Record 2026",
       "url": "https://finance.yahoo.com/quote/V",
-      "sectorPe": 24.7
+      "sectorPe": 24.5
     },
     {
       "ticker": "JNJ",
@@ -330,7 +330,7 @@
         259.13,
         259.8
       ],
-      "pe": 39.4,
+      "pe": 39.3,
       "debtEq": 0.55,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
@@ -340,8 +340,8 @@
       "dividendYield": 2.07,
       "relStrength": -4.78,
       "volumeRatio": 0.57,
-      "newsScore": -0.4,
-      "newsHeadline": "Pharma’s “Major Patent Cliff” Puts $500 Billion of Revenue at Risk by 2032. Expect J&J to Go Shopping",
+      "newsScore": -0.1,
+      "newsHeadline": "Own Cooper Companies? You Own A Contact Lens Business",
       "url": "https://finance.yahoo.com/quote/JNJ",
       "sectorPe": 29.8
     },
@@ -373,7 +373,7 @@
         355.21,
         353.85
       ],
-      "pe": 20.2,
+      "pe": 20.3,
       "debtEq": 0.7,
       "sector": "Healthcare",
       "industry": "Healthcare Plans",
@@ -384,7 +384,7 @@
       "relStrength": -0.38,
       "volumeRatio": 0.57,
       "newsScore": -0.1,
-      "newsHeadline": "Mark Cuban: “Where You at, FTC?” as He Criticizes UnitedHealth Surgery Partners Bid",
+      "newsHeadline": "Jim Cramer makes striking call on beaten-down health stock down 44%",
       "url": "https://finance.yahoo.com/quote/UNH",
       "sectorPe": 29.8
     },
@@ -423,9 +423,9 @@
       "marketCap": 407390126080,
       "weekHigh52": 100.56,
       "weekLow52": 67.27,
-      "dividendYield": 2.23,
+      "dividendYield": 2.24,
       "relStrength": -1.4,
-      "volumeRatio": 0.71,
+      "volumeRatio": 0.73,
       "newsScore": 0.1,
       "newsHeadline": "These 3 Dividend Kings Have Given Investors a Raise Every Year for More Than Half a Century",
       "url": "https://finance.yahoo.com/quote/KO",
@@ -468,7 +468,7 @@
       "weekLow52": 137.62,
       "dividendYield": 2.48,
       "relStrength": 0.7,
-      "volumeRatio": 0.4,
+      "volumeRatio": 0.56,
       "newsScore": 0.4,
       "newsHeadline": "These 3 Dividend Kings Have Given Investors a Raise Every Year for More Than Half a Century",
       "url": "https://finance.yahoo.com/quote/PG",
@@ -502,20 +502,20 @@
         161.4,
         162.84
       ],
-      "pe": 16.9,
+      "pe": 16.8,
       "debtEq": 0.13,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
       "marketCap": 664260575232,
       "weekHigh52": 188.5,
       "weekLow52": 118.27,
-      "dividendYield": 2.65,
+      "dividendYield": 2.63,
       "relStrength": 0.17,
       "volumeRatio": 0.7,
-      "newsScore": 0.2,
-      "newsHeadline": "FuelCell Energy Is Down 26% in a Month After an Earnings Miss and an ExxonMobil Patent Fight. What Will It Take to Get FCEL Stock Back to $7.50?",
+      "newsScore": 0.4,
+      "newsHeadline": "John D. Rockefeller Told a Priest to ‘Buy Standard Oil’ When the Supreme Court Broke Up His Company. A Quarter of Exxon Mobil’s Dividend Is Now More Than $4 Billion a Year. Here’s What 1,000 Shares Pay a 70-Year-Old",
       "url": "https://finance.yahoo.com/quote/XOM",
-      "sectorPe": 16.4
+      "sectorPe": 16.1
     },
     {
       "ticker": "CVX",
@@ -545,20 +545,20 @@
         213.21,
         215.13
       ],
-      "pe": 15.8,
+      "pe": 15.5,
       "debtEq": 0.17,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
       "marketCap": 419773218816,
       "weekHigh52": 236.48,
       "weekLow52": 151.25,
-      "dividendYield": 3.34,
+      "dividendYield": 3.31,
       "relStrength": 0.82,
       "volumeRatio": 0.7,
-      "newsScore": 0.1,
-      "newsHeadline": "Jensen Huang Takes His Own Phone to China. Chevron's CEO Won't: His Devices Come Back Loaded With Unknown Software",
+      "newsScore": 0.5,
+      "newsHeadline": "John D. Rockefeller Told a Priest to ‘Buy Standard Oil’ When the Supreme Court Broke Up His Company. A Quarter of Exxon Mobil’s Dividend Is Now More Than $4 Billion a Year. Here’s What 1,000 Shares Pay a 70-Year-Old",
       "url": "https://finance.yahoo.com/quote/CVX",
-      "sectorPe": 16.4
+      "sectorPe": 16.1
     },
     {
       "ticker": "CAT",
@@ -595,9 +595,9 @@
       "marketCap": 267235000320,
       "weekHigh52": 1073.46,
       "weekLow52": 508.11,
-      "dividendYield": 1.11,
+      "dividendYield": 1.12,
       "relStrength": 1.39,
-      "volumeRatio": 0.4,
+      "volumeRatio": 0.43,
       "newsScore": -0.2,
       "newsHeadline": "All 30 Dow Jones Stocks Ranked: Buy, Sell or Hold?",
       "url": "https://finance.yahoo.com/quote/CAT",
@@ -631,7 +631,7 @@
         161.74,
         160.87
       ],
-      "pe": 16.6,
+      "pe": 16.7,
       "debtEq": 7.39,
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
@@ -641,8 +641,8 @@
       "dividendYield": 0.0,
       "relStrength": -6.59,
       "volumeRatio": 0.65,
-      "newsScore": -0.1,
-      "newsHeadline": "Top Research Reports for Dell, BHP & Boeing",
+      "newsScore": 0.1,
+      "newsHeadline": "Should You Buy Boeing Stock Now Or Wait?",
       "url": "https://finance.yahoo.com/quote/BA",
       "sectorPe": 19.8
     }
@@ -682,13 +682,13 @@
       "marketCap": 207378448384,
       "weekHigh52": 1610.0,
       "weekLow52": 1119.0,
-      "dividendYield": 2.5,
+      "dividendYield": 2.53,
       "relStrength": -5.83,
       "volumeRatio": 1.09,
       "newsScore": 0.3,
       "newsHeadline": "Citi, HSBC and JPMorgan Back $1 Billion India Energy Deal",
       "url": "https://finance.yahoo.com/quote/HSBA.L",
-      "sectorPe": 9.4
+      "sectorPe": 9.3
     },
     {
       "ticker": "AZN.L",
@@ -717,7 +717,7 @@
         13916.0,
         13860.0
       ],
-      "pe": 26.2,
+      "pe": 26.3,
       "debtEq": 0.66,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
@@ -728,9 +728,9 @@
       "relStrength": -2.3,
       "volumeRatio": 0.53,
       "newsScore": 0.5,
-      "newsHeadline": "Summit Therapeutics' Cash Covers Less Than $3 A Share",
+      "newsHeadline": "Summit Therapeutics (SMMT) Stock Sees Modest Fair Value Lift After HARMONi 3 Reactions",
       "url": "https://finance.yahoo.com/quote/AZN.L",
-      "sectorPe": 26.2
+      "sectorPe": 26.3
     },
     {
       "ticker": "SHEL.L",
@@ -766,7 +766,7 @@
       "marketCap": 217474891776,
       "weekHigh52": 4110.0,
       "weekLow52": 2553.77,
-      "dividendYield": 3.14,
+      "dividendYield": 3.09,
       "relStrength": 2.97,
       "volumeRatio": 0.54,
       "newsScore": 0.2,
@@ -843,20 +843,20 @@
         409.75,
         410.35
       ],
-      "pe": 8.2,
+      "pe": 8.0,
       "debtEq": null,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
       "marketCap": 54238384128,
       "weekHigh52": 538.3,
       "weekLow52": 361.35,
-      "dividendYield": 2.81,
+      "dividendYield": 2.8,
       "relStrength": -2.53,
       "volumeRatio": 0.39,
       "newsScore": 0.1,
       "newsHeadline": "Cost Cutting Plans Might Change The Case For Investing In Barclays Stock",
       "url": "https://finance.yahoo.com/quote/BARC.L",
-      "sectorPe": 9.4
+      "sectorPe": 9.3
     }
   ],
   "benchmarks": {
