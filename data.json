@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T14:05:01.870087+00:00",
+  "updated": "2027-01-01T22:58:38.956914+00:00",
   "us": [
     {
       "ticker": "AAPL",
@@ -40,8 +40,8 @@
       "dividendYield": 0.32,
       "relStrength": -2.08,
       "volumeRatio": 0.65,
-      "newsScore": -0.3,
-      "newsHeadline": "$100,000 In Micron Became $811,000. Hold A Third Year?",
+      "newsScore": 0.0,
+      "newsHeadline": "Apple (AAPL) Stock Could Be 31% Overvalued After Memory Cost Warning",
       "url": "https://finance.yahoo.com/quote/AAPL",
       "sectorPe": 25.3
     },
@@ -84,8 +84,8 @@
       "dividendYield": 0.86,
       "relStrength": -1.95,
       "volumeRatio": 0.58,
-      "newsScore": 0.1,
-      "newsHeadline": "Snowflake vs. Microsoft: 45% Data Growth vs. a $457B CapEx Hangover—The “Safe” Giant Might Crack First",
+      "newsScore": 0.5,
+      "newsHeadline": "Steve Ballmer Was 24 in 1980 When He Told His Parents He Was Leaving Stanford for a Software Company. His Father Asked What Software Was. His Microsoft Stake Is Now Worth About $150 Billion",
       "url": "https://finance.yahoo.com/quote/MSFT",
       "sectorPe": 25.3
     },
@@ -128,7 +128,7 @@
       "dividendYield": 0.74,
       "relStrength": -11.92,
       "volumeRatio": 0.57,
-      "newsScore": -0.1,
+      "newsScore": 0.0,
       "newsHeadline": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "sectorPe": 25.3
@@ -172,8 +172,8 @@
       "dividendYield": 0.0,
       "relStrength": 4.74,
       "volumeRatio": 0.65,
-      "newsScore": 0.6,
-      "newsHeadline": "Anthropic Shared Private Chat Titles. Should You Sell?",
+      "newsScore": 0.5,
+      "newsHeadline": "1 Reason to Buy Amazon Stock for the New Year",
       "url": "https://finance.yahoo.com/quote/AMZN",
       "sectorPe": 225.2
     },
@@ -260,8 +260,8 @@
       "dividendYield": 2.16,
       "relStrength": -3.94,
       "volumeRatio": 0.65,
-      "newsScore": 0.1,
-      "newsHeadline": "Truist Dividend: What $1 Million Pays Each Month",
+      "newsScore": 0.3,
+      "newsHeadline": "AmEx Stock Is 22% Off Its Record at 15 Times Forward Earnings. Buy the Dip?",
       "url": "https://finance.yahoo.com/quote/JPM",
       "sectorPe": 23.9
     },
@@ -393,7 +393,7 @@
       "relStrength": 2.37,
       "volumeRatio": 0.63,
       "newsScore": 0.1,
-      "newsHeadline": "These 3 Health Insurance Giants Keep Raising Their Dividends and One Has Increased Its Payout by 56% Since 2021",
+      "newsHeadline": "UnitedHealth Stock’s First Up Year Since 2022 Ends in a Florida Breakup",
       "url": "https://finance.yahoo.com/quote/UNH",
       "sectorPe": 29.5
     },
@@ -480,7 +480,7 @@
       "dividendYield": 2.52,
       "relStrength": 2.22,
       "volumeRatio": 0.66,
-      "newsScore": -0.2,
+      "newsScore": -0.0,
       "newsHeadline": "What Are the Dogs of the Dow for 2027?",
       "url": "https://finance.yahoo.com/quote/PG",
       "sectorPe": 26.6
@@ -525,7 +525,7 @@
       "relStrength": 2.87,
       "volumeRatio": 1.68,
       "newsScore": 0.6,
-      "newsHeadline": "An Oil Spike Isn't A Raise For ExxonMobil Owners",
+      "newsHeadline": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
       "url": "https://finance.yahoo.com/quote/XOM",
       "sectorPe": 16.1
     },
@@ -568,8 +568,8 @@
       "dividendYield": 3.3,
       "relStrength": 2.93,
       "volumeRatio": 1.67,
-      "newsScore": 0.4,
-      "newsHeadline": "An Oil Spike Isn't A Raise For ExxonMobil Owners",
+      "newsScore": 0.6,
+      "newsHeadline": "The Dow’s 10 Highest Yielders Beat the Magnificent Seven by 18 Points",
       "url": "https://finance.yahoo.com/quote/CVX",
       "sectorPe": 16.1
     },
@@ -612,8 +612,8 @@
       "dividendYield": 1.15,
       "relStrength": -1.9,
       "volumeRatio": 0.58,
-      "newsScore": 0.4,
-      "newsHeadline": "Caterpillar's Drop Made The Stock Fair, Not Cheap",
+      "newsScore": 0.2,
+      "newsHeadline": "Is Caterpillar (CAT) Reasonable After A 178% Five Year Run?",
       "url": "https://finance.yahoo.com/quote/CAT",
       "sectorPe": 19.4
     },
