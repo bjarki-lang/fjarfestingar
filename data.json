@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T04:24:54.210706+00:00",
+  "updated": "2027-01-01T14:05:01.870087+00:00",
   "us": [
     {
       "ticker": "AAPL",
@@ -30,7 +30,7 @@
         339.98,
         337.33
       ],
-      "pe": 37.9,
+      "pe": 37.6,
       "debtEq": 0.84,
       "sector": "Technology",
       "industry": "Consumer Electronics",
@@ -40,10 +40,10 @@
       "dividendYield": 0.32,
       "relStrength": -2.08,
       "volumeRatio": 0.65,
-      "newsScore": -0.2,
-      "newsHeadline": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
+      "newsScore": -0.3,
+      "newsHeadline": "$100,000 In Micron Became $811,000. Hold A Third Year?",
       "url": "https://finance.yahoo.com/quote/AAPL",
-      "sectorPe": 25.5
+      "sectorPe": 25.3
     },
     {
       "ticker": "MSFT",
@@ -84,10 +84,10 @@
       "dividendYield": 0.86,
       "relStrength": -1.95,
       "volumeRatio": 0.58,
-      "newsScore": -0.2,
-      "newsHeadline": "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
+      "newsScore": 0.1,
+      "newsHeadline": "Snowflake vs. Microsoft: 45% Data Growth vs. a $457B CapEx Hangover—The “Safe” Giant Might Crack First",
       "url": "https://finance.yahoo.com/quote/MSFT",
-      "sectorPe": 25.5
+      "sectorPe": 25.3
     },
     {
       "ticker": "NVDA",
@@ -118,7 +118,7 @@
         136.67,
         134.85
       ],
-      "pe": 14.7,
+      "pe": 14.5,
       "debtEq": 0.15,
       "sector": "Technology",
       "industry": "Semiconductors",
@@ -128,10 +128,10 @@
       "dividendYield": 0.74,
       "relStrength": -11.92,
       "volumeRatio": 0.57,
-      "newsScore": 0.1,
-      "newsHeadline": "Growth stocks got punched in the mouth in 2026. Don't count them out.",
+      "newsScore": -0.1,
+      "newsHeadline": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
       "url": "https://finance.yahoo.com/quote/NVDA",
-      "sectorPe": 25.5
+      "sectorPe": 25.3
     },
     {
       "ticker": "AMZN",
@@ -172,10 +172,10 @@
       "dividendYield": 0.0,
       "relStrength": 4.74,
       "volumeRatio": 0.65,
-      "newsScore": 0.1,
-      "newsHeadline": "Markets wrap up trading year, restaurant bankruptcies surge in 2026",
+      "newsScore": 0.6,
+      "newsHeadline": "Anthropic Shared Private Chat Titles. Should You Sell?",
       "url": "https://finance.yahoo.com/quote/AMZN",
-      "sectorPe": 227.6
+      "sectorPe": 225.2
     },
     {
       "ticker": "TSLA",
@@ -206,7 +206,7 @@
         387.54,
         389.99
       ],
-      "pe": 433.3,
+      "pe": 428.6,
       "debtEq": 0.18,
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
@@ -216,10 +216,10 @@
       "dividendYield": 0.0,
       "relStrength": -6.25,
       "volumeRatio": 0.77,
-      "newsScore": -0.4,
-      "newsHeadline": "Tesla stock suffers second-worst annual decline of all time",
+      "newsScore": 0.2,
+      "newsHeadline": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
       "url": "https://finance.yahoo.com/quote/TSLA",
-      "sectorPe": 227.6
+      "sectorPe": 225.2
     },
     {
       "ticker": "JPM",
@@ -260,10 +260,10 @@
       "dividendYield": 2.16,
       "relStrength": -3.94,
       "volumeRatio": 0.65,
-      "newsScore": 0.3,
-      "newsHeadline": "KKR Real Estate Finance Trust (KREF) Stock Fair Value Moves Lower As Analysts Turn Cautious",
+      "newsScore": 0.1,
+      "newsHeadline": "Truist Dividend: What $1 Million Pays Each Month",
       "url": "https://finance.yahoo.com/quote/JPM",
-      "sectorPe": 24.0
+      "sectorPe": 23.9
     },
     {
       "ticker": "V",
@@ -294,7 +294,7 @@
         443.11,
         434.24
       ],
-      "pe": 35.2,
+      "pe": 34.9,
       "debtEq": 0.64,
       "sector": "Financial Services",
       "industry": "Credit Services",
@@ -304,10 +304,10 @@
       "dividendYield": 0.72,
       "relStrength": 4.05,
       "volumeRatio": 1.27,
-      "newsScore": -0.0,
-      "newsHeadline": "Visa (V) Renews Exclusive Card Partnership Across Nine Countries",
+      "newsScore": 0.3,
+      "newsHeadline": "Visa Stock Has Soared 27% This Year. Is There More Room to Run in 2027?",
       "url": "https://finance.yahoo.com/quote/V",
-      "sectorPe": 24.0
+      "sectorPe": 23.9
     },
     {
       "ticker": "JNJ",
@@ -348,8 +348,8 @@
       "dividendYield": 2.08,
       "relStrength": -1.41,
       "volumeRatio": 0.65,
-      "newsScore": 0.0,
-      "newsHeadline": "My Top 3 Dividend Stocks to Buy for 2027 and Hold Forever",
+      "newsScore": 0.1,
+      "newsHeadline": "Too Much Merck Can Cost 5 Years Of Spending",
       "url": "https://finance.yahoo.com/quote/JNJ",
       "sectorPe": 29.5
     },
@@ -392,8 +392,8 @@
       "dividendYield": 2.65,
       "relStrength": 2.37,
       "volumeRatio": 0.63,
-      "newsScore": 0.0,
-      "newsHeadline": "What Are the Dogs of the Dow for 2027?",
+      "newsScore": 0.1,
+      "newsHeadline": "These 3 Health Insurance Giants Keep Raising Their Dividends and One Has Increased Its Payout by 56% Since 2021",
       "url": "https://finance.yahoo.com/quote/UNH",
       "sectorPe": 29.5
     },
@@ -436,8 +436,8 @@
       "dividendYield": 2.27,
       "relStrength": 1.08,
       "volumeRatio": 0.63,
-      "newsScore": -0.0,
-      "newsHeadline": "What Are the Dogs of the Dow for 2027?",
+      "newsScore": 0.6,
+      "newsHeadline": "Leaving PepsiCo? Its Stock Fell Nearly 19% Since February",
       "url": "https://finance.yahoo.com/quote/KO",
       "sectorPe": 26.6
     },
@@ -524,10 +524,10 @@
       "dividendYield": 2.61,
       "relStrength": 2.87,
       "volumeRatio": 1.68,
-      "newsScore": 0.8,
-      "newsHeadline": "Why the Market Dipped But Exxon Mobil Holdings (XOM) Gained Today",
+      "newsScore": 0.6,
+      "newsHeadline": "An Oil Spike Isn't A Raise For ExxonMobil Owners",
       "url": "https://finance.yahoo.com/quote/XOM",
-      "sectorPe": 16.3
+      "sectorPe": 16.1
     },
     {
       "ticker": "CVX",
@@ -558,7 +558,7 @@
         213.12,
         215.87
       ],
-      "pe": 15.8,
+      "pe": 15.5,
       "debtEq": 0.17,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
@@ -568,10 +568,10 @@
       "dividendYield": 3.3,
       "relStrength": 2.93,
       "volumeRatio": 1.67,
-      "newsScore": 0.7,
-      "newsHeadline": "Chevron (CVX) Gains As Market Dips: What You Should Know",
+      "newsScore": 0.4,
+      "newsHeadline": "An Oil Spike Isn't A Raise For ExxonMobil Owners",
       "url": "https://finance.yahoo.com/quote/CVX",
-      "sectorPe": 16.3
+      "sectorPe": 16.1
     },
     {
       "ticker": "CAT",
@@ -602,7 +602,7 @@
         574.12,
         567.74
       ],
-      "pe": 22.5,
+      "pe": 22.3,
       "debtEq": 2.1,
       "sector": "Industrials",
       "industry": "Farm & Heavy Construction Machinery",
@@ -612,8 +612,8 @@
       "dividendYield": 1.15,
       "relStrength": -1.9,
       "volumeRatio": 0.58,
-      "newsScore": -0.1,
-      "newsHeadline": "Epoch AI Ranks SpaceX’s Colossus 2 No. 1, 45% Ahead of OpenAI’s Stargate. Musk Says the Count Is Too Low",
+      "newsScore": 0.4,
+      "newsHeadline": "Caterpillar's Drop Made The Stock Fair, Not Cheap",
       "url": "https://finance.yahoo.com/quote/CAT",
       "sectorPe": 19.4
     },
@@ -656,8 +656,8 @@
       "dividendYield": 0.0,
       "relStrength": -6.54,
       "volumeRatio": 0.83,
-      "newsScore": 0.7,
-      "newsHeadline": "Boeing (BA) Declines More Than Market: Some Information for Investors",
+      "newsScore": 0.1,
+      "newsHeadline": "Why Are Investors Still Not Selling Archer Aviation Stock?",
       "url": "https://finance.yahoo.com/quote/BA",
       "sectorPe": 19.4
     }
@@ -666,8 +666,8 @@
     {
       "ticker": "HSBA.L",
       "name": "HSBC HOLDINGS PLC ORD $0.50 (UK",
-      "price": NaN,
-      "chg": NaN,
+      "price": 1215.6,
+      "chg": -0.12,
       "hist": [
         1259.4,
         1279.4,
@@ -690,28 +690,28 @@
         1230.6,
         1215.4,
         1217.0,
-        NaN
+        1215.6
       ],
       "pe": 10.7,
       "debtEq": null,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
-      "marketCap": 207384608768,
+      "marketCap": 207376875520,
       "weekHigh52": 1610.0,
       "weekLow52": 1119.0,
       "dividendYield": 2.53,
-      "relStrength": NaN,
+      "relStrength": -5.96,
       "volumeRatio": 0.62,
       "newsScore": 0.4,
       "newsHeadline": "HSBC Holdings (LSE:HSBA), Why Is The Bank Drawing Fresh Attention?",
       "url": "https://finance.yahoo.com/quote/HSBA.L",
-      "sectorPe": 9.4
+      "sectorPe": 9.3
     },
     {
       "ticker": "AZN.L",
       "name": "ASTRAZENECA PLC ORD SHS $0.25",
-      "price": NaN,
-      "chg": NaN,
+      "price": 13874.0,
+      "chg": 0.14,
       "hist": [
         13854.0,
         14106.0,
@@ -734,7 +734,7 @@
         13916.0,
         13860.0,
         13854.0,
-        NaN
+        13874.0
       ],
       "pe": 26.3,
       "debtEq": 0.66,
@@ -744,7 +744,7 @@
       "weekHigh52": 15732.0,
       "weekLow52": 9892.0,
       "dividendYield": 1.72,
-      "relStrength": NaN,
+      "relStrength": -2.34,
       "volumeRatio": 0.29,
       "newsScore": 0.5,
       "newsHeadline": "Can Trodelvy and Zenddmya Strengthen GILD's Oncology Outlook?",
@@ -754,8 +754,8 @@
     {
       "ticker": "SHEL.L",
       "name": "SHELL PLC ORD EUR0.07",
-      "price": NaN,
-      "chg": NaN,
+      "price": 3924.0,
+      "chg": 0.96,
       "hist": [
         3691.5,
         3738.0,
@@ -778,17 +778,17 @@
         3836.0,
         3887.5,
         3886.5,
-        NaN
+        3924.0
       ],
       "pe": 9.1,
       "debtEq": 0.38,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
-      "marketCap": 219382906880,
+      "marketCap": 219301232640,
       "weekHigh52": 4110.0,
       "weekLow52": 2553.77,
       "dividendYield": 3.07,
-      "relStrength": NaN,
+      "relStrength": 3.82,
       "volumeRatio": 0.44,
       "newsScore": 0.4,
       "newsHeadline": "Saipem Lands Major Offshore EPCI Contract With Initial Go-Ahead",
@@ -798,8 +798,8 @@
     {
       "ticker": "ULVR.L",
       "name": "UNILEVER PLC ORD 3.5P",
-      "price": NaN,
-      "chg": NaN,
+      "price": 5074.0,
+      "chg": -0.7,
       "hist": [
         4976.5,
         4975.5,
@@ -822,7 +822,7 @@
         5111.0,
         5100.0,
         5110.0,
-        NaN
+        5074.0
       ],
       "pe": 13.8,
       "debtEq": 1.75,
@@ -832,7 +832,7 @@
       "weekHigh52": 5526.0,
       "weekLow52": 3644.0,
       "dividendYield": 3.08,
-      "relStrength": NaN,
+      "relStrength": -0.52,
       "volumeRatio": 0.48,
       "newsScore": 0.3,
       "newsHeadline": "Ice Cream Sector Attracts Takeover Interest as Consumer Demand and Private-Label Growth Support Investment Activity",
@@ -842,8 +842,8 @@
     {
       "ticker": "BARC.L",
       "name": "BARCLAYS PLC ORD 25P",
-      "price": NaN,
-      "chg": NaN,
+      "price": 408.6,
+      "chg": -0.38,
       "hist": [
         411.15,
         415.25,
@@ -866,9 +866,9 @@
         409.75,
         410.35,
         410.15,
-        NaN
+        408.6
       ],
-      "pe": 8.2,
+      "pe": 8.0,
       "debtEq": null,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
@@ -876,12 +876,12 @@
       "weekHigh52": 538.3,
       "weekLow52": 361.35,
       "dividendYield": 2.81,
-      "relStrength": NaN,
+      "relStrength": -3.1,
       "volumeRatio": 0.26,
       "newsScore": 0.3,
       "newsHeadline": "Jefferies Financial Group (JEF) Stock Sees Fair Value Cut As Analyst Views Split",
       "url": "https://finance.yahoo.com/quote/BARC.L",
-      "sectorPe": 9.4
+      "sectorPe": 9.3
     }
   ],
   "benchmarks": {
