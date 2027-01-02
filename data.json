@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T03:54:55.275169+00:00",
+  "updated": "2027-01-02T12:45:02.689178+00:00",
   "us": [
     {
       "ticker": "AAPL",
@@ -41,7 +41,7 @@
       "relStrength": -2.08,
       "volumeRatio": 0.65,
       "newsScore": 0.1,
-      "newsHeadline": "Corning Will “Triple Production” at Harrodsburg and Grow Its Workforce 50%, Says Its CEO",
+      "newsHeadline": "Apple Is The World’s Largest Company By a Long Shot. Will It Stay That Way in 2027?",
       "url": "https://finance.yahoo.com/quote/AAPL",
       "sectorPe": 25.3
     },
@@ -84,8 +84,8 @@
       "dividendYield": 0.86,
       "relStrength": -1.95,
       "volumeRatio": 0.58,
-      "newsScore": 0.1,
-      "newsHeadline": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+      "newsScore": -0.1,
+      "newsHeadline": "Apple Is The World’s Largest Company By a Long Shot. Will It Stay That Way in 2027?",
       "url": "https://finance.yahoo.com/quote/MSFT",
       "sectorPe": 25.3
     },
@@ -128,8 +128,8 @@
       "dividendYield": 0.74,
       "relStrength": -11.92,
       "volumeRatio": 0.57,
-      "newsScore": 0.2,
-      "newsHeadline": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
+      "newsScore": 0.4,
+      "newsHeadline": "The Bond Market Did Something in 2026 It Hadn’t Done Since 1994. Here’s What It Could Mean for Stocks in 2027.",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "sectorPe": 25.3
     },
@@ -172,10 +172,10 @@
       "dividendYield": 0.0,
       "relStrength": 4.74,
       "volumeRatio": 0.65,
-      "newsScore": 0.5,
-      "newsHeadline": "1 Reason to Buy Amazon Stock for the New Year",
+      "newsScore": 0.6,
+      "newsHeadline": "Prediction: This Is When Amazon Stock Will Hit $500 a Share",
       "url": "https://finance.yahoo.com/quote/AMZN",
-      "sectorPe": 225.2
+      "sectorPe": 227.6
     },
     {
       "ticker": "TSLA",
@@ -206,20 +206,20 @@
         387.54,
         389.99
       ],
-      "pe": 428.6,
+      "pe": 433.3,
       "debtEq": 0.18,
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
       "marketCap": 1541536088064,
-      "weekHigh52": 458.34,
+      "weekHigh52": 457.55,
       "weekLow52": 297.38,
       "dividendYield": 0.0,
       "relStrength": -6.25,
       "volumeRatio": 0.77,
-      "newsScore": 0.2,
-      "newsHeadline": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
+      "newsScore": -0.1,
+      "newsHeadline": "Musk needs new plan for Tesla after SpaceX mega-deal collapses",
       "url": "https://finance.yahoo.com/quote/TSLA",
-      "sectorPe": 225.2
+      "sectorPe": 227.6
     },
     {
       "ticker": "JPM",
@@ -263,7 +263,7 @@
       "newsScore": 0.3,
       "newsHeadline": "AmEx Stock Is 22% Off Its Record at 15 Times Forward Earnings. Buy the Dip?",
       "url": "https://finance.yahoo.com/quote/JPM",
-      "sectorPe": 23.9
+      "sectorPe": 24.0
     },
     {
       "ticker": "V",
@@ -294,7 +294,7 @@
         443.11,
         434.24
       ],
-      "pe": 34.9,
+      "pe": 35.2,
       "debtEq": 0.64,
       "sector": "Financial Services",
       "industry": "Credit Services",
@@ -307,7 +307,7 @@
       "newsScore": 0.3,
       "newsHeadline": "Visa Stock Has Soared 27% This Year. Is There More Room to Run in 2027?",
       "url": "https://finance.yahoo.com/quote/V",
-      "sectorPe": 23.9
+      "sectorPe": 24.0
     },
     {
       "ticker": "JNJ",
@@ -426,7 +426,7 @@
         94.11,
         93.24
       ],
-      "pe": 27.3,
+      "pe": 27.5,
       "debtEq": 1.07,
       "sector": "Consumer Defensive",
       "industry": "Beverages - Non-Alcoholic",
@@ -439,7 +439,7 @@
       "newsScore": 0.4,
       "newsHeadline": "If I Were Entering 2027 in My 60s, I’d Anchor It With These 3 Rock-Solid Dividend Stocks.",
       "url": "https://finance.yahoo.com/quote/KO",
-      "sectorPe": 26.6
+      "sectorPe": 26.8
     },
     {
       "ticker": "PG",
@@ -483,7 +483,7 @@
       "newsScore": -0.0,
       "newsHeadline": "What Are the Dogs of the Dow for 2027?",
       "url": "https://finance.yahoo.com/quote/PG",
-      "sectorPe": 26.6
+      "sectorPe": 26.8
     },
     {
       "ticker": "XOM",
@@ -524,10 +524,10 @@
       "dividendYield": 2.61,
       "relStrength": 2.87,
       "volumeRatio": 1.68,
-      "newsScore": 0.6,
-      "newsHeadline": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
+      "newsScore": 0.1,
+      "newsHeadline": "The U.S. Has 38% Less Emergency Oil to Hold Prices Down Than When the Spring 2026 Iran War Began",
       "url": "https://finance.yahoo.com/quote/XOM",
-      "sectorPe": 16.1
+      "sectorPe": 16.3
     },
     {
       "ticker": "CVX",
@@ -558,20 +558,20 @@
         213.12,
         215.87
       ],
-      "pe": 15.5,
+      "pe": 15.8,
       "debtEq": 0.17,
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
       "marketCap": 421217107968,
       "weekHigh52": 236.48,
-      "weekLow52": 151.25,
+      "weekLow52": 154.9,
       "dividendYield": 3.3,
       "relStrength": 2.93,
       "volumeRatio": 1.67,
-      "newsScore": 0.4,
-      "newsHeadline": "If I Were Entering 2027 in My 60s, I’d Anchor It With These 3 Rock-Solid Dividend Stocks.",
+      "newsScore": 0.1,
+      "newsHeadline": "The U.S. Has 38% Less Emergency Oil to Hold Prices Down Than When the Spring 2026 Iran War Began",
       "url": "https://finance.yahoo.com/quote/CVX",
-      "sectorPe": 16.1
+      "sectorPe": 16.3
     },
     {
       "ticker": "CAT",
@@ -612,8 +612,8 @@
       "dividendYield": 1.15,
       "relStrength": -1.9,
       "volumeRatio": 0.58,
-      "newsScore": 0.2,
-      "newsHeadline": "Is Caterpillar (CAT) Reasonable After A 178% Five Year Run?",
+      "newsScore": 0.4,
+      "newsHeadline": "Caterpillar Stock And Other U.S. Manufacturers That Could Gain From Higher Tariffs",
       "url": "https://finance.yahoo.com/quote/CAT",
       "sectorPe": 19.4
     },
@@ -705,7 +705,7 @@
       "newsScore": 0.4,
       "newsHeadline": "HSBC Holdings (LSE:HSBA), Why Is The Bank Drawing Fresh Attention?",
       "url": "https://finance.yahoo.com/quote/HSBA.L",
-      "sectorPe": 9.3
+      "sectorPe": 9.4
     },
     {
       "ticker": "AZN.L",
@@ -868,7 +868,7 @@
         410.15,
         408.6
       ],
-      "pe": 8.0,
+      "pe": 8.2,
       "debtEq": null,
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
@@ -881,7 +881,7 @@
       "newsScore": 0.3,
       "newsHeadline": "Jefferies Financial Group (JEF) Stock Sees Fair Value Cut As Analyst Views Split",
       "url": "https://finance.yahoo.com/quote/BARC.L",
-      "sectorPe": 9.3
+      "sectorPe": 9.4
     }
   ],
   "benchmarks": {
