@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T22:58:38.956914+00:00",
+  "updated": "2027-01-02T03:54:55.275169+00:00",
   "us": [
     {
       "ticker": "AAPL",
@@ -40,8 +40,8 @@
       "dividendYield": 0.32,
       "relStrength": -2.08,
       "volumeRatio": 0.65,
-      "newsScore": 0.0,
-      "newsHeadline": "Apple (AAPL) Stock Could Be 31% Overvalued After Memory Cost Warning",
+      "newsScore": 0.1,
+      "newsHeadline": "Corning Will “Triple Production” at Harrodsburg and Grow Its Workforce 50%, Says Its CEO",
       "url": "https://finance.yahoo.com/quote/AAPL",
       "sectorPe": 25.3
     },
@@ -84,8 +84,8 @@
       "dividendYield": 0.86,
       "relStrength": -1.95,
       "volumeRatio": 0.58,
-      "newsScore": 0.5,
-      "newsHeadline": "Steve Ballmer Was 24 in 1980 When He Told His Parents He Was Leaving Stanford for a Software Company. His Father Asked What Software Was. His Microsoft Stake Is Now Worth About $150 Billion",
+      "newsScore": 0.1,
+      "newsHeadline": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
       "url": "https://finance.yahoo.com/quote/MSFT",
       "sectorPe": 25.3
     },
@@ -128,7 +128,7 @@
       "dividendYield": 0.74,
       "relStrength": -11.92,
       "volumeRatio": 0.57,
-      "newsScore": 0.0,
+      "newsScore": 0.2,
       "newsHeadline": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "sectorPe": 25.3
@@ -436,8 +436,8 @@
       "dividendYield": 2.27,
       "relStrength": 1.08,
       "volumeRatio": 0.63,
-      "newsScore": 0.6,
-      "newsHeadline": "Leaving PepsiCo? Its Stock Fell Nearly 19% Since February",
+      "newsScore": 0.4,
+      "newsHeadline": "If I Were Entering 2027 in My 60s, I’d Anchor It With These 3 Rock-Solid Dividend Stocks.",
       "url": "https://finance.yahoo.com/quote/KO",
       "sectorPe": 26.6
     },
@@ -568,8 +568,8 @@
       "dividendYield": 3.3,
       "relStrength": 2.93,
       "volumeRatio": 1.67,
-      "newsScore": 0.6,
-      "newsHeadline": "The Dow’s 10 Highest Yielders Beat the Magnificent Seven by 18 Points",
+      "newsScore": 0.4,
+      "newsHeadline": "If I Were Entering 2027 in My 60s, I’d Anchor It With These 3 Rock-Solid Dividend Stocks.",
       "url": "https://finance.yahoo.com/quote/CVX",
       "sectorPe": 16.1
     },
@@ -656,8 +656,8 @@
       "dividendYield": 0.0,
       "relStrength": -6.54,
       "volumeRatio": 0.83,
-      "newsScore": 0.1,
-      "newsHeadline": "Why Are Investors Still Not Selling Archer Aviation Stock?",
+      "newsScore": -0.2,
+      "newsHeadline": "Boeing's Stock Fell 27% in 2026 While Its Backlog Hit a Record. 1 of Those Numbers Is Wrong.",
       "url": "https://finance.yahoo.com/quote/BA",
       "sectorPe": 19.4
     }
